@@ -919,7 +919,7 @@ function modelEntityRuleKey(type,value){
   return type+":"+(type==="team"?String(value||"").toUpperCase():norm(value));
 }
 function saveModelEntityRules(){
-  if(NBA_MODE&&dailyEdit)return;
+  if(NBA_MODE&&dailyNormal)return;
   try{localStorage.setItem(ENTITY_RULE_STORAGE_KEY,JSON.stringify([...state.entityRules.values()]))}catch(_){}
 }
 function loadModelEntityRules(){
@@ -2022,7 +2022,7 @@ function ladderDateLabel(value){
 }
 function ladderStatusIcon(status){return status==="hit"?"✓":status==="miss"?"×":status==="push"?"↔":"•"}
 
-let dailyEdit=null,dailyNormal=null,sharedLocks=new Map(),locking=false;
+let dailyEdit=null,dailyNormal=null,dailyNormalSlips=null,sharedLocks=new Map(),locking=false;
 const lockDir="data/manual-nba-picks",lockRepo="ryanehinkle/sports-tracker",setNames=["selectedPositions","selectedMarkets","selectedSides","selectedGames"];
 const lockKey=(date,kind)=>date+"|"+kind;
 function dateCT(v){const d=new Date(v);if(!Number.isFinite(+d))return "";const f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(d);return ["year","month","day"].map(k=>f.find(x=>x.type===k)?.value).join("-")}
@@ -2030,11 +2030,13 @@ function dailyToday(kind){return visibleLadderPicks(state.ladderData).find(p=>p.
 function dailyDeadline(p){const s=state.ladderData?.schedule;return s?.date===p.date&&Number.isFinite(Date.parse(s.firstGameAt))?Date.parse(s.firstGameAt):Math.min(...state.odds.filter(r=>dateCT(r.commenceTime)===p.date).map(r=>Date.parse(r.commenceTime)),...p.legs.map(l=>Date.parse(l.commenceTime)))}
 function captureDailyControls(){return{inputs:Object.fromEntries([...document.querySelectorAll(".model-controls input[id],.model-controls select[id]")].map(x=>[x.id,x.type==="checkbox"?x.checked:x.value])),sets:Object.fromEntries(setNames.map(k=>[k,[...state[k]]])),scope:state.modelScope,rules:JSON.parse(JSON.stringify([...state.entityRules.values()])),weights:{...state.weights},preset:$("modelPresetButton").querySelector("span").textContent}}
 function restoreDailyControls(c){if(!c)return;for(const [id,v] of Object.entries(c.inputs||{})){const e=$(id);if(e){if(e.type==="checkbox")e.checked=Boolean(v);else e.value=v}}for(const k of setNames)state[k]=new Set(c.sets?.[k]||[]);state.modelScope=c.scope||"";state.entityRules=new Map((c.rules||[]).map(r=>[r.key,r]));state.weights={...DEFAULTS.weights,...c.weights};$("modelPresetButton").querySelector("span").textContent=c.preset||"Presets";document.querySelectorAll("[data-weight]").forEach(b=>{b.querySelector("strong").textContent=state.weights[b.dataset.weight];b.classList.toggle("active",state.weights[b.dataset.weight]>0)});renderModelEntityRules();renderModelFilters();syncLabels()}
-function endDaily(){if(!NBA_MODE)return;const saved=dailyNormal;dailyEdit=null;dailyNormal=null;if(saved){clearTimeout(state.timer);restoreDailyControls(saved);recalc()}dailyHeader(null)}
+function endDaily(){if(!NBA_MODE)return;const saved=dailyNormal,slips=dailyNormalSlips;dailyEdit=null;dailyNormal=null;dailyNormalSlips=null;if(saved){clearTimeout(state.timer);restoreDailyControls(saved);state.slips=slips||[];recalc()}dailyHeader(null)}
 function beginDaily(kind){
  if(!NBA_MODE||state.modelHistorical)return;
- const p=dailyToday(kind);if(!p||p.manualLocked||p.status!=="pending"||Date.now()>=dailyDeadline(p))return;
- clearTimeout(state.timer);dailyNormal=captureDailyControls();dailyEdit={kind,base:p,draft:p,bans:new Set(),starting:true,dirty:false};
+ const p=dailyToday(kind);if(!p)return;
+ if(p.manualLocked){if(p.manualControls){clearTimeout(state.timer);dailyNormal=captureDailyControls();dailyNormalSlips=state.slips;restoreDailyControls(p.manualControls);recalc();}return;}
+ if(p.status!=="pending"||Date.now()>=dailyDeadline(p))return;
+ clearTimeout(state.timer);dailyNormal=captureDailyControls();dailyNormalSlips=state.slips;dailyEdit={kind,base:p,draft:p,bans:new Set(),starting:true,dirty:false};
  const preset=PRESETS[kind==="ladder"?"even-ladder":"ten-x"],c=p.constraints||{},hist=c.historyUsed||c.history||{},v=captureDailyControls();
  for(const [k] of HIT_LABELS)v.inputs[k+"Min"]=c.historyUsed?(hist[k]??0):(hist[k]??preset[k]??0);
  Object.assign(v.inputs,{targetShare:0,carryShare:0,opportunityShare:0,dvpMin:0,dvpSample:DEFAULTS.dvpSample,teamMatchupMin:0,targetsPerGameMin:0,carriesPerGameMin:0,avgHitQuarter:0,avgHitTime:720,requireOpponentData:false,edgeMin:c.edgeUsed??c.edge??preset.edgeMin,oddsSpread:c.spread??preset.oddsSpread,legOddsMin:c.legMin??preset.legOddsMin,legOddsMax:c.legMax??preset.legOddsMax,parlayOddsMin:c.totalMin??preset.parlayOddsMin,parlayOddsMax:c.totalMax??preset.parlayOddsMax,legsMin:c.minLegs??preset.legsMin,legsMax:c.maxLegs??preset.legsMax,lineMin:"",lineMax:"",uniquePlayers:true,avoidSameGame:true,modelEntitySearch:""});
@@ -2129,10 +2131,11 @@ function startNbaPickRefresh(){
   const refreshUI=()=>{
     if(state.modelHistorical||state.loadingDate)return;
     const key=JSON.stringify([visibleLadderPicks(state.ladderData),state.ladderData?.schedule]);
-    if(key===previous)return;
+    if(key===previous){if(dailyEdit)dailyHeader(dailyEdit.draft||dailyEdit.base);return;}
     previous=key;renderLadderLaunch();
     if(!$("ladderChallengePanel").hidden){
       if(dailyEdit){applySharedLocks();if(dailyEdit)return;}if(state.nbaPickPanel==="longshot")renderLongShot();else renderLadderPick();
+      if(!dailyEdit&&!dailyNormal&&dailyToday(state.nbaPickPanel||"ladder")&&!dailyToday(state.nbaPickPanel||"ladder").manualLocked&&state.ladderIndex>=ladderChronologicalPicks().length-1)beginDaily(state.nbaPickPanel||"ladder");
     }
   };
   const poll=async()=>{
