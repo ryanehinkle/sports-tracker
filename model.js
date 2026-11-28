@@ -2040,13 +2040,13 @@ function beginDaily(kind){
  Object.assign(v.inputs,{targetShare:0,carryShare:0,opportunityShare:0,dvpMin:0,dvpSample:DEFAULTS.dvpSample,teamMatchupMin:0,targetsPerGameMin:0,carriesPerGameMin:0,avgHitQuarter:0,avgHitTime:720,requireOpponentData:false,edgeMin:c.edgeUsed??c.edge??preset.edgeMin,oddsSpread:c.spread??preset.oddsSpread,legOddsMin:c.legMin??preset.legOddsMin,legOddsMax:c.legMax??preset.legOddsMax,parlayOddsMin:c.totalMin??preset.parlayOddsMin,parlayOddsMax:c.totalMax??preset.parlayOddsMax,legsMin:c.minLegs??preset.legsMin,legsMax:c.maxLegs??preset.legsMax,lineMin:"",lineMax:"",uniquePlayers:true,avoidSameGame:true,modelEntitySearch:""});
  v.sets={};v.scope="";v.rules=[];v.weights={...DEFAULTS.weights};v.preset=preset.label;restoreDailyControls(v);state.slips=[];recalc();dailyEdit.starting=false;renderDailyDraft()
 }
-function dailyRowAllowed(r){return !dailyEdit||(dateCT(r.commenceTime)===dailyEdit.base.date&&Date.parse(r.commenceTime)>Date.now()&&!dailyEdit.bans.has(modelPropKey(r)))}
+function dailyRowAllowed(r){if(!dailyEdit)return true;const key=r.commenceTime;const dates=dailyEdit.dates||(dailyEdit.dates=new Map());if(!dates.has(key))dates.set(key,dateCT(key));return dates.get(key)===dailyEdit.base.date&&Date.parse(key)>Date.now()&&!dailyEdit.bans.has(modelPropKey(r))}
 function updateDailyDraft(){if(!dailyEdit||dailyEdit.starting||$("ladderChallengePanel").hidden)return;dailyEdit.dirty=true;const b=state.slips[0];dailyEdit.draft=b?{...dailyEdit.base,odds:b.odds,confidence:b.score,estimatedProbability:b.modelProb,legs:b.legs.map(x=>({...x.row,key:modelPropKey(x.row),confidence:x.score,estimatedProbability:x.modelProb,result:{status:"pending"}})),selectionTier:"Custom criteria",status:"pending"}:null;renderDailyDraft()}
 function dailyHeader(p){const b=$("dailyLockButton"),n=$("dailyEditStatus");if(!b||!n)return;b.hidden=!p||state.modelHistorical;n.hidden=b.hidden;if(!p)return;b.textContent=p.manualLocked?"Locked":"Lock";b.disabled=!!p.manualLocked||locking||!dailyEdit?.draft||Date.now()>=dailyDeadline(p);n.textContent=p.manualLocked?"Shared lock":Date.now()>=dailyDeadline(p)?"Editing closed":dailyEdit?"Adjust criteria · then lock":"Read only"}
 function renderDailyDraft(){
  if(!dailyEdit)return;const {base,draft:p,bans,dirty}=dailyEdit;
  $("ladderPickMeta").textContent=(p?.selectionTier||base.selectionTier||"Custom criteria")+" · "+(dirty?"Edited draft":"Editable draft");
- $("ladderPrev").disabled=true;$("ladderNext").disabled=true;
+ $("ladderPrev").disabled=dailyEdit.kind==="longshot"||state.ladderIndex<=0;$("ladderNext").disabled=true;
  const body=$("ladderPickBody");body.innerHTML=p?'<article class="ladder-slip"><div class="ladder-slip-summary"><div><span>PARLAY ODDS</span><strong>'+formatOdds(p.odds)+'</strong></div><div><span>MODEL CONFIDENCE</span><strong>'+pct(Number(p.confidence),1)+'</strong></div><div><span>EST. HIT PROB.</span><strong>'+pct(Number(p.estimatedProbability)*100,1)+'</strong></div><div><span>STATUS</span><strong>DRAFT</strong></div></div><div class="ladder-legs">'+p.legs.map(ladderLegHtml).join("")+'</div></article>':'<div class="ladder-awaiting"><strong>No slip fits these criteria.</strong></div>';
  if(p)body.querySelectorAll(".ladder-leg").forEach((el,i)=>{const b=document.createElement("button");b.type="button";b.className="daily-ban-leg";b.textContent="Ban leg";b.dataset.dailyBan=modelPropKey(p.legs[i]);el.querySelector(".ladder-leg-result").appendChild(b)});
  if(bans.size){const line=document.createElement("div");line.className="daily-ban-list";line.textContent=bans.size+" excluded leg(s) ";const b=document.createElement("button");b.type="button";b.dataset.dailyClear="1";b.textContent="Clear bans";line.appendChild(b);body.appendChild(line)}
@@ -2062,7 +2062,7 @@ async function submitDailyLock(){
  const token=input.value.trim();if(!token){err.textContent="Enter a GitHub token.";return}
  if(Date.now()>=dailyDeadline(p)||p.legs.some(l=>!(Date.parse(l.commenceTime)>Date.now()))){err.textContent="The slate has started.";return}
  locking=true;btn.disabled=true;err.textContent="Saving shared lock…";
- try{const locked={...p,manualLocked:true,lockedAt:new Date().toISOString(),manualControls:captureDailyControls(),bannedLegs:[...e.bans],selectionTier:e.dirty?"Manual lock":p.selectionTier};const content=btoa(Array.from(new TextEncoder().encode(JSON.stringify({schemaVersion:1,pick:locked})+"\n"),x=>String.fromCharCode(x)).join(""));
+ try{const locked={...p,manualLocked:true,lockedAt:new Date().toISOString(),manualControls:(()=>{const c=captureDailyControls();delete c.inputs.modelEntitySearch;return c})(),bannedLegs:[...e.bans],selectionTier:e.dirty?"Manual lock":p.selectionTier};const content=btoa(Array.from(new TextEncoder().encode(JSON.stringify({schemaVersion:1,pick:locked})+"\n"),x=>String.fromCharCode(x)).join(""));
  const res=await fetch("https://api.github.com/repos/"+lockRepo+"/contents/"+lockDir+"/"+p.date+"-"+p.kind+".json",{method:"PUT",headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","Content-Type":"application/json","X-GitHub-Api-Version":"2022-11-28"},body:JSON.stringify({message:"Lock NBA "+p.kind+" "+p.date,content,branch:"main"})});
  if(!res.ok){if([409,422].includes(res.status)&&await readSharedLock(p.date,p.kind)){input.value="";$("dailyLockDialog").close();applySharedLocks();return}throw Error("GitHub save failed (HTTP "+res.status+"). Check repository Contents read/write access.")}
  sharedLocks.set(lockKey(p.date,p.kind),locked);input.value="";$("dailyLockDialog").close();applySharedLocks();renderLadderLaunch();if(state.nbaPickPanel==="longshot")renderLongShot();else renderLadderPick()
@@ -2213,8 +2213,8 @@ function bind(){
   });
   $("todayPickButton").addEventListener("click",toggleLadderPanel);
   $("longShotButton").addEventListener("click",()=>{if(NBA_MODE){const close=!$("ladderChallengePanel").hidden&&state.nbaPickPanel==="longshot";endDaily();if(close){$("ladderChallengePanel").hidden=true;return;}}state.nbaPickPanel="longshot";renderLongShot();if(NBA_MODE)beginDaily("longshot");});
-  $("ladderPrev").addEventListener("click",()=>{if(state.ladderIndex<=0)return;state.ladderIndex--;renderLadderPick()});
-  $("ladderNext").addEventListener("click",()=>{const n=ladderChronologicalPicks().length;if(state.ladderIndex>=n-1)return;state.ladderIndex++;renderLadderPick()});
+  $("ladderPrev").addEventListener("click",()=>{if(state.ladderIndex<=0)return;if(NBA_MODE)endDaily();state.ladderIndex--;renderLadderPick()});
+  $("ladderNext").addEventListener("click",()=>{const n=ladderChronologicalPicks().length;if(state.ladderIndex>=n-1)return;state.ladderIndex++;renderLadderPick();if(NBA_MODE&&ladderChronologicalPicks()[state.ladderIndex]?.date===localDateKey())beginDaily("ladder")});
   $("modelPresetButton").addEventListener("click",e=>{e.stopPropagation();togglePresetPopover()});
   $("modelPresetPopover").addEventListener("click",e=>{
     const option=e.target.closest("[data-preset]");if(!option)return;

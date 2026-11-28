@@ -353,6 +353,47 @@ def select_pick(events,learning,kind):
             return {"kind":kind,"odds":american(d),"confidence":s/len(legs),"estimatedProbability":p,"legs":legs,"status":"pending","targetOdds":"~+100" if kind=="ladder" else "~+1000","selectionTier":tier,"ruleVersion":PICK_RULE_VERSION,"constraints":{**rule,"historyUsed":history,"edgeUsed":min_edge},"legOddsSpread":hi-lo}
     return None
 
+
+MANUAL_LOCKS=Path("data/manual-nba-picks")
+
+def import_manual_locks(picks):
+    """A repository file is the canonical owner-approved selection.
+    Preserve the graded copy across refreshes and never regenerate its legs.
+    """
+    picks.setdefault("picks",[])
+    for path in sorted(MANUAL_LOCKS.glob("*.json")):
+        record=load(path,{})
+        pick=record.get("pick") or {}
+        kind,date=pick.get("kind"),pick.get("date")
+        locked=dt(pick.get("lockedAt"))
+        legs=pick.get("legs") or []
+        if record.get("schemaVersion")!=1 or not pick.get("manualLocked") or kind not in ("ladder","longshot") or not isinstance(date,str) or path.name!=f"{date}-{kind}.json" or not locked or not legs:continue
+        if locked.astimezone(CENTRAL).date().isoformat()!=date:continue
+        if any(not leg.get("espnEventId") or not dt(leg.get("commenceTime")) or dt(leg["commenceTime"])<=locked or dt(leg["commenceTime"]).astimezone(CENTRAL).date().isoformat()!=date for leg in legs):continue
+        old=next((x for x in picks["picks"] if x.get("date")==date and x.get("kind")==kind),None)
+        if old and old.get("manualLocked") and old.get("lockedAt")==pick.get("lockedAt"):continue
+        if old:
+            picks.setdefault("superseded",[]).append({**old,"supersededAt":pick["lockedAt"],"reason":"Owner manual lock"})
+            picks["picks"].remove(old)
+        picks["picks"].append(pick)
+        picks["prepared"]=[x for x in picks.get("prepared",[]) if (x.get("date"),x.get("kind"))!=(date,kind)]
+        print(f"Imported shared NBA {kind} lock for {date}")
+
+def sync_manual_archives(picks):
+    """Store the owner-approved pick in the frozen day archive; retain the
+    original pregame board and update only the selected slip and its grades."""
+    for pick in picks.get("picks",[]):
+        if not pick.get("manualLocked"):continue
+        path=ROOT/(pick["date"]+".json")
+        snap=load(path,{})
+        if not snap.get("pregameVerified"):continue
+        frozen=snap.setdefault("ladderSnapshot",{"picks":[]}).setdefault("picks",[])
+        previous=next((p for p in frozen if p.get("date")==pick["date"] and p.get("kind")==pick["kind"]),None)
+        if previous==pick:continue
+        if previous:frozen.remove(previous)
+        frozen.append(pick);save(path,snap)
+
+
 def promote_prepared(picks,now):
     """Promote the exact staged selections; never reselect after their release."""
     pending=[]
@@ -375,7 +416,7 @@ def update_daily_release(payload,stats,teams_payload,learning,picks,now,first,pu
     events=[e for e in payload.get("events",[]) if e.get("verifiedNBA") and e.get("espnEventId") and dt(e.get("commenceTime")) and dt(e["commenceTime"])>now and dt(e["commenceTime"]).astimezone(CENTRAL).date().isoformat()==local]
     path=ROOT/(local+".json")
     snap=load(path,{})
-    obsolete={p.get("kind"):p for p in picks["picks"] if p.get("date")==local and p.get("ruleVersion")!=PICK_RULE_VERSION and p.get("legs") and all(dt(l.get("commenceTime")) and dt(l["commenceTime"])>now for l in p["legs"])}
+    obsolete={p.get("kind"):p for p in picks["picks"] if p.get("date")==local and not p.get("manualLocked") and p.get("ruleVersion")!=PICK_RULE_VERSION and p.get("legs") and all(dt(l.get("commenceTime")) and dt(l["commenceTime"])>now for l in p["legs"])}
     published={p.get("kind") for p in picks["picks"] if p.get("date")==local and p.get("kind") not in obsolete}
     staged={p.get("kind"):p for p in picks.get("prepared",[]) if p.get("date")==local}
     # Stage early enough that a delayed scheduled run cannot delay website visibility.
@@ -420,6 +461,7 @@ def fast_release(now=None):
     """Release using the last verified board, before the expensive stats refresh."""
     now=now or datetime.now(timezone.utc)
     picks=load(PICKS,{"picks":[]})
+    import_manual_locks(picks)
     payload=load(Path("data/nba-odds.json"),{})
     schedule=picks.get("schedule") or {}
     first=dt(schedule.get("firstGameAt")) if schedule.get("date")==now.astimezone(CENTRAL).date().isoformat() else None
@@ -427,10 +469,11 @@ def fast_release(now=None):
         verified=[dt(e.get("commenceTime")) for e in payload.get("events",[]) if e.get("verifiedNBA") and e.get("espnEventId")]
         first=min((tip for tip in verified if tip and tip.astimezone(CENTRAL).date()==now.astimezone(CENTRAL).date()),default=None)
     if not first:
-        promote_prepared(picks,now);save(PICKS,picks);return
+        promote_prepared(picks,now);sync_manual_archives(picks);save(PICKS,picks);return
     # Do not generate using the cached board if the regular refresh has time to
     # replace it; stage or recover only when the data is from the current slate.
     update_daily_release(payload,load(Path("data/nba-stats.json"),{}),load(Path("data/nba-team-stats.json"),{}),load(LEARNING,{}),picks,now,first,first-PICK_LEAD_TIME)
+    sync_manual_archives(picks)
     save(PICKS,picks)
     update_archive_index(now)
 
@@ -472,6 +515,7 @@ def run(payload,stats,teams_payload,schedule,now):
         lm.main()
         learning=load(LEARNING,{})
     picks=load(PICKS,{"picks":[]})
+    import_manual_locks(picks)
     promote_prepared(picks,now)
     for pick in picks["picks"]:
         for leg in pick.get("legs") or []:
@@ -482,6 +526,7 @@ def run(payload,stats,teams_payload,schedule,now):
         pick["status"]="miss" if "miss" in statuses else "pending" if not statuses or "pending" in statuses else "push" if "push" in statuses else "hit"
     first,publish_at=daily_pick_window(schedule,now)
     update_daily_release(payload,stats,teams_payload,learning,picks,now,first,publish_at)
+    sync_manual_archives(picks)
     save(PICKS,picks)
     days=[]
     for path in sorted(ROOT.glob("20??-??-??.json"),reverse=True):

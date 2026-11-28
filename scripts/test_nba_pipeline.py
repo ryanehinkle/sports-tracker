@@ -81,6 +81,24 @@ class NBAParityTests(unittest.TestCase):
             self.assertTrue(all(x["odds"]==120 for x in longshot["legs"]))
             self.assertIsNone(select_pick([event(i,[790,-10000]) for i in range(3)],{},"longshot"))
             self.assertIsNone(select_pick([event(i,[-380]) for i in range(2)],{},"ladder"))
+    def test_manual_lock_import(self):
+        import tempfile, json
+        from pathlib import Path
+        from unittest.mock import patch
+        from nba_pipeline import import_manual_locks
+        pick={"date":"2026-11-28","kind":"ladder","manualLocked":True,"lockedAt":"2026-11-28T20:30:00Z","legs":[{"espnEventId":"1","commenceTime":"2026-11-28T22:00:00Z","result":{"status":"pending"}}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)
+            (path/"2026-11-28-ladder.json").write_text(json.dumps({"schemaVersion":1,"pick":pick}))
+            picks={"picks":[{"date":pick["date"],"kind":"ladder","legs":[]}],"prepared":[]}
+            with patch("nba_pipeline.MANUAL_LOCKS",path):
+                import_manual_locks(picks)
+                self.assertEqual(picks["picks"],[pick])
+                self.assertEqual(len(picks["superseded"]),1)
+                picks["picks"][0]["legs"][0]["result"]["status"]="hit"
+                import_manual_locks(picks)
+                self.assertEqual(picks["picks"][0]["legs"][0]["result"]["status"],"hit")
+                self.assertEqual(len(picks["superseded"]),1)
     def test_feature_size(self):
         self.assertEqual(len(feature_vector({"scope":"player","metric":"points"},.5)),len(NBA_FEATURES))
 if __name__=="__main__":unittest.main()
