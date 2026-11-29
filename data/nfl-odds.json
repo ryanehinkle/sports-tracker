@@ -237364,34 +237364,13 @@
           "marketId": "734.199565998",
           "selectionId": "16555258",
           "hitRates": {
-            "l5": {
-              "pct": 0,
-              "hits": 0,
-              "total": 5
-            },
-            "l10": {
-              "pct": 20,
-              "hits": 2,
-              "total": 10
-            },
+            "l5": null,
+            "l10": null,
             "h2h": null,
-            "current": {
-              "pct": 18,
-              "hits": 2,
-              "total": 11
-            },
-            "previous": {
-              "pct": 10,
-              "hits": 1,
-              "total": 10
-            }
+            "current": null,
+            "previous": null
           },
-          "avgHitTime": {
-            "elapsedSeconds": 2753.0,
-            "sample": 2,
-            "hits": 2,
-            "season": 2026
-          }
+          "avgHitTime": null
         },
         {
           "scope": "player",
