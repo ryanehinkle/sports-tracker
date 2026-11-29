@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T08:55:17.788694+00:00",
+  "updatedAt": "2026-11-29T17:56:44.085512+00:00",
   "picks": [
     {
       "day": 1,
@@ -11771,6 +11771,962 @@
             "status": "miss",
             "actual": 7.0,
             "gradedAt": "2026-11-28T02:45:51.120115+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 17,
+      "day": 1,
+      "provisionalDay": false,
+      "date": "2026-11-29",
+      "slot": "noon",
+      "slotLabel": "Noon slate",
+      "slotOrder": 1,
+      "createdAt": "2026-11-29T17:56:44.085512+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -100,
+      "decimalOdds": 1.995733,
+      "estimatedProbability": 0.660329,
+      "confidence": 87.1,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "scope": "team",
+          "line": 21.5,
+          "decimalOdds": 1.303030303030303,
+          "odds": -330,
+          "selection": "Cover",
+          "matchup": "TEN @ JAX",
+          "player": "",
+          "awayAbbr": "TEN",
+          "teamMarketType": "spread",
+          "headshot": "",
+          "market": "Alt Spread",
+          "team": "TEN",
+          "commenceTime": "2026-11-29T18:01:00.000Z",
+          "eventId": "36331654",
+          "teamName": "Tennessee Titans",
+          "position": "TEAM",
+          "homeAbbr": "JAX",
+          "proposition": "TEN +21.5 Alt Spread",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": {
+              "hits": 1,
+              "total": 3,
+              "pct": 33.3
+            },
+            "current": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "previous": {
+              "hits": 13,
+              "total": 17,
+              "pct": 76.5
+            }
+          },
+          "key": "36331654\u00a6TEN\u00a6Alt Spread\u00a6Cover\u00a621.5\u00a6TEN +21.5 Alt Spread",
+          "confidence": 85.6,
+          "estimatedProbability": 0.856206,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "team",
+          "line": 17.5,
+          "decimalOdds": 1.344827586206897,
+          "odds": -290,
+          "selection": "Cover",
+          "matchup": "NO @ CIN",
+          "player": "",
+          "awayAbbr": "NO",
+          "teamMarketType": "spread",
+          "headshot": "",
+          "market": "Alt Spread",
+          "team": "NO",
+          "commenceTime": "2026-11-29T18:01:00.000Z",
+          "eventId": "36331649",
+          "teamName": "New Orleans Saints",
+          "position": "TEAM",
+          "homeAbbr": "CIN",
+          "proposition": "NO +17.5 Alt Spread",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "previous": {
+              "hits": 14,
+              "total": 17,
+              "pct": 82.4
+            }
+          },
+          "key": "36331649\u00a6NO\u00a6Alt Spread\u00a6Cover\u00a617.5\u00a6NO +17.5 Alt Spread",
+          "confidence": 86.1,
+          "estimatedProbability": 0.86117,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "team",
+          "line": 17.5,
+          "decimalOdds": 1.138888888888889,
+          "odds": -720,
+          "selection": "Cover",
+          "matchup": "NYJ @ MIA",
+          "player": "",
+          "awayAbbr": "NYJ",
+          "teamMarketType": "spread",
+          "headshot": "",
+          "market": "Alt Spread",
+          "team": "MIA",
+          "commenceTime": "2026-11-29T18:01:00.000Z",
+          "eventId": "36331653",
+          "teamName": "Miami Dolphins",
+          "position": "TEAM",
+          "homeAbbr": "MIA",
+          "proposition": "MIA +17.5 Alt Spread",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": {
+              "hits": 3,
+              "total": 3,
+              "pct": 100.0
+            },
+            "current": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "previous": {
+              "hits": 12,
+              "total": 17,
+              "pct": 70.6
+            }
+          },
+          "key": "36331653\u00a6MIA\u00a6Alt Spread\u00a6Cover\u00a617.5\u00a6MIA +17.5 Alt Spread",
+          "confidence": 89.6,
+          "estimatedProbability": 0.895557,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 17,
+      "day": 2,
+      "provisionalDay": true,
+      "date": "2026-11-29",
+      "slot": "mid",
+      "slotLabel": "Mid-afternoon slate",
+      "slotOrder": 2,
+      "createdAt": "2026-11-29T17:56:44.085512+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -100,
+      "decimalOdds": 1.999478,
+      "estimatedProbability": 0.621402,
+      "confidence": 90.9,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "scope": "player",
+          "line": 4.5,
+          "decimalOdds": 1.181818181818182,
+          "odds": -550,
+          "selection": "Over",
+          "matchup": "WSH @ ARI",
+          "player": "Trey McBride",
+          "awayAbbr": "WSH",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
+          "market": "Receptions",
+          "team": "ARI",
+          "commenceTime": "2026-11-29T21:26:00.000Z",
+          "eventId": "36331657",
+          "position": "TE",
+          "homeAbbr": "ARI",
+          "proposition": "Over 4.5 Receptions",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 11,
+              "total": 11
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "key": "36331657\u00a6Trey McBride\u00a6Receptions\u00a6Over\u00a64.5\u00a6Over 4.5 Receptions",
+          "confidence": 90.0,
+          "estimatedProbability": 0.900397,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "team",
+          "line": 13.5,
+          "decimalOdds": 1.105263157894737,
+          "odds": -950,
+          "selection": "Cover",
+          "matchup": "SEA @ SF",
+          "player": "",
+          "awayAbbr": "SEA",
+          "teamMarketType": "spread",
+          "headshot": "",
+          "market": "Alt Spread",
+          "team": "SF",
+          "commenceTime": "2026-11-29T21:26:00.000Z",
+          "eventId": "36331655",
+          "teamName": "San Francisco 49ers",
+          "position": "TEAM",
+          "homeAbbr": "SF",
+          "proposition": "SF +13.5 Alt Spread",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": {
+              "hits": 3,
+              "total": 3,
+              "pct": 100.0
+            },
+            "current": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "previous": {
+              "hits": 16,
+              "total": 17,
+              "pct": 94.1
+            }
+          },
+          "key": "36331655\u00a6SF\u00a6Alt Spread\u00a6Cover\u00a613.5\u00a6SF +13.5 Alt Spread",
+          "confidence": 93.2,
+          "estimatedProbability": 0.93246,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 49.5,
+          "decimalOdds": 1.090909090909091,
+          "odds": -1100,
+          "selection": "Over",
+          "matchup": "SEA @ SF",
+          "player": "Jaxon Smith-Njigba",
+          "awayAbbr": "SEA",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
+          "market": "Receiving Yards",
+          "team": "SEA",
+          "commenceTime": "2026-11-29T21:26:00.000Z",
+          "eventId": "36331655",
+          "position": "WR",
+          "homeAbbr": "SF",
+          "proposition": "Over 49.5 Receiving Yards",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "key": "36331655\u00a6Jaxon Smith-Njigba\u00a6Receiving Yards\u00a6Over\u00a649.5\u00a6Over 49.5 Receiving Yards",
+          "confidence": 92.3,
+          "estimatedProbability": 0.923399,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 4.5,
+          "decimalOdds": 1.133333333333333,
+          "odds": -750,
+          "selection": "Over",
+          "matchup": "SEA @ SF",
+          "player": "Cooper Kupp",
+          "awayAbbr": "SEA",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2977187.png",
+          "market": "Receiving Yards",
+          "team": "SEA",
+          "commenceTime": "2026-11-29T21:26:00.000Z",
+          "eventId": "36331655",
+          "position": "WR",
+          "homeAbbr": "SF",
+          "proposition": "Over 4.5 Receiving Yards",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 16,
+              "total": 16
+            }
+          },
+          "key": "36331655\u00a6Cooper Kupp\u00a6Receiving Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Receiving Yards",
+          "confidence": 91.9,
+          "estimatedProbability": 0.919351,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 24.5,
+          "decimalOdds": 1.238095238095238,
+          "odds": -420,
+          "selection": "Over",
+          "matchup": "WSH @ ARI",
+          "player": "Stefon Diggs",
+          "awayAbbr": "WSH",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2976212.png",
+          "market": "Receiving Yards",
+          "team": "WSH",
+          "commenceTime": "2026-11-29T21:26:00.000Z",
+          "eventId": "36331657",
+          "position": "WR",
+          "homeAbbr": "ARI",
+          "proposition": "Over 24.5 Receiving Yards",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 9,
+              "total": 9
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "key": "36331657\u00a6Stefon Diggs\u00a6Receiving Yards\u00a6Over\u00a624.5\u00a6Over 24.5 Receiving Yards",
+          "confidence": 87.2,
+          "estimatedProbability": 0.871843,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 17,
+      "day": 3,
+      "provisionalDay": true,
+      "date": "2026-11-29",
+      "slot": "snf",
+      "slotLabel": "Sunday Night Football",
+      "slotOrder": 3,
+      "createdAt": "2026-11-29T17:56:44.085512+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -102,
+      "decimalOdds": 1.976786,
+      "estimatedProbability": 0.520813,
+      "confidence": 85.0,
+      "selectionTier": "Relaxed history",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "scope": "team",
+          "line": 17.5,
+          "decimalOdds": 1.138888888888889,
+          "odds": -720,
+          "selection": "Cover",
+          "matchup": "LV @ CLE",
+          "player": "",
+          "awayAbbr": "LV",
+          "teamMarketType": "spread",
+          "headshot": "",
+          "market": "Alt Spread",
+          "team": "LV",
+          "commenceTime": "2026-11-30T01:21:00.000Z",
+          "eventId": "36331651",
+          "teamName": "Las Vegas Raiders",
+          "position": "TEAM",
+          "homeAbbr": "CLE",
+          "proposition": "LV +17.5 Alt Spread",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "hits": 4,
+              "total": 5,
+              "pct": 80.0
+            },
+            "l10": {
+              "hits": 8,
+              "total": 10,
+              "pct": 80.0
+            },
+            "h2h": {
+              "hits": 1,
+              "total": 1,
+              "pct": 100.0
+            },
+            "current": {
+              "hits": 9,
+              "total": 11,
+              "pct": 81.8
+            },
+            "previous": {
+              "hits": 13,
+              "total": 17,
+              "pct": 76.5
+            }
+          },
+          "key": "36331651\u00a6LV\u00a6Alt Spread\u00a6Cover\u00a617.5\u00a6LV +17.5 Alt Spread",
+          "confidence": 87.6,
+          "estimatedProbability": 0.876374,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 3.5,
+          "decimalOdds": 1.227272727272727,
+          "odds": -440,
+          "selection": "Over",
+          "matchup": "LV @ CLE",
+          "player": "Brock Bowers",
+          "awayAbbr": "LV",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png",
+          "market": "Receptions",
+          "team": "LV",
+          "commenceTime": "2026-11-30T01:21:00.000Z",
+          "eventId": "36331651",
+          "position": "TE",
+          "homeAbbr": "CLE",
+          "proposition": "Over 3.5 Receptions",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 88,
+              "hits": 7,
+              "total": 8
+            },
+            "previous": {
+              "pct": 92,
+              "hits": 11,
+              "total": 12
+            }
+          },
+          "key": "36331651\u00a6Brock Bowers\u00a6Receptions\u00a6Over\u00a63.5\u00a6Over 3.5 Receptions",
+          "confidence": 83.4,
+          "estimatedProbability": 0.833909,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 4.5,
+          "decimalOdds": 1.1,
+          "odds": -1000,
+          "selection": "Over",
+          "matchup": "LV @ CLE",
+          "player": "Tre Tucker",
+          "awayAbbr": "LV",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428718.png",
+          "market": "Receiving Yards",
+          "team": "LV",
+          "commenceTime": "2026-11-30T01:21:00.000Z",
+          "eventId": "36331651",
+          "position": "WR",
+          "homeAbbr": "CLE",
+          "proposition": "Over 4.5 Receiving Yards",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "key": "36331651\u00a6Tre Tucker\u00a6Receiving Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Receiving Yards",
+          "confidence": 87.2,
+          "estimatedProbability": 0.872263,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 0.5,
+          "decimalOdds": 1.285714285714286,
+          "odds": -350,
+          "selection": "Over",
+          "matchup": "LV @ CLE",
+          "player": "Quinshon Judkins",
+          "awayAbbr": "LV",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685702.png",
+          "market": "Receptions",
+          "team": "CLE",
+          "commenceTime": "2026-11-30T01:21:00.000Z",
+          "eventId": "36331651",
+          "position": "RB",
+          "homeAbbr": "CLE",
+          "proposition": "Over 0.5 Receptions",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 100,
+              "hits": 9,
+              "total": 9
+            },
+            "previous": {
+              "pct": 71,
+              "hits": 10,
+              "total": 14
+            }
+          },
+          "key": "36331651\u00a6Quinshon Judkins\u00a6Receptions\u00a6Over\u00a60.5\u00a6Over 0.5 Receptions",
+          "confidence": 81.7,
+          "estimatedProbability": 0.817008,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-11-29",
+      "slot": "all-sunday",
+      "slotLabel": "Full Sunday slate",
+      "slotOrder": 99,
+      "createdAt": "2026-11-29T17:56:44.085512+00:00",
+      "target": "Sunday Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1017,
+      "decimalOdds": 11.173945,
+      "estimatedProbability": 0.280409,
+      "confidence": 77.8,
+      "selectionTier": "Best available +1000",
+      "simulations": 120000,
+      "status": "pending",
+      "legs": [
+        {
+          "scope": "player",
+          "line": 2.5,
+          "decimalOdds": 1.2,
+          "odds": -500,
+          "selection": "Over",
+          "matchup": "WSH @ ARI",
+          "player": "Stefon Diggs",
+          "awayAbbr": "WSH",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2976212.png",
+          "market": "Receptions",
+          "team": "WSH",
+          "commenceTime": "2026-11-29T21:26:00.000Z",
+          "eventId": "36331657",
+          "position": "WR",
+          "homeAbbr": "ARI",
+          "proposition": "Over 2.5 Receptions",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 9,
+              "total": 9
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "key": "36331657\u00a6Stefon Diggs\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 89.6,
+          "estimatedProbability": 0.895561,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 0.5,
+          "decimalOdds": 1.714285714285714,
+          "odds": -140,
+          "selection": "Yes",
+          "matchup": "SEA @ SF",
+          "player": "Christian McCaffrey",
+          "awayAbbr": "SEA",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png",
+          "market": "Any Time Touchdown Scorer",
+          "team": "SF",
+          "commenceTime": "2026-11-29T21:26:00.000Z",
+          "eventId": "36331655",
+          "position": "RB",
+          "homeAbbr": "SF",
+          "proposition": "Any Time Touchdown Scorer",
+          "alternate": false,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 33,
+              "hits": 1,
+              "total": 3
+            },
+            "current": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "previous": {
+              "pct": 71,
+              "hits": 12,
+              "total": 17
+            }
+          },
+          "key": "36331655\u00a6Christian McCaffrey\u00a6Any Time Touchdown Scorer\u00a6Yes\u00a60.5\u00a6Any Time Touchdown Scorer",
+          "confidence": 73.7,
+          "estimatedProbability": 0.736825,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 0.5,
+          "decimalOdds": 1.735294117647059,
+          "odds": -136,
+          "selection": "Over",
+          "matchup": "TEN @ JAX",
+          "player": "Xavier Restrepo",
+          "awayAbbr": "TEN",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431353.png",
+          "market": "Receptions",
+          "team": "TEN",
+          "commenceTime": "2026-11-29T18:01:00.000Z",
+          "eventId": "36331654",
+          "position": "WR",
+          "homeAbbr": "JAX",
+          "proposition": "Over 0.5 Receptions",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 67,
+              "hits": 2,
+              "total": 3
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            }
+          },
+          "key": "36331654\u00a6Xavier Restrepo\u00a6Receptions\u00a6Over\u00a60.5\u00a6Over 0.5 Receptions",
+          "confidence": 71.9,
+          "estimatedProbability": 0.718678,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 1.5,
+          "decimalOdds": 1.769230769230769,
+          "odds": -130,
+          "selection": "Under",
+          "matchup": "TEN @ JAX",
+          "player": "Chris Rodriguez Jr.",
+          "awayAbbr": "TEN",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362619.png",
+          "market": "Total Receptions",
+          "team": "JAX",
+          "commenceTime": "2026-11-29T18:01:00.000Z",
+          "eventId": "36331654",
+          "position": "RB",
+          "homeAbbr": "JAX",
+          "proposition": "Under 1.5 Total Receptions",
+          "alternate": false,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            }
+          },
+          "key": "36331654\u00a6Chris Rodriguez Jr.\u00a6Total Receptions\u00a6Under\u00a61.5\u00a6Under 1.5 Total Receptions",
+          "confidence": 75.7,
+          "estimatedProbability": 0.757481,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "line": 3.5,
+          "decimalOdds": 1.769230769230769,
+          "odds": -130,
+          "selection": "Under",
+          "matchup": "TEN @ JAX",
+          "player": "Josh Cameron",
+          "awayAbbr": "TEN",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4879194.png",
+          "market": "Total Receptions",
+          "team": "JAX",
+          "commenceTime": "2026-11-29T18:01:00.000Z",
+          "eventId": "36331654",
+          "position": "WR",
+          "homeAbbr": "JAX",
+          "proposition": "Under 3.5 Total Receptions",
+          "alternate": false,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "previous": null
+          },
+          "key": "36331654\u00a6Josh Cameron\u00a6Total Receptions\u00a6Under\u00a63.5\u00a6Under 3.5 Total Receptions",
+          "confidence": 78.1,
+          "estimatedProbability": 0.780597,
+          "result": {
+            "status": "pending"
           }
         }
       ]
