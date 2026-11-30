@@ -234,6 +234,7 @@ function applyModelBundle(bundle,{historical=false,date="live",manifest=null}={}
   state.season=stats.season||new Date().getFullYear();state.players=stats.players||[];state.teams=teams.teams||[];state.teamRaw=teams;state.calibration=bundle.calibration||null;state.learning=bundle.learning||null;
   state.playerByName=new Map(state.players.map(p=>[norm(p.name),p]));state.odds=flattenOdds(odds);
   state.ladderData=archivedLadderData(bundle.ladder||{picks:[]});
+  if(historical)signalSetOpen(false);else signalReconcile();signalRender();
   resetModelCaches();buildPricePairs();buildUsage();buildDvp();buildTeamProfiles();fillSelects();renderLadderLaunch();if(!$("ladderChallengePanel").hidden)renderLadderPick();renderModelDateOptions();
   $("modelResultHead").hidden=!historical;
   document.body.classList.toggle("model-history-mode",historical);
@@ -1444,6 +1445,36 @@ function setSignalSort(key){
   renderSignalSortHeaders();
   renderSignals();
 }
+
+const signalStorage=NBA_MODE?"nbaModelParlayV1":"nflModelParlayV1";
+let signalLegs=[],signalOpen=false;
+function signalSave(){try{localStorage.setItem(signalStorage,JSON.stringify(signalLegs))}catch(_){}}
+function signalFamily(r){return r.teamMarketType==="moneyline"||String(r.market).toLowerCase()==="moneyline"?r.eventId+"|game|moneyline":modelSlipPropFamilyKey({row:r,market:r._marketLabel||r.market})}
+function signalAvailable(r,now=Date.now()){const d=rowDecimalOdds(r),t=Date.parse(r.commenceTime);return r.available!==false&&!!r.eventId&&Math.abs(Number(r.odds))>=100&&Number.isFinite(d)&&d>1&&Number.isFinite(t)&&t>now}
+function signalMath(legs,now=Date.now()){if(!legs.length||legs.some(r=>!signalAvailable(r,now)))return null;const d=legs.reduce((a,r)=>a*rowDecimalOdds(r),1);return Number.isFinite(d)?{odds:decimalToAmerican(d),implied:1/d,same:new Set(legs.map(r=>r.eventId)).size<legs.length}:null}
+function signalSnapshot(r){return {...r,key:modelPropKey(r),headshot:r.headshot||state.playerByName.get(norm(r.player))?.headshot||"",available:true}}
+function signalReconcile(){if(state.modelHistorical)return;const current=new Map(state.odds.map(r=>[modelPropKey(r),r]));signalLegs=signalLegs.map(l=>{const r=current.get(l.key);return r&&signalAvailable(r)?signalSnapshot(r):{...l,available:false}});signalSave()}
+function signalSelected(key){return signalLegs.some(r=>r.key===key)}
+function signalAdd(r){const key=modelPropKey(r);if(signalSelected(key))signalLegs=signalLegs.filter(l=>l.key!==key);else if(signalAvailable(r)){signalLegs=signalLegs.filter(l=>signalFamily(l)!==signalFamily(r));signalLegs.push(signalSnapshot(r))}signalSave();signalRender();signalSync()}
+function signalButton(r){const on=signalSelected(modelPropKey(r));return '<button type="button" class="parlay-add-button model-parlay-add'+(on?' selected':'')+'" data-model-parlay-key="'+esc(modelPropKey(r))+'" aria-pressed="'+on+'" aria-label="'+esc((on?"Remove ":"Add ")+modelEntityName(r))+'"'+(!on&&!signalAvailable(r)?' disabled':'')+'>'+(on?"✓":"+")+'</button>'}
+function signalSync(){$("signalBody").querySelectorAll("[data-model-parlay-key]").forEach(b=>{const on=signalSelected(b.dataset.modelParlayKey);b.classList.toggle("selected",on);b.textContent=on?"✓":"+";b.setAttribute("aria-pressed",String(on));b.closest("tr")?.classList.toggle("model-parlay-selected",signalOpen&&on)})}
+function signalLayout(){if(!signalOpen)return;const panel=$("modelParlayPanel"),rect=$("modelSignalCard").getBoundingClientRect(),outside=window.innerWidth-rect.right>=366&&window.innerWidth>980;panel.classList.toggle("in-gutter",outside);if(outside){panel.style.left=(rect.right+14)+"px";panel.style.top=Math.max(12,Math.min(rect.top,window.innerHeight-430))+"px"}else{panel.style.removeProperty("left");panel.style.removeProperty("top")}}
+function signalSetOpen(open){signalOpen=!!open&&!state.modelHistorical;const p=$("modelParlayPanel"),b=$("modelParlayButton");$("modelSignalCard").classList.toggle("model-parlay-mode",signalOpen);p.classList.toggle("open",signalOpen);p.inert=!signalOpen;p.setAttribute("aria-hidden",String(!signalOpen));b.classList.toggle("active",signalOpen);b.setAttribute("aria-expanded",String(signalOpen));signalRender();signalSync();signalLayout()}
+function signalRender(){
+ const count=signalLegs.length,stats=signalMath(signalLegs),price=stats?formatOdds(stats.odds):"—";
+ $("modelParlayButton").disabled=state.modelHistorical;$("modelParlayCount").hidden=!count;$("modelParlayCount").textContent=count;$("modelParlayLegCount").textContent=count+" leg"+(count===1?"":"s");$("modelParlayClear").disabled=!count;$("modelParlayCombined").textContent=price;$("modelParlayFooterOdds").textContent=price;$("modelParlayProbability").textContent=stats?pct(stats.implied*100,1):"—";$("modelParlayOddsLabel").textContent=stats?.same?"Est. combined odds":"Combined odds";
+ $("modelParlayNote").textContent=!count?"":!stats?"Remove unavailable or started legs.":stats.same?"Same-game estimate; FanDuel may reprice or reject correlated legs.":"Calculated from the latest loaded FanDuel prices.";
+ const groups=new Map();for(const r of signalLegs){if(!groups.has(r.eventId))groups.set(r.eventId,[]);groups.get(r.eventId).push(r)}
+ $("modelParlayLegs").innerHTML=count?[...groups.values()].map(g=>'<section class="parlay-game-group"><div class="parlay-game-heading"><span class="parlay-matchup-logos"><img src="'+esc(modelTeamLogo(g[0].awayAbbr))+'" alt=""><img src="'+esc(modelTeamLogo(g[0].homeAbbr))+'" alt=""></span>'+esc(g[0].matchup||"Game")+'</div>'+g.map(r=>'<article class="parlay-leg'+(signalAvailable(r)?'':' unavailable')+'"><div class="model-parlay-visual">'+modelEntityVisual(r)+'</div><div class="parlay-leg-copy"><strong>'+esc(modelEntityName(r))+'</strong><span>'+esc(cleanDisplayProposition(r)||r.market)+'</span><small><b>FD</b> '+(signalAvailable(r)?formatOdds(r.odds):"Unavailable")+'</small></div><button type="button" class="parlay-remove-leg" data-model-parlay-remove="'+esc(r.key)+'" aria-label="Remove leg">×</button></article>').join("")+'</section>').join(""):'<div class="parlay-empty"><div class="parlay-empty-icon">+</div><strong>Build your parlay</strong><span>Add legs from the Signal Board.</span></div>';
+}
+function bindSignalParlay(){
+ try{const v=JSON.parse(localStorage.getItem(signalStorage)||"[]");signalLegs=Array.isArray(v)?v.filter(r=>r?.key&&r.eventId):[]}catch(_){}
+ $("modelParlayButton").onclick=()=>signalSetOpen(!signalOpen);$("modelParlayClose").onclick=()=>signalSetOpen(false);$("modelParlayClear").onclick=()=>{signalLegs=[];signalSave();signalRender();signalSync()};
+ $("signalBody").addEventListener("click",e=>{const b=e.target.closest("[data-model-parlay-key]");if(!b)return;e.preventDefault();e.stopPropagation();if(signalOpen){const r=state.chartRows.get(b.dataset.modelParlayKey);if(r)signalAdd(r)}});
+ $("modelParlayLegs").addEventListener("click",e=>{const b=e.target.closest("[data-model-parlay-remove]");if(b){signalLegs=signalLegs.filter(r=>r.key!==b.dataset.modelParlayRemove);signalSave();signalRender();signalSync()}});
+ window.addEventListener("resize",signalLayout,{passive:true});window.addEventListener("scroll",signalLayout,{passive:true});setInterval(()=>{if(signalOpen)signalRender()},60000);signalRender();
+}
+
 function renderSignals(){
   const rows=sortedSignalRows().slice(0,60);$("legBoardCount").textContent=fmt.format(rows.length);renderSignalSortHeaders();
   const colspan=state.modelHistorical?13:12;
@@ -1460,13 +1491,13 @@ function renderSignals(){
     const result=historicalResultForRow(r),memberships=slipMembershipFor(r);
     const resultCell=state.modelHistorical?'<td class="model-result-cell">'+modelResultBadge(result,true)+(memberships.length?'<small class="slip-membership">Slip '+memberships.join(" • ")+'</small>':"")+'</td>':"";
     return '<tr class="model-board-row model-prop-trigger '+(state.modelHistorical?'historical-row result-'+esc(result.status):"")+'"'+rowAttrs+'><td><div class="signal-player">'+
-      modelEntityVisual(r,x.player)+'<div class="signal-copy"><strong>'+esc(entity)+'</strong><span>'+esc(cleanDisplayProposition(r)||x.market)+'</span><small>'+esc(r.scope==="game"?r.matchup:(x.team||(NBA_MODE?"NBA":"NFL"))+" vs "+(x.opp||"—"))+' • '+esc(x.pos||"—")+'</small></div></div></td>'+
+      modelEntityVisual(r,x.player)+(!state.modelHistorical?signalButton(r):"")+'<div class="signal-copy"><strong>'+esc(entity)+'</strong><span>'+esc(cleanDisplayProposition(r)||x.market)+'</span><small>'+esc(r.scope==="game"?r.matchup:(x.team||(NBA_MODE?"NBA":"NFL"))+" vs "+(x.opp||"—"))+' • '+esc(x.pos||"—")+'</small></div></div></td>'+
       '<td><span class="score-pill">'+x.score.toFixed(1)+'</span></td><td class="signal-odds"><strong>'+formatOdds(r.odds)+'</strong></td><td class="signal-margin">'+(x.lineMargin?'<strong class="'+(x.lineMargin.margin>=0?'margin-good':'margin-bad')+'">'+(x.lineMargin.margin>=0?'+':'')+x.lineMargin.margin.toFixed(1)+'</strong><small>'+x.lineMargin.average.toFixed(1)+' avg</small>':'—')+'</td>'+
       '<td class="signal-avg-hit">'+(x.avgHitTime?'<strong>'+esc(avgHitDisplay(x.avgHitTime))+'</strong><small>'+x.avgHitTime.sample+' hit'+(x.avgHitTime.sample===1?'':'s')+'</small>':'—')+'</td>'+resultCell+
       rateTd(x.rates.l5)+rateTd(x.rates.l10)+rateTd(x.rates.h2h)+rateTd(x.rates.current)+rateTd(x.rates.previous)+
       '<td class="'+metricClass(x.usageSignal*100)+'">'+esc(modelProfileText(x))+'</td>'+
       '<td class="'+metricClass(x.matchupSignal*100)+'">'+Math.round(x.matchupSignal*100)+'th'+(["team","game"].includes(r.scope)?' <small>all-team model</small>':x.dvpRow?' <small>(n='+x.dvpRow.samples+')</small>':"")+'</td></tr>';
-  }).join("");
+  }).join("");signalSync();
 }
 function slipHtml(s,i){
   let legs="";const legResults=[];
@@ -2201,7 +2232,7 @@ function renderLongShot(){
   }
 
 function bind(){
-  bindModelFilters();
+  bindModelFilters();bindSignalParlay();
   if(NBA_MODE){$("dailyLockButton").onclick=requestDailyLock;$("dailyLockSubmit").onclick=submitDailyLock;$("dailyLockCancel").onclick=()=>{$("dailyLockDialog").close()};$("dailyLockDialog").addEventListener("close",()=>{$("dailyLockToken").value=""});$("ladderPickBody").addEventListener("click",e=>{const b=e.target.closest("[data-daily-ban]"),c=e.target.closest("[data-daily-clear]");if(!dailyEdit||(!b&&!c))return;e.preventDefault();e.stopPropagation();if(b)dailyEdit.bans.add(b.dataset.dailyBan);else dailyEdit.bans.clear();recalc()});}
   $("signalTableHead").addEventListener("click",e=>{
     const th=e.target.closest("[data-signal-sort]");if(!th||th.hidden)return;
