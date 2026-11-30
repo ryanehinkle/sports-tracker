@@ -1145,11 +1145,16 @@ def _hit_rates_for_team_prop(event, prop, team_by_abbr, team_payload):
 
 def _clock_seconds(value):
     text = str(value or "").strip()
-    match = re.fullmatch(r"(\d+):(\d{2})", text)
-    if not match:
+    match = re.fullmatch(r"(\d+):(\d{2}(?:\.\d+)?)", text)
+    if match:
+        return int(match.group(1)) * 60 + float(match.group(2))
+    iso = re.fullmatch(r"PT(?:(\d+)M)?([\d.]+)S", text, re.I)
+    if iso:
+        return int(iso.group(1) or 0)*60+float(iso.group(2))
+    try:
+        return float(text)
+    except ValueError:
         return None
-    minutes, seconds = int(match.group(1)), int(match.group(2))
-    return minutes * 60 + seconds
 
 
 def _timing_elapsed_seconds(quarter, clock):

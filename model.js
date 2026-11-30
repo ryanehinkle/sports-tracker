@@ -1607,7 +1607,7 @@ function recalc(){
   const previousSlips=state.slips||[];
   const out=[];for(const row of state.odds){if(!dailyRowAllowed(row))continue;const x=analyze(row,cfg);if(x)out.push(x)}out.sort((a,b)=>b.score-a.score||b.edge-a.edge);state.eligible=out;state.chartRows=new Map(state.odds.map(row=>[modelPropKey(row),row]));for(const pick of state.ladderData&&state.ladderData.picks||[])for(const leg of pick.legs||[])state.chartRows.set(String(leg.key||modelPropKey(leg)),leg);state.slips=generateSlips(out,cfg,previousSlips);buildSlipMembership();state.slipPage=0;renderSummary();renderSlips();renderSignals();renderCharts();renderFormula();renderLearning();updateDailyDraft();
 }
-function schedule(){clearTimeout(state.timer);state.timer=setTimeout(recalc,35)}
+function schedule(){clearTimeout(state.timer);state.timer=setTimeout(()=>{state.timer=0;recalc()},35)}
 function buildControls(){
   $("hitRateControls").innerHTML=HIT_LABELS.map(pair=>'<label class="range-row"><span><b>'+pair[1]+' minimum</b></span><output id="'+pair[0]+'Value">'+DEFAULTS[pair[0]]+'%</output><input id="'+pair[0]+'Min" type="range" min="0" max="100" step="5" value="'+DEFAULTS[pair[0]]+'"></label>').join("");
   $("weightControls").innerHTML=WEIGHT_LABELS.map(pair=>'<button type="button" class="weight-button active" data-weight="'+pair[0]+'">'+pair[1]+'<strong>'+DEFAULTS.weights[pair[0]]+'</strong></button>').join("");
@@ -2056,10 +2056,11 @@ function ladderStatusIcon(status){return status==="hit"?"✓":status==="miss"?"�
 
 let dailyEdit=null,dailyNormal=null,dailyNormalSlips=null,sharedLocks=new Map(),locking=false;
 const lockDir=NBA_MODE?"data/manual-nba-picks":"data/manual-nfl-picks",lockRepo="ryanehinkle/sports-tracker",setNames=["selectedPositions","selectedMarkets","selectedSides","selectedGames"];
+const dailyClockCache=new Map();
 const pickKind=p=>p.kind==="longshot"?"longshot":"ladder",pickSlot=p=>NBA_MODE?"":String(p.slot||p.eventId||"daily"),lockKey=(date,kind,slot="")=>date+"|"+kind+"|"+slot,lockName=(date,kind,slot="")=>date+"-"+kind+(slot?"-"+encodeURIComponent(slot):"")+".json";
 function dateCT(v){const d=new Date(v);if(!Number.isFinite(+d))return "";const f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(d);return ["year","month","day"].map(k=>f.find(x=>x.type===k)?.value).join("-")}
 function dailyToday(kind){const all=visibleLadderPicks(state.ladderData).filter(p=>pickKind(p)===kind&&p.date===localDateKey());if(NBA_MODE)return all[0];if(kind==="ladder"){const selected=ladderChronologicalPicks()[state.ladderIndex];return selected?.date===localDateKey()?selected:null}return all.sort((a,b)=>String(a.createdAt||"").localeCompare(String(b.createdAt||""))).at(-1)}
-function dailyMatchesRow(p,r){if(dateCT(r.commenceTime)!==p.date)return false;if(NBA_MODE)return true;if(p.eventId)return String(r.eventId)===String(p.eventId);const time=new Date(r.commenceTime);if(!Number.isFinite(+time))return false;const parts=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",hourCycle:"h23",hour:"2-digit",minute:"2-digit"}).formatToParts(time);const mins=Number(parts.find(x=>x.type==="hour")?.value)*60+Number(parts.find(x=>x.type==="minute")?.value);return p.slot==="noon"?mins<870:p.slot==="mid"?mins>=870&&mins<1080:p.slot==="snf"?mins>=1080:true}
+function dailyMatchesRow(p,r){const stamp=r.commenceTime;let cached=dailyClockCache.get(stamp);if(!cached){const time=new Date(stamp);if(!Number.isFinite(+time))return false;const parts=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",hourCycle:"h23",hour:"2-digit",minute:"2-digit"}).formatToParts(time);cached={date:dateCT(stamp),mins:Number(parts.find(x=>x.type==="hour")?.value)*60+Number(parts.find(x=>x.type==="minute")?.value)};dailyClockCache.set(stamp,cached)}if(cached.date!==p.date)return false;if(NBA_MODE)return true;if(p.eventId)return String(r.eventId)===String(p.eventId);const mins=cached.mins;return p.slot==="noon"?mins<870:p.slot==="mid"?mins>=870&&mins<1080:p.slot==="snf"?mins>=1080:true}
 function dailyDeadline(p){const s=state.ladderData?.schedule;return s?.date===p.date&&Number.isFinite(Date.parse(s.firstGameAt))?Date.parse(s.firstGameAt):Math.min(...state.odds.filter(r=>dailyMatchesRow(p,r)).map(r=>Date.parse(r.commenceTime)),...p.legs.map(l=>Date.parse(l.commenceTime)))}
 function captureDailyControls(){return{inputs:Object.fromEntries([...document.querySelectorAll(".model-controls input[id],.model-controls select[id]")].map(x=>[x.id,x.type==="checkbox"?x.checked:x.value])),sets:Object.fromEntries(setNames.map(k=>[k,[...state[k]]])),scope:state.modelScope,rules:JSON.parse(JSON.stringify([...state.entityRules.values()])),weights:{...state.weights},preset:$("modelPresetButton").querySelector("span").textContent}}
 function restoreDailyControls(c){if(!c)return;for(const [id,v] of Object.entries(c.inputs||{})){const e=$(id);if(e){if(e.type==="checkbox")e.checked=Boolean(v);else e.value=v}}for(const k of setNames)state[k]=new Set(c.sets?.[k]||[]);state.modelScope=c.scope||"";state.entityRules=new Map((c.rules||[]).map(r=>[r.key,r]));state.weights={...DEFAULTS.weights,...c.weights};$("modelPresetButton").querySelector("span").textContent=c.preset||"Presets";document.querySelectorAll("[data-weight]").forEach(b=>{b.querySelector("strong").textContent=state.weights[b.dataset.weight];b.classList.toggle("active",state.weights[b.dataset.weight]>0)});renderModelEntityRules();renderModelFilters();syncLabels()}
@@ -2081,7 +2082,7 @@ function dailyHeader(p){const b=$("dailyLockButton"),n=$("dailyEditStatus");if(!
 function renderDailyDraft(){
  if(!dailyEdit)return;const {base,draft:p,bans,dirty}=dailyEdit;
  $("ladderPickMeta").textContent=(p?.selectionTier||base.selectionTier||"Custom criteria")+" · "+(dirty?"Edited draft":"Editable draft");
- $("ladderPrev").disabled=dailyEdit.kind==="longshot"||state.ladderIndex<=0;$("ladderNext").disabled=true;
+ $("ladderPrev").disabled=dailyEdit.kind==="longshot"||state.ladderIndex<=0;$("ladderNext").disabled=dailyEdit.kind==="longshot"||state.ladderIndex>=ladderChronologicalPicks().length-1;
  const body=$("ladderPickBody");body.innerHTML=p?'<article class="ladder-slip"><div class="ladder-slip-summary"><div><span>PARLAY ODDS</span><strong>'+formatOdds(p.odds)+'</strong></div><div><span>MODEL CONFIDENCE</span><strong>'+pct(Number(p.confidence),1)+'</strong></div><div><span>EST. HIT PROB.</span><strong>'+pct(Number(p.estimatedProbability)*100,1)+'</strong></div><div><span>STATUS</span><strong>DRAFT</strong></div></div><div class="ladder-legs">'+p.legs.map(ladderLegHtml).join("")+'</div></article>':'<div class="ladder-awaiting"><strong>No slip fits these criteria.</strong></div>';
  if(p)body.querySelectorAll(".ladder-leg").forEach((el,i)=>{const b=document.createElement("button");b.type="button";b.className="daily-ban-leg";b.textContent="Ban leg";b.dataset.dailyBan=modelPropKey(p.legs[i]);el.querySelector(".ladder-leg-result").appendChild(b)});
  if(bans.size){const line=document.createElement("div");line.className="daily-ban-list";line.textContent=bans.size+" excluded leg(s) ";const b=document.createElement("button");b.type="button";b.dataset.dailyClear="1";b.textContent="Clear bans";line.appendChild(b);body.appendChild(line)}
@@ -2091,7 +2092,7 @@ function overlayDaily(data){const out={...(data||{}),picks:[...(data?.picks||[])
 async function readSharedLock(date,kind,slot=""){if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return null;try{const res=await fetch("https://raw.githubusercontent.com/"+lockRepo+"/main/"+lockDir+"/"+lockName(date,kind,slot)+"?v="+Date.now(),{cache:"no-store"});if(!res.ok)return null;const p=(await res.json()).pick;if(p?.manualLocked&&p.date===date&&pickKind(p)===kind&&pickSlot(p)===slot&&p.legs?.length){sharedLocks.set(lockKey(date,kind,slot),p);return p}}catch(e){console.warn("Shared lock lookup",e)}return null}
 async function readSharedDate(date,data=state.ladderData){const keys=NBA_MODE?[["ladder",""],["longshot",""]]:[...new Map((data?.picks||[]).filter(p=>p.date===date).map(p=>[pickKind(p)+"|"+pickSlot(p),[pickKind(p),pickSlot(p)]])).values()];await Promise.all(keys.map(([k,s])=>readSharedLock(date,k,s)))}
 function applySharedLocks(){state.ladderData=overlayDaily(state.ladderData);state.liveLadderData=overlayDaily(state.liveLadderData);if(dailyEdit&&dailyToday(dailyEdit.kind)?.manualLocked){endDaily();renderLadderLaunch();if(state.nbaPickPanel==="longshot")renderLongShot();else renderLadderPick()}}
-async function requestDailyLock(){if(locking||!dailyEdit?.draft)return;clearTimeout(state.timer);if(dailyEdit.dirty)recalc();const p=dailyEdit?.draft;if(!p||Date.now()>=dailyDeadline(p))return;if(await readSharedLock(p.date,pickKind(p),pickSlot(p))){applySharedLocks();return}$("dailyLockToken").value="";$("dailyLockError").textContent="";$("dailyLockDialog").showModal()}
+async function requestDailyLock(){if(locking||!dailyEdit?.draft)return;const pending=!!state.timer;clearTimeout(state.timer);state.timer=0;if(pending)recalc();const p=dailyEdit?.draft;if(!p||Date.now()>=dailyDeadline(p))return;if(await readSharedLock(p.date,pickKind(p),pickSlot(p))){applySharedLocks();return}$("dailyLockToken").value="";$("dailyLockError").textContent="";$("dailyLockDialog").showModal()}
 async function submitDailyLock(){
  const e=dailyEdit,p=e?.draft,input=$("dailyLockToken"),err=$("dailyLockError"),btn=$("dailyLockSubmit");if(!p||locking)return;
  const token=input.value.trim();if(!token){err.textContent="Enter a GitHub token.";return}
@@ -2145,7 +2146,7 @@ function renderLadderLaunch(){
   }else{
     $("todayPickButtonLabel").textContent="Today's ladder is queued";
   }
-  if(selected&&!dailyEdit)state.ladderIndex=selected._ladderIndex;
+  if(selected&&!dailyEdit&&$("ladderChallengePanel").hidden)state.ladderIndex=selected._ladderIndex;
   else if(!selected&&picks.length&&!dailyEdit)state.ladderIndex=picks.length-1;
 }
 function ladderLegHtml(leg){
@@ -2164,7 +2165,7 @@ function startNbaPickRefresh(){
   const refreshUI=()=>{
     if(state.modelHistorical||state.loadingDate)return;
     const key=JSON.stringify([visibleLadderPicks(state.ladderData),state.ladderData?.schedule]);
-    if(key===previous){if(dailyEdit)dailyHeader(dailyEdit.draft||dailyEdit.base);return;}
+    if(key===previous){if(dailyEdit&&Date.now()>=dailyDeadline(dailyEdit.base))dailyHeader(dailyEdit.draft||dailyEdit.base);return;}
     previous=key;renderLadderLaunch();
     if(!$("ladderChallengePanel").hidden){
       if(dailyEdit){applySharedLocks();if(dailyEdit)return;}if(state.nbaPickPanel==="longshot")renderLongShot();else renderLadderPick();
@@ -2216,7 +2217,7 @@ function toggleLadderPanel(){
   endDaily();state.nbaPickPanel="ladder";
   panel.hidden=!opening;$("todayPickButton").setAttribute("aria-expanded",opening?"true":"false");
   $("todayPickButton").classList.toggle("active",opening);
-  if(opening){renderLadderLaunch();renderLadderPick();beginDaily("ladder");}
+  if(opening){renderLadderLaunch();const picks=ladderChronologicalPicks(),today=picks.find(p=>p.date===(state.modelHistorical?state.modelDate:localDateKey()));state.ladderIndex=today?today._ladderIndex:Math.max(0,picks.length-1);renderLadderPick();beginDaily("ladder");}
 }
 
 function renderLongShot(){

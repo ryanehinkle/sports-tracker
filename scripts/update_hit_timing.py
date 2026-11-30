@@ -493,8 +493,6 @@ def validate_player_timelines(raw_timelines, game):
     for metric in ALL_METRICS:
         expected = expected_value(game, metric)
         rows = raw_timelines.get(metric) or []
-        if abs(expected) < 1e-9:
-            continue
         if not rows:
             continue
         actual = number(rows[-1][0])
