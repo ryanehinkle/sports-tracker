@@ -213,7 +213,7 @@ async function fetchLiveModelBundle(){
     fetchModelJson("data/model-learning.json?v="+Date.now()).catch(()=>null),
     fetchModelJson("data/ladder-picks.json?v="+Date.now()).catch(()=>({picks:[]}))
   ]);
-  return{stats,odds,teams,calibration,learning,ladder};
+  await readSharedDate(localDateKey(),ladder);return{stats,odds,teams,calibration,learning,ladder:overlayDaily(ladder)};
 }
 async function fetchHistoricalModelBundle(manifest){
   const commit=manifest&&manifest.sourceCommit,files=manifest&&manifest.files||{};
@@ -226,7 +226,7 @@ async function fetchHistoricalModelBundle(manifest){
     fetchModelJson(modelArchiveUrl(commit,files.learning||"data/model-learning.json"),"force-cache").catch(()=>null),
     fetchModelJson(modelArchiveUrl(commit,files.ladder||"data/ladder-picks.json"),"force-cache").catch(()=>({picks:[]}))
   ]);
-  return{stats,odds,teams,calibration,learning,ladder};
+  await readSharedDate(manifest.date,ladder);return{stats,odds,teams,calibration,learning,ladder:overlayDaily(ladder)};
 }
 function applyModelBundle(bundle,{historical=false,date="live",manifest=null}={}){
   const stats=bundle.stats||{},odds=bundle.odds||{},teams=bundle.teams||{teams:[]};
@@ -249,7 +249,7 @@ function applyModelBundle(bundle,{historical=false,date="live",manifest=null}={}
 }
 async function loadModelDate(date,file){
   if(state.loadingDate||date===state.modelDate)return;
-  if(NBA_MODE){endDaily();$("ladderChallengePanel").hidden=true;}
+  {endDaily();$("ladderChallengePanel").hidden=true;}
   state.loadingDate=true;closeModelDatePopover();
   $("modelUpdated").textContent=date==="live"?"Refreshing live model…":"Loading frozen model…";
   $("recommendedSlips").innerHTML='<div class="model-loading"><span class="spinner"></span>Loading '+(date==="live"?"live":"archived")+' model data…</div>';
@@ -920,7 +920,7 @@ function modelEntityRuleKey(type,value){
   return type+":"+(type==="team"?String(value||"").toUpperCase():norm(value));
 }
 function saveModelEntityRules(){
-  if(NBA_MODE&&dailyNormal)return;
+  if(dailyNormal)return;
   try{localStorage.setItem(ENTITY_RULE_STORAGE_KEY,JSON.stringify([...state.entityRules.values()]))}catch(_){}
 }
 function loadModelEntityRules(){
@@ -1605,7 +1605,7 @@ function renderCharts(){
 function recalc(){
   const cfg=controls();if(cfg.legsMin>cfg.legsMax){$("legsMax").value=cfg.legsMin;cfg.legsMax=cfg.legsMin}
   const previousSlips=state.slips||[];
-  const out=[];for(const row of state.odds){if(NBA_MODE&&!dailyRowAllowed(row))continue;const x=analyze(row,cfg);if(x)out.push(x)}out.sort((a,b)=>b.score-a.score||b.edge-a.edge);state.eligible=out;state.chartRows=new Map(state.odds.map(row=>[modelPropKey(row),row]));for(const pick of state.ladderData&&state.ladderData.picks||[])for(const leg of pick.legs||[])state.chartRows.set(String(leg.key||modelPropKey(leg)),leg);state.slips=generateSlips(out,cfg,previousSlips);buildSlipMembership();state.slipPage=0;renderSummary();renderSlips();renderSignals();renderCharts();renderFormula();renderLearning();if(NBA_MODE)updateDailyDraft();
+  const out=[];for(const row of state.odds){if(!dailyRowAllowed(row))continue;const x=analyze(row,cfg);if(x)out.push(x)}out.sort((a,b)=>b.score-a.score||b.edge-a.edge);state.eligible=out;state.chartRows=new Map(state.odds.map(row=>[modelPropKey(row),row]));for(const pick of state.ladderData&&state.ladderData.picks||[])for(const leg of pick.legs||[])state.chartRows.set(String(leg.key||modelPropKey(leg)),leg);state.slips=generateSlips(out,cfg,previousSlips);buildSlipMembership();state.slipPage=0;renderSummary();renderSlips();renderSignals();renderCharts();renderFormula();renderLearning();updateDailyDraft();
 }
 function schedule(){clearTimeout(state.timer);state.timer=setTimeout(recalc,35)}
 function buildControls(){
@@ -2043,7 +2043,7 @@ function openModelHitRateChart(row){
   $("hitRateModal").showModal();
 }
 function localDateKey(){
-  const parts=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",...(NBA_MODE?{timeZone:"America/Chicago"}:{})}).formatToParts(new Date());
+  const parts=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:"America/Chicago"}).formatToParts(new Date());
   const get=type=>parts.find(p=>p.type===type)?.value||"";
   return get("year")+"-"+get("month")+"-"+get("day");
 }
@@ -2054,27 +2054,28 @@ function ladderDateLabel(value){
 function ladderStatusIcon(status){return status==="hit"?"✓":status==="miss"?"×":status==="push"?"↔":"•"}
 
 let dailyEdit=null,dailyNormal=null,dailyNormalSlips=null,sharedLocks=new Map(),locking=false;
-const lockDir="data/manual-nba-picks",lockRepo="ryanehinkle/sports-tracker",setNames=["selectedPositions","selectedMarkets","selectedSides","selectedGames"];
-const lockKey=(date,kind)=>date+"|"+kind;
+const lockDir=NBA_MODE?"data/manual-nba-picks":"data/manual-nfl-picks",lockRepo="ryanehinkle/sports-tracker",setNames=["selectedPositions","selectedMarkets","selectedSides","selectedGames"];
+const pickKind=p=>p.kind==="longshot"?"longshot":"ladder",pickSlot=p=>NBA_MODE?"":String(p.slot||p.eventId||"daily"),lockKey=(date,kind,slot="")=>date+"|"+kind+"|"+slot,lockName=(date,kind,slot="")=>date+"-"+kind+(slot?"-"+encodeURIComponent(slot):"")+".json";
 function dateCT(v){const d=new Date(v);if(!Number.isFinite(+d))return "";const f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(d);return ["year","month","day"].map(k=>f.find(x=>x.type===k)?.value).join("-")}
-function dailyToday(kind){return visibleLadderPicks(state.ladderData).find(p=>p.kind===kind&&p.date===localDateKey())}
-function dailyDeadline(p){const s=state.ladderData?.schedule;return s?.date===p.date&&Number.isFinite(Date.parse(s.firstGameAt))?Date.parse(s.firstGameAt):Math.min(...state.odds.filter(r=>dateCT(r.commenceTime)===p.date).map(r=>Date.parse(r.commenceTime)),...p.legs.map(l=>Date.parse(l.commenceTime)))}
+function dailyToday(kind){const all=visibleLadderPicks(state.ladderData).filter(p=>pickKind(p)===kind&&p.date===localDateKey());if(NBA_MODE)return all[0];if(kind==="ladder"){const selected=ladderChronologicalPicks()[state.ladderIndex];return selected?.date===localDateKey()?selected:null}return all.sort((a,b)=>String(a.createdAt||"").localeCompare(String(b.createdAt||""))).at(-1)}
+function dailyMatchesRow(p,r){if(dateCT(r.commenceTime)!==p.date)return false;if(NBA_MODE)return true;if(p.eventId)return String(r.eventId)===String(p.eventId);const time=new Date(r.commenceTime);if(!Number.isFinite(+time))return false;const parts=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",hourCycle:"h23",hour:"2-digit",minute:"2-digit"}).formatToParts(time);const mins=Number(parts.find(x=>x.type==="hour")?.value)*60+Number(parts.find(x=>x.type==="minute")?.value);return p.slot==="noon"?mins<870:p.slot==="mid"?mins>=870&&mins<1080:p.slot==="snf"?mins>=1080:true}
+function dailyDeadline(p){const s=state.ladderData?.schedule;return s?.date===p.date&&Number.isFinite(Date.parse(s.firstGameAt))?Date.parse(s.firstGameAt):Math.min(...state.odds.filter(r=>dailyMatchesRow(p,r)).map(r=>Date.parse(r.commenceTime)),...p.legs.map(l=>Date.parse(l.commenceTime)))}
 function captureDailyControls(){return{inputs:Object.fromEntries([...document.querySelectorAll(".model-controls input[id],.model-controls select[id]")].map(x=>[x.id,x.type==="checkbox"?x.checked:x.value])),sets:Object.fromEntries(setNames.map(k=>[k,[...state[k]]])),scope:state.modelScope,rules:JSON.parse(JSON.stringify([...state.entityRules.values()])),weights:{...state.weights},preset:$("modelPresetButton").querySelector("span").textContent}}
 function restoreDailyControls(c){if(!c)return;for(const [id,v] of Object.entries(c.inputs||{})){const e=$(id);if(e){if(e.type==="checkbox")e.checked=Boolean(v);else e.value=v}}for(const k of setNames)state[k]=new Set(c.sets?.[k]||[]);state.modelScope=c.scope||"";state.entityRules=new Map((c.rules||[]).map(r=>[r.key,r]));state.weights={...DEFAULTS.weights,...c.weights};$("modelPresetButton").querySelector("span").textContent=c.preset||"Presets";document.querySelectorAll("[data-weight]").forEach(b=>{b.querySelector("strong").textContent=state.weights[b.dataset.weight];b.classList.toggle("active",state.weights[b.dataset.weight]>0)});renderModelEntityRules();renderModelFilters();syncLabels()}
-function endDaily(){if(!NBA_MODE)return;const saved=dailyNormal,slips=dailyNormalSlips;dailyEdit=null;dailyNormal=null;dailyNormalSlips=null;if(saved){clearTimeout(state.timer);restoreDailyControls(saved);state.slips=slips||[];recalc()}dailyHeader(null)}
+function endDaily(){const saved=dailyNormal,slips=dailyNormalSlips;dailyEdit=null;dailyNormal=null;dailyNormalSlips=null;if(saved){clearTimeout(state.timer);restoreDailyControls(saved);state.slips=slips||[];recalc()}dailyHeader(null)}
 function beginDaily(kind){
- if(!NBA_MODE||state.modelHistorical)return;
+ if(state.modelHistorical)return;
  const p=dailyToday(kind);if(!p)return;
  if(p.manualLocked){if(p.manualControls){clearTimeout(state.timer);dailyNormal=captureDailyControls();dailyNormalSlips=state.slips;restoreDailyControls(p.manualControls);recalc();}return;}
  if(p.status!=="pending"||Date.now()>=dailyDeadline(p))return;
  clearTimeout(state.timer);dailyNormal=captureDailyControls();dailyNormalSlips=state.slips;dailyEdit={kind,base:p,draft:p,bans:new Set(),starting:true,dirty:false};
  const preset=PRESETS[kind==="ladder"?"even-ladder":"ten-x"],c=p.constraints||{},hist=c.historyUsed||c.history||{},v=captureDailyControls();
  for(const [k] of HIT_LABELS)v.inputs[k+"Min"]=c.historyUsed?(hist[k]??0):(hist[k]??preset[k]??0);
- Object.assign(v.inputs,{targetShare:0,carryShare:0,opportunityShare:0,dvpMin:0,dvpSample:DEFAULTS.dvpSample,teamMatchupMin:0,targetsPerGameMin:0,carriesPerGameMin:0,avgHitQuarter:0,avgHitTime:720,requireOpponentData:false,edgeMin:c.edgeUsed??c.edge??preset.edgeMin,oddsSpread:c.spread??preset.oddsSpread,legOddsMin:c.legMin??preset.legOddsMin,legOddsMax:c.legMax??preset.legOddsMax,parlayOddsMin:c.totalMin??preset.parlayOddsMin,parlayOddsMax:c.totalMax??preset.parlayOddsMax,legsMin:c.minLegs??preset.legsMin,legsMax:c.maxLegs??preset.legsMax,lineMin:"",lineMax:"",uniquePlayers:true,avoidSameGame:true,modelEntitySearch:""});
- v.sets={};v.scope="";v.rules=[];v.weights={...DEFAULTS.weights};v.preset=preset.label;restoreDailyControls(v);state.slips=[];recalc();dailyEdit.starting=false;renderDailyDraft()
+ Object.assign(v.inputs,{targetShare:0,carryShare:0,opportunityShare:0,dvpMin:0,dvpSample:DEFAULTS.dvpSample,teamMatchupMin:0,targetsPerGameMin:0,carriesPerGameMin:0,avgHitQuarter:0,avgHitTime:NBA_MODE?720:900,requireOpponentData:false,edgeMin:c.edgeUsed??c.edge??preset.edgeMin,oddsSpread:c.spread??preset.oddsSpread,legOddsMin:c.legMin??preset.legOddsMin,legOddsMax:c.legMax??preset.legOddsMax,parlayOddsMin:c.totalMin??preset.parlayOddsMin,parlayOddsMax:c.totalMax??preset.parlayOddsMax,legsMin:c.minLegs??preset.legsMin,legsMax:c.maxLegs??preset.legsMax,lineMin:"",lineMax:"",uniquePlayers:true,avoidSameGame:NBA_MODE,modelEntitySearch:""});
+ if(!NBA_MODE){if(p.selectionTier==="Relaxed history"){Object.assign(v.inputs,{l5Min:80,l10Min:65,previousMin:55,legOddsMin:-1400,legOddsMax:-250})}else if(["Best available","Emergency best board"].includes(p.selectionTier)){for(const [k] of HIT_LABELS)v.inputs[k+"Min"]=0;v.inputs.legOddsMin=-1800;v.inputs.legOddsMax=p.selectionTier==="Best available"?-100:500}if(kind==="longshot"){v.inputs.parlayOddsMin=1000;v.inputs.parlayOddsMax=100000;v.inputs.legsMax=6;v.inputs.oddsSpread=700;}}v.sets={};v.scope="";v.rules=[];v.weights={...DEFAULTS.weights};v.preset=preset.label;restoreDailyControls(v);state.slips=[];recalc();dailyEdit.starting=false;renderDailyDraft()
 }
-function dailyRowAllowed(r){if(!dailyEdit)return true;const key=r.commenceTime;const dates=dailyEdit.dates||(dailyEdit.dates=new Map());if(!dates.has(key))dates.set(key,dateCT(key));return dates.get(key)===dailyEdit.base.date&&Date.parse(key)>Date.now()&&!dailyEdit.bans.has(modelPropKey(r))}
-function updateDailyDraft(){if(!dailyEdit||dailyEdit.starting||$("ladderChallengePanel").hidden)return;dailyEdit.dirty=true;const b=state.slips[0];dailyEdit.draft=b?{...dailyEdit.base,odds:b.odds,confidence:b.score,estimatedProbability:b.modelProb,legs:b.legs.map(x=>({...x.row,key:modelPropKey(x.row),confidence:x.score,estimatedProbability:x.modelProb,result:{status:"pending"}})),selectionTier:"Custom criteria",status:"pending"}:null;renderDailyDraft()}
+function dailyRowAllowed(r){if(!dailyEdit)return true;const key=r.commenceTime;const dates=dailyEdit.dates||(dailyEdit.dates=new Map());if(!dates.has(key))dates.set(key,dateCT(key));return dates.get(key)===dailyEdit.base.date&&dailyMatchesRow(dailyEdit.base,r)&&Date.parse(key)>Date.now()&&!dailyEdit.bans.has(modelPropKey(r))}
+function updateDailyDraft(){if(!dailyEdit||dailyEdit.starting||$("ladderChallengePanel").hidden)return;dailyEdit.dirty=true;const b=state.slips[0];dailyEdit.draft=b?{...dailyEdit.base,decimalOdds:b.decimal,odds:b.odds,confidence:b.score,estimatedProbability:b.modelProb,legs:b.legs.map(x=>({...x.row,key:modelPropKey(x.row),confidence:x.score,estimatedProbability:x.modelProb,result:{status:"pending"}})),selectionTier:"Custom criteria",status:"pending"}:null;renderDailyDraft()}
 function dailyHeader(p){const b=$("dailyLockButton"),n=$("dailyEditStatus");if(!b||!n)return;b.hidden=!p||state.modelHistorical;n.hidden=b.hidden;if(!p)return;b.textContent=p.manualLocked?"Locked":"Lock";b.disabled=!!p.manualLocked||locking||!dailyEdit?.draft||Date.now()>=dailyDeadline(p);n.textContent=p.manualLocked?"Shared lock":Date.now()>=dailyDeadline(p)?"Editing closed":dailyEdit?"Adjust criteria · then lock":"Read only"}
 function renderDailyDraft(){
  if(!dailyEdit)return;const {base,draft:p,bans,dirty}=dailyEdit;
@@ -2085,27 +2086,27 @@ function renderDailyDraft(){
  if(bans.size){const line=document.createElement("div");line.className="daily-ban-list";line.textContent=bans.size+" excluded leg(s) ";const b=document.createElement("button");b.type="button";b.dataset.dailyClear="1";b.textContent="Clear bans";line.appendChild(b);body.appendChild(line)}
  dailyHeader(p||base)
 }
-function overlayDaily(data){if(!NBA_MODE)return data;const out={...(data||{}),picks:[...(data?.picks||[])]};for(const p of sharedLocks.values()){const i=out.picks.findIndex(x=>x.date===p.date&&x.kind===p.kind);if(i>=0&&out.picks[i].manualLocked)continue;if(i>=0)out.picks[i]=p;else out.picks.push(p)}return out}
-async function readSharedLock(date,kind){if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return null;try{const res=await fetch("https://raw.githubusercontent.com/"+lockRepo+"/main/"+lockDir+"/"+date+"-"+kind+".json?v="+Date.now(),{cache:"no-store"});if(!res.ok)return null;const p=(await res.json()).pick;if(p?.manualLocked&&p.date===date&&p.kind===kind&&p.legs?.length){sharedLocks.set(lockKey(date,kind),p);return p}}catch(e){console.warn("Shared lock lookup",e)}return null}
-async function readSharedDate(date){await Promise.all(["ladder","longshot"].map(k=>readSharedLock(date,k)))}
+function overlayDaily(data){const out={...(data||{}),picks:[...(data?.picks||[])]};for(const p of sharedLocks.values()){const i=out.picks.findIndex(x=>x.date===p.date&&pickKind(x)===pickKind(p)&&pickSlot(x)===pickSlot(p));if(i>=0&&out.picks[i].manualLocked)continue;if(i>=0)out.picks[i]=p;else out.picks.push(p)}return out}
+async function readSharedLock(date,kind,slot=""){if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return null;try{const res=await fetch("https://raw.githubusercontent.com/"+lockRepo+"/main/"+lockDir+"/"+lockName(date,kind,slot)+"?v="+Date.now(),{cache:"no-store"});if(!res.ok)return null;const p=(await res.json()).pick;if(p?.manualLocked&&p.date===date&&pickKind(p)===kind&&pickSlot(p)===slot&&p.legs?.length){sharedLocks.set(lockKey(date,kind,slot),p);return p}}catch(e){console.warn("Shared lock lookup",e)}return null}
+async function readSharedDate(date,data=state.ladderData){const keys=NBA_MODE?[["ladder",""],["longshot",""]]:[...new Map((data?.picks||[]).filter(p=>p.date===date).map(p=>[pickKind(p)+"|"+pickSlot(p),[pickKind(p),pickSlot(p)]])).values()];await Promise.all(keys.map(([k,s])=>readSharedLock(date,k,s)))}
 function applySharedLocks(){state.ladderData=overlayDaily(state.ladderData);state.liveLadderData=overlayDaily(state.liveLadderData);if(dailyEdit&&dailyToday(dailyEdit.kind)?.manualLocked){endDaily();renderLadderLaunch();if(state.nbaPickPanel==="longshot")renderLongShot();else renderLadderPick()}}
-async function requestDailyLock(){if(locking||!dailyEdit?.draft)return;clearTimeout(state.timer);if(dailyEdit.dirty)recalc();const p=dailyEdit?.draft;if(!p||Date.now()>=dailyDeadline(p))return;if(await readSharedLock(p.date,p.kind)){applySharedLocks();return}$("dailyLockToken").value="";$("dailyLockError").textContent="";$("dailyLockDialog").showModal()}
+async function requestDailyLock(){if(locking||!dailyEdit?.draft)return;clearTimeout(state.timer);if(dailyEdit.dirty)recalc();const p=dailyEdit?.draft;if(!p||Date.now()>=dailyDeadline(p))return;if(await readSharedLock(p.date,pickKind(p),pickSlot(p))){applySharedLocks();return}$("dailyLockToken").value="";$("dailyLockError").textContent="";$("dailyLockDialog").showModal()}
 async function submitDailyLock(){
  const e=dailyEdit,p=e?.draft,input=$("dailyLockToken"),err=$("dailyLockError"),btn=$("dailyLockSubmit");if(!p||locking)return;
  const token=input.value.trim();if(!token){err.textContent="Enter a GitHub token.";return}
  if(Date.now()>=dailyDeadline(p)||p.legs.some(l=>!(Date.parse(l.commenceTime)>Date.now()))){err.textContent="The slate has started.";return}
  locking=true;btn.disabled=true;err.textContent="Saving shared lock…";
  try{const locked={...p,manualLocked:true,lockedAt:new Date().toISOString(),manualControls:(()=>{const c=captureDailyControls();delete c.inputs.modelEntitySearch;return c})(),bannedLegs:[...e.bans],selectionTier:e.dirty?"Manual lock":p.selectionTier};const content=btoa(Array.from(new TextEncoder().encode(JSON.stringify({schemaVersion:1,pick:locked})+"\n"),x=>String.fromCharCode(x)).join(""));
- const res=await fetch("https://api.github.com/repos/"+lockRepo+"/contents/"+lockDir+"/"+p.date+"-"+p.kind+".json",{method:"PUT",headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","Content-Type":"application/json","X-GitHub-Api-Version":"2022-11-28"},body:JSON.stringify({message:"Lock NBA "+p.kind+" "+p.date,content,branch:"main"})});
- if(!res.ok){if([409,422].includes(res.status)&&await readSharedLock(p.date,p.kind)){input.value="";$("dailyLockDialog").close();applySharedLocks();return}throw Error("GitHub save failed (HTTP "+res.status+"). Check repository Contents read/write access.")}
- sharedLocks.set(lockKey(p.date,p.kind),locked);input.value="";$("dailyLockDialog").close();applySharedLocks();renderLadderLaunch();if(state.nbaPickPanel==="longshot")renderLongShot();else renderLadderPick()
+ const res=await fetch("https://api.github.com/repos/"+lockRepo+"/contents/"+lockDir+"/"+lockName(p.date,pickKind(p),pickSlot(p)),{method:"PUT",headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","Content-Type":"application/json","X-GitHub-Api-Version":"2022-11-28"},body:JSON.stringify({message:"Lock "+(NBA_MODE?"NBA":"NFL")+" "+pickKind(p)+" "+p.date,content,branch:"main"})});
+ if(!res.ok){if([409,422].includes(res.status)&&await readSharedLock(p.date,pickKind(p),pickSlot(p))){input.value="";$("dailyLockDialog").close();applySharedLocks();return}throw Error("GitHub save failed (HTTP "+res.status+"). Check repository Contents read/write access.")}
+ sharedLocks.set(lockKey(p.date,pickKind(p),pickSlot(p)),locked);input.value="";$("dailyLockDialog").close();applySharedLocks();renderLadderLaunch();if(state.nbaPickPanel==="longshot")renderLongShot();else renderLadderPick()
  }catch(x){err.textContent=x.message}finally{locking=false;btn.disabled=false;dailyHeader(dailyEdit?.draft||dailyToday(state.nbaPickPanel||"ladder"))}
 }
 
 function visibleLadderPicks(data){
-  data=NBA_MODE?overlayDaily(data):data;
+  data=overlayDaily(data);
   const published=[...(data?.picks||[])];
-  if(!NBA_MODE||state.modelHistorical)return NBA_MODE&&state.modelHistorical?published.filter(p=>p.date<=state.modelDate):published;
+  if(!NBA_MODE||state.modelHistorical)return state.modelHistorical?published.filter(p=>p.date<=state.modelDate):published;
   const keys=new Set(published.map(p=>p.date+"|"+p.kind));
   for(const p of data?.prepared||[]){const target=Date.parse(p.scheduledPublishAt);if(Number.isFinite(target)&&Date.now()>=target&&!keys.has(p.date+"|"+p.kind)){published.push(p);keys.add(p.date+"|"+p.kind);}}
   return published;
@@ -2143,8 +2144,8 @@ function renderLadderLaunch(){
   }else{
     $("todayPickButtonLabel").textContent="Today's ladder is queued";
   }
-  if(selected)state.ladderIndex=selected._ladderIndex;
-  else if(picks.length)state.ladderIndex=picks.length-1;
+  if(selected&&!dailyEdit)state.ladderIndex=selected._ladderIndex;
+  else if(!selected&&picks.length&&!dailyEdit)state.ladderIndex=picks.length-1;
 }
 function ladderLegHtml(leg){
   const scope=leg.scope||"player",status=String(leg.result&&leg.result.status||"pending"),key=String(leg.key||modelPropKey(leg));
@@ -2172,7 +2173,7 @@ function startNbaPickRefresh(){
   const poll=async()=>{
     if(busy||state.modelHistorical||state.loadingDate)return;
     busy=true;
-    try{const data=await fetchModelJson("data/nba-odds-history/ladder-picks.json?v="+Date.now());await readSharedDate(localDateKey());if(!state.modelHistorical&&!state.loadingDate){state.ladderData=overlayDaily(data);state.liveLadderData=state.ladderData;applySharedLocks();refreshUI();}}catch(e){console.warn("NBA pick refresh",e);}finally{busy=false;}
+    try{const data=await fetchModelJson((NBA_MODE?"data/nba-odds-history/ladder-picks.json":"data/ladder-picks.json")+"?v="+Date.now());await readSharedDate(localDateKey(),data);if(!state.modelHistorical&&!state.loadingDate){state.ladderData=overlayDaily(data);state.liveLadderData=state.ladderData;applySharedLocks();refreshUI();}}catch(e){console.warn("NBA pick refresh",e);}finally{busy=false;}
   };
   refreshUI();setInterval(refreshUI,1000);setInterval(poll,30000);
   document.addEventListener("visibilitychange",()=>{if(!document.hidden){refreshUI();poll();}});
@@ -2187,7 +2188,7 @@ function nbaPickScheduleLabel(){
   return "Publishes 2 hours before the first game.";
 }
 function renderLadderPick(){
-  if(NBA_MODE&&dailyEdit?.kind==="ladder"){renderDailyDraft();return;}if(NBA_MODE)dailyHeader(null);
+  if(dailyEdit?.kind==="ladder"){renderDailyDraft();return;}dailyHeader(null);
   const picks=ladderChronologicalPicks();
   $("ladderPrev").disabled=state.ladderIndex<=0;
   $("ladderNext").disabled=!picks.length||state.ladderIndex>=picks.length-1;
@@ -2199,7 +2200,7 @@ function renderLadderPick(){
     return;
   }
   state.ladderIndex=clamp(state.ladderIndex,0,picks.length-1);
-  const pick=picks[state.ladderIndex];if(NBA_MODE)dailyHeader(pick);const status=String(pick.status||"pending"),runMax=ladderRunMaxDay(picks,pick);
+  const pick=picks[state.ladderIndex];dailyHeader(pick);const status=String(pick.status||"pending"),runMax=ladderRunMaxDay(picks,pick);
   $("ladderPickTitle").textContent="Day "+pick._ladderDay+(pick._provisional?"*":"")+" • "+ladderDateLabel(pick.date)+(pick.slotLabel?" • "+pick.slotLabel:"");
   $("ladderPickMeta").textContent=pick.selectionTier||"Even Ladder";
   $("ladderHistoryStatus").textContent="Day "+pick._ladderDay+(pick._provisional?"*":"")+" of "+runMax;
@@ -2210,18 +2211,18 @@ function renderLadderPick(){
   '</article>';
 }
 function toggleLadderPanel(){
-  const panel=$("ladderChallengePanel"),opening=panel.hidden||(NBA_MODE&&state.nbaPickPanel==="longshot");
-  if(NBA_MODE)endDaily();state.nbaPickPanel="ladder";
+  const panel=$("ladderChallengePanel"),opening=panel.hidden||state.nbaPickPanel==="longshot";
+  endDaily();state.nbaPickPanel="ladder";
   panel.hidden=!opening;$("todayPickButton").setAttribute("aria-expanded",opening?"true":"false");
   $("todayPickButton").classList.toggle("active",opening);
-  if(opening){renderLadderLaunch();renderLadderPick();if(NBA_MODE)beginDaily("ladder");}
+  if(opening){renderLadderLaunch();renderLadderPick();beginDaily("ladder");}
 }
 
 function renderLongShot(){
-    if(NBA_MODE&&dailyEdit?.kind==="longshot"){renderDailyDraft();return;}if(NBA_MODE)dailyHeader(null);
+    if(dailyEdit?.kind==="longshot"){renderDailyDraft();return;}dailyHeader(null);
     const all=visibleLadderPicks(state.ladderData),targetDate=state.modelHistorical?state.modelDate:localDateKey();
     const candidates=all.filter(p=>p.kind==="longshot"&&p.date===targetDate).sort((a,b)=>String(a.createdAt||"").localeCompare(String(b.createdAt||"")));
-    const pick=candidates[candidates.length-1];if(NBA_MODE)dailyHeader(pick);
+    const pick=candidates[candidates.length-1];dailyHeader(pick);
     const panel=$("ladderChallengePanel");panel.hidden=false;$("todayPickButton").setAttribute("aria-expanded","false");
     if(!pick){$("ladderPickTitle").textContent="Long Shot Pick";$("ladderPickMeta").textContent=NBA_MODE&&!state.modelHistorical?nbaPickScheduleLabel():"+1000 target • 3–6 legs";$("ladderHistoryStatus").textContent="LONG SHOT";$("ladderPickBody").innerHTML='<div class="ladder-awaiting"><div><strong>No long shot published yet</strong></div></div>';return}
     $("ladderPickTitle").textContent="Long Shot Pick • "+ladderDateLabel(pick.date);
@@ -2233,7 +2234,7 @@ function renderLongShot(){
 
 function bind(){
   bindModelFilters();bindSignalParlay();
-  if(NBA_MODE){$("dailyLockButton").onclick=requestDailyLock;$("dailyLockSubmit").onclick=submitDailyLock;$("dailyLockCancel").onclick=()=>{$("dailyLockDialog").close()};$("dailyLockDialog").addEventListener("close",()=>{$("dailyLockToken").value=""});$("ladderPickBody").addEventListener("click",e=>{const b=e.target.closest("[data-daily-ban]"),c=e.target.closest("[data-daily-clear]");if(!dailyEdit||(!b&&!c))return;e.preventDefault();e.stopPropagation();if(b)dailyEdit.bans.add(b.dataset.dailyBan);else dailyEdit.bans.clear();recalc()});}
+  {$("dailyLockButton").onclick=requestDailyLock;$("dailyLockSubmit").onclick=submitDailyLock;$("dailyLockCancel").onclick=()=>{$("dailyLockDialog").close()};$("dailyLockDialog").addEventListener("close",()=>{$("dailyLockToken").value=""});$("ladderPickBody").addEventListener("click",e=>{const b=e.target.closest("[data-daily-ban]"),c=e.target.closest("[data-daily-clear]");if(!dailyEdit||(!b&&!c))return;e.preventDefault();e.stopPropagation();if(b)dailyEdit.bans.add(b.dataset.dailyBan);else dailyEdit.bans.clear();recalc()});}
   $("signalTableHead").addEventListener("click",e=>{
     const th=e.target.closest("[data-signal-sort]");if(!th||th.hidden)return;
     setSignalSort(th.dataset.signalSort);
@@ -2246,9 +2247,9 @@ function bind(){
     await loadModelDate(date,file);
   });
   $("todayPickButton").addEventListener("click",toggleLadderPanel);
-  $("longShotButton").addEventListener("click",()=>{if(NBA_MODE){const close=!$("ladderChallengePanel").hidden&&state.nbaPickPanel==="longshot";endDaily();if(close){$("ladderChallengePanel").hidden=true;return;}}state.nbaPickPanel="longshot";renderLongShot();if(NBA_MODE)beginDaily("longshot");});
-  $("ladderPrev").addEventListener("click",()=>{if(state.ladderIndex<=0)return;if(NBA_MODE)endDaily();state.ladderIndex--;renderLadderPick()});
-  $("ladderNext").addEventListener("click",()=>{const n=ladderChronologicalPicks().length;if(state.ladderIndex>=n-1)return;state.ladderIndex++;renderLadderPick();if(NBA_MODE&&ladderChronologicalPicks()[state.ladderIndex]?.date===localDateKey())beginDaily("ladder")});
+  $("longShotButton").addEventListener("click",()=>{{const close=!$("ladderChallengePanel").hidden&&state.nbaPickPanel==="longshot";endDaily();if(close){$("ladderChallengePanel").hidden=true;return;}}state.nbaPickPanel="longshot";renderLongShot();beginDaily("longshot");});
+  $("ladderPrev").addEventListener("click",()=>{if(state.ladderIndex<=0)return;endDaily();state.ladderIndex--;renderLadderPick();if(ladderChronologicalPicks()[state.ladderIndex]?.date===localDateKey())beginDaily("ladder")});
+  $("ladderNext").addEventListener("click",()=>{const n=ladderChronologicalPicks().length;if(state.ladderIndex>=n-1)return;state.ladderIndex++;renderLadderPick();if(ladderChronologicalPicks()[state.ladderIndex]?.date===localDateKey())beginDaily("ladder")});
   $("modelPresetButton").addEventListener("click",e=>{e.stopPropagation();togglePresetPopover()});
   $("modelPresetPopover").addEventListener("click",e=>{
     const option=e.target.closest("[data-preset]");if(!option)return;
@@ -2299,7 +2300,7 @@ async function init(){
     const bundle=await fetchLiveModelBundle();
     setResultSources(bundle.stats,bundle.teams,bundle.ladder);
     applyModelBundle(bundle,{historical:false,date:"live"});
-    if(NBA_MODE)startNbaPickRefresh();
+    startNbaPickRefresh();
   }catch(err){
     console.error(err);
     $("recommendedSlips").innerHTML='<div class="model-empty">The model could not load the current stats/odds datasets. Refresh after the next data update.</div>';

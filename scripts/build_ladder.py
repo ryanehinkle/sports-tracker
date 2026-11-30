@@ -832,6 +832,27 @@ def next_ladder_position(picks):
     # pick is provisional until this pending result is known.
     return run, day + 1
 
+
+def import_manual_locks(payload):
+    def key(p):
+        return (p.get("date"), "longshot" if p.get("kind")=="longshot" else "ladder", str(p.get("slot") or p.get("eventId") or "daily"))
+    for path in Path("data/manual-nfl-picks").glob("*.json"):
+        record=load_json(path,{})
+        p=record.get("pick") or {}
+        date,kind,slot=key(p)
+        locked=iso_dt(p.get("lockedAt"))
+        legs=p.get("legs") or []
+        if record.get("schemaVersion")!=1 or not p.get("manualLocked") or not locked or not legs or not date:continue
+        if locked.astimezone(CENTRAL).date().isoformat()!=date:continue
+        if any(not iso_dt(l.get("commenceTime")) or iso_dt(l["commenceTime"])<=locked or iso_dt(l["commenceTime"]).astimezone(CENTRAL).date().isoformat()!=date or (p.get("eventId") and str(l.get("eventId"))!=str(p["eventId"])) for l in legs):continue
+        if p.get("slot") in ("noon","mid","snf") and any((sunday_window(iso_dt(l["commenceTime"])) or {}).get("key")!=p["slot"] for l in legs):continue
+        old=next((x for x in payload["picks"] if key(x)==key(p)),None)
+        if old is None or old.get("manualLocked"):continue
+        payload.setdefault("superseded",[]).append({**old,"reason":"Owner manual lock","supersededAt":p["lockedAt"]})
+        payload["picks"].remove(old)
+        payload["picks"].append(p)
+        print(f"Imported NFL manual lock {date} {kind} {slot}")
+
 def main():
     now = datetime.now(timezone.utc)
     local_now = now.astimezone(CENTRAL)
@@ -842,6 +863,7 @@ def main():
     payload.setdefault("version", 1)
     payload.setdefault("picks", [])
 
+    import_manual_locks(payload)
     refresh_pick_results(payload)
     normalize_ladder_runs(payload)
 
