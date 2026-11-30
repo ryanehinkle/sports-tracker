@@ -1470,7 +1470,7 @@ function signalRender(){
 function bindSignalParlay(){
  try{const v=JSON.parse(localStorage.getItem(signalStorage)||"[]");signalLegs=Array.isArray(v)?v.filter(r=>r?.key&&r.eventId):[]}catch(_){}
  $("modelParlayButton").onclick=()=>signalSetOpen(!signalOpen);$("modelParlayClose").onclick=()=>signalSetOpen(false);$("modelParlayClear").onclick=()=>{signalLegs=[];signalSave();signalRender();signalSync()};
- $("signalBody").addEventListener("click",e=>{const b=e.target.closest("[data-model-parlay-key]");if(!b)return;e.preventDefault();e.stopPropagation();if(signalOpen){const r=state.chartRows.get(b.dataset.modelParlayKey);if(r)signalAdd(r)}});
+ $("signalBody").addEventListener("click",e=>{const b=e.target.closest("[data-model-parlay-key]");if(!b)return;e.preventDefault();e.stopPropagation();if(signalOpen){const r=state.odds.find(row=>modelPropKey(row)===b.dataset.modelParlayKey);if(r)signalAdd(r)}});
  $("modelParlayLegs").addEventListener("click",e=>{const b=e.target.closest("[data-model-parlay-remove]");if(b){signalLegs=signalLegs.filter(r=>r.key!==b.dataset.modelParlayRemove);signalSave();signalRender();signalSync()}});
  window.addEventListener("resize",signalLayout,{passive:true});window.addEventListener("scroll",signalLayout,{passive:true});setInterval(()=>{if(signalOpen)signalRender()},60000);signalRender();
 }
