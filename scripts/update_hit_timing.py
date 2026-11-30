@@ -32,6 +32,9 @@ BASE_METRICS = (
 )
 DERIVED_METRICS = ("touchdowns", "allPurposeYards", "passRushYards", "passRushRecYards")
 ALL_METRICS = BASE_METRICS + DERIVED_METRICS
+TIMING_REVISION = 4
+COMBINATIONS = {"touchdowns":("rushingTouchdowns","receivingTouchdowns"),"allPurposeYards":("rushingYards","receivingYards"),"passRushYards":("passingYards","rushingYards"),"passRushRecYards":("passingYards","rushingYards","receivingYards")}
+
 
 
 def number(value):
@@ -75,7 +78,7 @@ def fetch_summary(event_id):
 
 def summary_plays(payload):
     plays = payload.get("plays")
-    if isinstance(plays, list):
+    if isinstance(plays, list) and plays:
         return plays
 
     rows = []
@@ -176,6 +179,9 @@ def infer_text_roles(play, player_names):
 
         full_in_short = bool(full and full.search(short_text))
         compact_in_long = bool(compact and compact.search(long_text))
+        if full and full.search(long_text):
+            short_text = short_text or long_text
+            full_in_short = True
         if not full_in_short and not compact_in_long:
             continue
 
@@ -212,6 +218,15 @@ def infer_text_roles(play, player_names):
             if re.search(r"\bsacked(?:.*?\bby)?\s+" + cp + r"\b", long_text, re.IGNORECASE):
                 add(pid, "sacker")
 
+        # Many defensive events only list tacklers in the final parenthesis.
+        for clause in re.findall(r"\(([^()]*)\)", long_text):
+            matches = (full and full.search(clause)) or (compact and compact.search(clause))
+            if not matches:continue
+            if re.search(r"\b(?:penalty|injured|reported|eligible|challenge|replay|review)\b",clause,re.I):continue
+            names = [name for name in player_names.values() if ((full_name_pattern(name) and full_name_pattern(name).search(clause)) or (compact_name_pattern(name) and compact_name_pattern(name).search(clause)))]
+            if names and re.search(r"\b(?:tackle|rush|run|pass|sack)\b",type_text,re.I):
+                add(pid,"tackler")
+                if len(names)>1:add(pid,"assist")
     return roles
 
 
@@ -298,7 +313,11 @@ def parse_event(payload, wanted_players):
     states = {pid: {metric: 0.0 for metric in BASE_METRICS} for pid in wanted}
     timelines = {pid: {} for pid in wanted}
 
+    seen = set()
     for play in summary_plays(payload):
+        identity = str(play.get("id") or play.get("sequenceNumber") or "")
+        if identity and identity in seen:continue
+        if identity:seen.add(identity)
         text = str(play.get("text") or play.get("shortText") or "")
         context = (play_type_text(play) + " " + text).lower()
         if re.search(r"\bno play\b", context):
@@ -440,6 +459,35 @@ def expected_value(game, metric):
     return number(game.get(metric))
 
 
+
+def timing_order(q,clock):
+    try:
+        q=int(q);s=str(clock)
+        if ":" in s:
+            a,b=s.split(":",1);left=int(a)*60+float(b)
+        else:left=float(s)
+        if q<1 or not 0<=left<=900:return None
+        return (q,-left)
+    except (ValueError,TypeError):return None
+
+def merge_verified_components(game,valid):
+    for metric,parts in COMBINATIONS.items():
+        if any(abs(expected_value(game,k))>1e-9 and not valid.get(k) for k in parts):continue
+        changes={}
+        for k in parts:
+            for value,q,clock in valid.get(k,[]):
+                order=timing_order(q,clock)
+                if order is not None:
+                    entry=changes.setdefault(order,{"q":q,"clock":clock,"values":{}})
+                    entry["values"][k]=value
+        totals={k:0 for k in parts};rows=[]
+        for _,item in sorted(changes.items()):
+            totals.update(item["values"])
+            append_timeline({metric:rows},metric,sum(totals.values()),item["q"],item["clock"])
+        if rows and abs(number(rows[-1][0])-expected_value(game,metric))<=.01:
+            valid[metric]=rows
+    return valid
+
 def validate_player_timelines(raw_timelines, game):
     valid = {}
     for metric in ALL_METRICS:
@@ -452,7 +500,7 @@ def validate_player_timelines(raw_timelines, game):
         actual = number(rows[-1][0])
         if abs(actual - expected) <= 0.01:
             valid[metric] = rows
-    return valid
+    return merge_verified_components(game,valid)
 
 
 def load_json(path, fallback):
@@ -494,15 +542,15 @@ def main():
     existing_events = (existing.get("events") or {}) if existing.get("schemaVersion") == schema_version else {}
     events = {}
     pending = {}
-    retries = existing.get('metricRetryAt') or {}
+    retries = existing.get('metricRetryAt') or {} if existing.get('timingRevision')==TIMING_REVISION else {}
     retry_cutoff = datetime.now(timezone.utc) - timedelta(days=7)
     partial = []
 
     for event_id, player_games in wanted.items():
         prior = existing_events.get(event_id) or {}
         retained = {
-            pid: prior.get(pid)
-            for pid in player_games
+            pid: validate_player_timelines(prior.get(pid) or {},game)
+            for pid,game in player_games.items()
             if pid in prior
         }
         events[event_id] = retained
@@ -518,9 +566,9 @@ def main():
         except (ValueError, TypeError):
             due = True
         if incomplete and due:
-            partial.append((event_id, incomplete))
+            partial.append((event_id, incomplete, max(str(g.get("date") or "") for g in player_games.values())))
     # Repair missing metrics without overwriting already verified timelines.
-    for event_id, incomplete in sorted(partial, key=lambda item: item[0], reverse=True)[:40]:
+    for event_id, incomplete, _ in sorted(partial, key=lambda item: (item[2],item[0]), reverse=True)[:240]:
         pending[event_id] = list(dict.fromkeys(pending.get(event_id, []) + incomplete))
 
     print(f"Hit timing coverage: {len(wanted) - len(pending)}/{len(wanted)} events complete; {len(pending)} to fetch.")
@@ -541,7 +589,7 @@ def main():
                 except Exception as exc:
                     print(f"WARNING: play-by-play failed for {event_id}: {exc}", file=sys.stderr)
 
-    changed = False
+    changed = existing.get("timingRevision")!=TIMING_REVISION or events!=existing_events
     for event_id, by_player in fetched.items():
         player_games = wanted[event_id]
         for pid, raw_timelines in by_player.items():
@@ -549,7 +597,7 @@ def main():
             previous = events.setdefault(event_id, {}).get(pid) or {}
             merged = dict(previous)
             merged.update(valid)
-            events[event_id][pid] = merged
+            events[event_id][pid] = merge_verified_components(player_games[pid],merged)
             changed = True
         retries[event_id] = datetime.now(timezone.utc).isoformat()
 
@@ -563,6 +611,7 @@ def main():
 
     payload = {
         "schemaVersion": schema_version,
+        "timingRevision": TIMING_REVISION,
         "season": stats.get("season"),
         "availableSeasons": stats.get("availableSeasons") or [],
         "updatedAt": datetime.now(timezone.utc).isoformat(),
@@ -574,6 +623,8 @@ def main():
     OUT.write_text(json.dumps(payload, separators=(",", ":")) + "\n", encoding="utf-8")
     covered_players = sum(len(x) for x in events.values())
     covered_metrics = sum(len(metrics) for event in events.values() for metrics in event.values())
+    possible=sum(1 for event,players in wanted.items() for pid,g in players.items() for k in ALL_METRICS if abs(expected_value(g,k))>1e-9)
+    print(f"Verified NFL timing coverage: {covered_metrics}/{possible} nonzero stat timelines")
     print(f"Wrote hit timing for {len(events)} events / {covered_players} player-games / {covered_metrics} validated metric timelines.")
 
 

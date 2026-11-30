@@ -1931,6 +1931,7 @@ function modelHitTimingRows(game,player,metric){
   const data=state.hitTimingData?.events?.[eventId]?.[playerId]||{};
   if(data[metric]?.length)return data[metric];
   if(NBA_MODE&&window.nbaCombinedTiming)return window.nbaCombinedTiming(data,game.stats||{},metric);
+  if(!NBA_MODE){const parts={touchdowns:["rushingTouchdowns","receivingTouchdowns"],allPurposeYards:["rushingYards","receivingYards"],passRushYards:["passingYards","rushingYards"],passRushRecYards:["passingYards","rushingYards","receivingYards"]}[metric];if(parts&&parts.every(k=>num(game[k])===0||data[k]?.length&&Number(data[k].at(-1)[0])===num(game[k]))){const changes=parts.flatMap(k=>(data[k]||[]).map(([v,q,c])=>({k,v:Number(v),q,c,t:Number(q)*1000-(String(c).includes(":")?Number(String(c).split(":")[0])*60+Number(String(c).split(":")[1]):Number(c))}))).filter(x=>Number.isFinite(x.t)).sort((a,b)=>a.t-b.t);const totals=Object.fromEntries(parts.map(k=>[k,0]));const rows=[];for(let i=0;i<changes.length;){const x=changes[i];let j=i;while(j<changes.length&&changes[j].t===x.t){const a=changes[j++];totals[a.k]=a.v}rows.push([Object.values(totals).reduce((a,b)=>a+b,0),x.q,x.c]);i=j}return rows;}}
   return [];
 }
 function modelHitTimingForGame(row,game,player){

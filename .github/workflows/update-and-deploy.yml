@@ -15,6 +15,7 @@ on:
     paths:
       - "scripts/update_stats.py"
       - "scripts/update_hit_timing.py"
+      - "scripts/test_nfl_timing.py"
       - "scripts/update_team_stats.py"
       - "scripts/update_odds.py"
       - "scripts/build_model_calibration.py"
@@ -63,7 +64,9 @@ jobs:
         run: python scripts/update_team_stats.py
 
       - name: Build ESPN prop hit timing
-        run: python scripts/update_hit_timing.py
+        run: |
+          python scripts/test_nfl_timing.py
+          python scripts/update_hit_timing.py
 
       - name: Validate generated model code
         run: |
