@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T22:41:21.214578+00:00",
+  "updatedAt": "2026-11-30T23:39:43.783113+00:00",
   "source": "Frozen pregame FanDuel boards graded from completed ESPN game logs",
   "objective": "Maximize out-of-sample hit rate among the highest-scored legs while preserving probability calibration",
   "samples": 45441,
-  "completedGames": 86,
+  "completedGames": 87,
   "status": "held",
   "promotionReason": "Champion setup held: incumbent 0.784 vs challenger 0.785; weights still refit on every graded leg",
   "liveBlend": 0.375,
@@ -87,7 +87,7 @@
       "game"
     ],
     "trainedSamples": 45441,
-    "trainedGames": 86
+    "trainedGames": 87
   },
   "candidate": {
     "config": {
@@ -428,19 +428,6 @@
   ],
   "trainingRuns": [
     {
-      "updatedAt": "2026-11-01T23:39:51.538797+00:00",
-      "samples": 31670,
-      "completedGames": 71,
-      "promoted": false,
-      "status": "held",
-      "topHitRate": 0.811208,
-      "topThreshold": 0.67717,
-      "accuracy": 0.750174,
-      "brier": 0.16447,
-      "liveBlend": 0.378,
-      "setup": "steady"
-    },
-    {
       "updatedAt": "2026-11-02T02:54:48.036936+00:00",
       "samples": 31670,
       "completedGames": 72,
@@ -678,6 +665,19 @@
       "updatedAt": "2026-11-30T22:41:21.214578+00:00",
       "samples": 45441,
       "completedGames": 86,
+      "promoted": false,
+      "status": "held",
+      "topHitRate": 0.803279,
+      "topThreshold": 0.671774,
+      "accuracy": 0.747519,
+      "brier": 0.165572,
+      "liveBlend": 0.375,
+      "setup": "steady"
+    },
+    {
+      "updatedAt": "2026-11-30T23:39:43.783113+00:00",
+      "samples": 45441,
+      "completedGames": 87,
       "promoted": false,
       "status": "held",
       "topHitRate": 0.803279,
