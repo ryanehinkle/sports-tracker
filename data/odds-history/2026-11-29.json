@@ -63,7 +63,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 29.0,
+            "gradedAt": "2026-11-30T04:35:28.852500+00:00"
           }
         },
         {
@@ -117,7 +119,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 29.0,
+            "gradedAt": "2026-11-30T04:35:28.852528+00:00"
           }
         },
         {
@@ -148,7 +152,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.852584+00:00"
           }
         },
         {
@@ -204,7 +210,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.852630+00:00"
           }
         },
         {
@@ -694,7 +702,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 31.0,
+            "gradedAt": "2026-11-30T04:35:28.853144+00:00"
           }
         },
         {
@@ -750,7 +760,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 31.0,
+            "gradedAt": "2026-11-30T04:35:28.853185+00:00"
           }
         },
         {
@@ -806,7 +818,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 31.0,
+            "gradedAt": "2026-11-30T04:35:28.853222+00:00"
           }
         },
         {
@@ -862,7 +876,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 31.0,
+            "gradedAt": "2026-11-30T04:35:28.853258+00:00"
           }
         },
         {
@@ -918,7 +934,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853297+00:00"
           }
         },
         {
@@ -974,7 +992,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853335+00:00"
           }
         },
         {
@@ -1030,7 +1050,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853372+00:00"
           }
         },
         {
@@ -1086,7 +1108,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853408+00:00"
           }
         },
         {
@@ -1142,7 +1166,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853444+00:00"
           }
         },
         {
@@ -1198,7 +1224,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853479+00:00"
           }
         },
         {
@@ -1254,7 +1282,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853515+00:00"
           }
         },
         {
@@ -1310,7 +1340,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853551+00:00"
           }
         },
         {
@@ -1366,7 +1398,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853587+00:00"
           }
         },
         {
@@ -1422,7 +1456,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853622+00:00"
           }
         },
         {
@@ -1478,7 +1514,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853658+00:00"
           }
         },
         {
@@ -1534,7 +1572,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853693+00:00"
           }
         },
         {
@@ -1590,7 +1630,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853729+00:00"
           }
         },
         {
@@ -1641,7 +1683,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.853764+00:00"
           }
         },
         {
@@ -1697,7 +1741,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.853799+00:00"
           }
         },
         {
@@ -1753,7 +1799,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.853832+00:00"
           }
         },
         {
@@ -1809,7 +1857,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.853865+00:00"
           }
         },
         {
@@ -1865,7 +1915,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.853898+00:00"
           }
         },
         {
@@ -1921,7 +1973,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.853931+00:00"
           }
         },
         {
@@ -1972,7 +2026,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.853964+00:00"
           }
         },
         {
@@ -2023,7 +2079,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.853997+00:00"
           }
         },
         {
@@ -2074,7 +2132,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.854029+00:00"
           }
         },
         {
@@ -2125,7 +2185,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.854074+00:00"
           }
         },
         {
@@ -2181,7 +2243,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 108.0,
+            "gradedAt": "2026-11-30T04:35:28.854119+00:00"
           }
         },
         {
@@ -2237,7 +2301,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 108.0,
+            "gradedAt": "2026-11-30T04:35:28.854161+00:00"
           }
         },
         {
@@ -2293,7 +2359,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 108.0,
+            "gradedAt": "2026-11-30T04:35:28.854202+00:00"
           }
         },
         {
@@ -2349,7 +2417,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 108.0,
+            "gradedAt": "2026-11-30T04:35:28.854243+00:00"
           }
         },
         {
@@ -2405,7 +2475,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854280+00:00"
           }
         },
         {
@@ -2461,7 +2533,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854316+00:00"
           }
         },
         {
@@ -2517,7 +2591,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854352+00:00"
           }
         },
         {
@@ -2573,7 +2649,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854388+00:00"
           }
         },
         {
@@ -2629,7 +2707,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854423+00:00"
           }
         },
         {
@@ -2685,7 +2765,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854459+00:00"
           }
         },
         {
@@ -2741,7 +2823,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854498+00:00"
           }
         },
         {
@@ -2797,7 +2881,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854535+00:00"
           }
         },
         {
@@ -2853,7 +2939,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854570+00:00"
           }
         },
         {
@@ -2909,7 +2997,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854605+00:00"
           }
         },
         {
@@ -2965,7 +3055,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854640+00:00"
           }
         },
         {
@@ -3021,7 +3113,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854675+00:00"
           }
         },
         {
@@ -3072,7 +3166,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.854716+00:00"
           }
         },
         {
@@ -3128,7 +3224,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.854753+00:00"
           }
         },
         {
@@ -3179,7 +3277,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.854788+00:00"
           }
         },
         {
@@ -3235,7 +3335,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.854826+00:00"
           }
         },
         {
@@ -3291,7 +3393,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.854863+00:00"
           }
         },
         {
@@ -3347,7 +3451,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.854904+00:00"
           }
         },
         {
@@ -3502,7 +3608,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.855050+00:00"
           }
         },
         {
@@ -3708,7 +3816,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.855194+00:00"
           }
         },
         {
@@ -3786,7 +3896,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.855256+00:00"
           }
         },
         {
@@ -3865,7 +3977,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.855306+00:00"
           }
         },
         {
@@ -4440,7 +4554,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.855697+00:00"
           }
         },
         {
@@ -4488,7 +4604,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.855724+00:00"
           }
         },
         {
@@ -4536,7 +4654,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.855751+00:00"
           }
         },
         {
@@ -4579,7 +4699,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.855779+00:00"
           }
         },
         {
@@ -4627,7 +4749,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.855807+00:00"
           }
         },
         {
@@ -4675,7 +4799,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.855834+00:00"
           }
         },
         {
@@ -4723,7 +4849,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.855860+00:00"
           }
         },
         {
@@ -4771,7 +4899,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.855886+00:00"
           }
         },
         {
@@ -4819,7 +4949,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.855912+00:00"
           }
         },
         {
@@ -4867,7 +4999,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.855938+00:00"
           }
         },
         {
@@ -4915,7 +5049,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.855964+00:00"
           }
         },
         {
@@ -4963,7 +5099,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.855990+00:00"
           }
         },
         {
@@ -5011,7 +5149,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.856016+00:00"
           }
         },
         {
@@ -5059,7 +5199,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.856042+00:00"
           }
         },
         {
@@ -5102,7 +5244,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.856080+00:00"
           }
         },
         {
@@ -5145,7 +5289,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 270.0,
+            "gradedAt": "2026-11-30T04:35:28.856109+00:00"
           }
         },
         {
@@ -5193,7 +5339,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856135+00:00"
           }
         },
         {
@@ -5241,7 +5389,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856161+00:00"
           }
         },
         {
@@ -5289,7 +5439,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856186+00:00"
           }
         },
         {
@@ -5337,7 +5489,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856212+00:00"
           }
         },
         {
@@ -5385,7 +5539,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856238+00:00"
           }
         },
         {
@@ -5433,7 +5589,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856263+00:00"
           }
         },
         {
@@ -5481,7 +5639,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856288+00:00"
           }
         },
         {
@@ -5529,7 +5689,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856314+00:00"
           }
         },
         {
@@ -5572,7 +5734,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856339+00:00"
           }
         },
         {
@@ -5615,7 +5779,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856364+00:00"
           }
         },
         {
@@ -5658,7 +5824,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856389+00:00"
           }
         },
         {
@@ -5701,7 +5869,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 26.0,
+            "gradedAt": "2026-11-30T04:35:28.856413+00:00"
           }
         },
         {
@@ -5744,7 +5914,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.856439+00:00"
           }
         },
         {
@@ -5800,7 +5972,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.856481+00:00"
           }
         },
         {
@@ -5882,7 +6056,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.856552+00:00"
           }
         },
         {
@@ -6155,7 +6331,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 12.0,
+            "gradedAt": "2026-11-30T04:35:28.856759+00:00"
           }
         },
         {
@@ -6206,7 +6384,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 12.0,
+            "gradedAt": "2026-11-30T04:35:28.856794+00:00"
           }
         },
         {
@@ -6262,7 +6442,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 12.0,
+            "gradedAt": "2026-11-30T04:35:28.856828+00:00"
           }
         },
         {
@@ -6318,7 +6500,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 12.0,
+            "gradedAt": "2026-11-30T04:35:28.856862+00:00"
           }
         },
         {
@@ -6374,7 +6558,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.856894+00:00"
           }
         },
         {
@@ -6430,7 +6616,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.856926+00:00"
           }
         },
         {
@@ -6486,7 +6674,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.856958+00:00"
           }
         },
         {
@@ -6542,7 +6732,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.856990+00:00"
           }
         },
         {
@@ -6598,7 +6790,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.857022+00:00"
           }
         },
         {
@@ -6649,7 +6843,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.857054+00:00"
           }
         },
         {
@@ -6705,7 +6901,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.857099+00:00"
           }
         },
         {
@@ -6761,7 +6959,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.857132+00:00"
           }
         },
         {
@@ -6817,7 +7017,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.857163+00:00"
           }
         },
         {
@@ -6873,7 +7075,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.857195+00:00"
           }
         },
         {
@@ -6929,7 +7133,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.857226+00:00"
           }
         },
         {
@@ -6980,7 +7186,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.857258+00:00"
           }
         },
         {
@@ -7031,7 +7239,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 20.0,
+            "gradedAt": "2026-11-30T04:35:28.857290+00:00"
           }
         },
         {
@@ -7087,7 +7297,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.857321+00:00"
           }
         },
         {
@@ -7143,7 +7355,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.857351+00:00"
           }
         },
         {
@@ -7199,7 +7413,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.857380+00:00"
           }
         },
         {
@@ -7255,7 +7471,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.857409+00:00"
           }
         },
         {
@@ -7311,7 +7529,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.857438+00:00"
           }
         },
         {
@@ -7362,7 +7582,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.857467+00:00"
           }
         },
         {
@@ -7413,7 +7635,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.857497+00:00"
           }
         },
         {
@@ -7469,7 +7693,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 31.0,
+            "gradedAt": "2026-11-30T04:35:28.857534+00:00"
           }
         },
         {
@@ -7525,7 +7751,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 31.0,
+            "gradedAt": "2026-11-30T04:35:28.857572+00:00"
           }
         },
         {
@@ -7581,7 +7809,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857605+00:00"
           }
         },
         {
@@ -7637,7 +7867,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857637+00:00"
           }
         },
         {
@@ -7693,7 +7925,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857669+00:00"
           }
         },
         {
@@ -7749,7 +7983,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857701+00:00"
           }
         },
         {
@@ -7805,7 +8041,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857734+00:00"
           }
         },
         {
@@ -7861,7 +8099,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857766+00:00"
           }
         },
         {
@@ -7917,7 +8157,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857799+00:00"
           }
         },
         {
@@ -7973,7 +8215,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857831+00:00"
           }
         },
         {
@@ -8024,7 +8268,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857863+00:00"
           }
         },
         {
@@ -8075,7 +8321,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857895+00:00"
           }
         },
         {
@@ -8126,7 +8374,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 11.0,
+            "gradedAt": "2026-11-30T04:35:28.857927+00:00"
           }
         },
         {
@@ -8177,7 +8427,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.857959+00:00"
           }
         },
         {
@@ -8233,7 +8485,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.857992+00:00"
           }
         },
         {
@@ -8289,7 +8543,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.858025+00:00"
           }
         },
         {
@@ -8337,7 +8593,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.858052+00:00"
           }
         },
         {
@@ -9005,7 +9263,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.858552+00:00"
           }
         },
         {
@@ -9053,7 +9313,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.858579+00:00"
           }
         },
         {
@@ -9101,7 +9363,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.858603+00:00"
           }
         },
         {
@@ -9149,7 +9413,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.858628+00:00"
           }
         },
         {
@@ -9197,7 +9463,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858653+00:00"
           }
         },
         {
@@ -9245,7 +9513,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858678+00:00"
           }
         },
         {
@@ -9288,7 +9558,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858702+00:00"
           }
         },
         {
@@ -9331,7 +9603,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858727+00:00"
           }
         },
         {
@@ -9374,7 +9648,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858751+00:00"
           }
         },
         {
@@ -9422,7 +9698,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858776+00:00"
           }
         },
         {
@@ -9465,7 +9743,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858800+00:00"
           }
         },
         {
@@ -9508,7 +9788,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858824+00:00"
           }
         },
         {
@@ -9551,7 +9833,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858848+00:00"
           }
         },
         {
@@ -9594,7 +9878,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858871+00:00"
           }
         },
         {
@@ -9637,7 +9923,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 174.0,
+            "gradedAt": "2026-11-30T04:35:28.858896+00:00"
           }
         },
         {
@@ -9685,7 +9973,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.858919+00:00"
           }
         },
         {
@@ -9733,7 +10023,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.858943+00:00"
           }
         },
         {
@@ -9781,7 +10073,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.858967+00:00"
           }
         },
         {
@@ -9829,7 +10123,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.858991+00:00"
           }
         },
         {
@@ -9877,7 +10173,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.859015+00:00"
           }
         },
         {
@@ -9925,7 +10223,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.859038+00:00"
           }
         },
         {
@@ -9968,7 +10268,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.859073+00:00"
           }
         },
         {
@@ -10011,7 +10313,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.859100+00:00"
           }
         },
         {
@@ -10054,7 +10358,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.859124+00:00"
           }
         },
         {
@@ -10097,7 +10403,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 10.0,
+            "gradedAt": "2026-11-30T04:35:28.859148+00:00"
           }
         },
         {
@@ -10140,7 +10448,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.859171+00:00"
           }
         },
         {
@@ -10171,7 +10481,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.859209+00:00"
           }
         },
         {
@@ -10346,7 +10658,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.859316+00:00"
           }
         },
         {
@@ -10769,7 +11083,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 14.0,
+            "gradedAt": "2026-11-30T04:35:28.859760+00:00"
           }
         },
         {
@@ -10820,7 +11136,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 14.0,
+            "gradedAt": "2026-11-30T04:35:28.859800+00:00"
           }
         },
         {
@@ -10871,7 +11189,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 14.0,
+            "gradedAt": "2026-11-30T04:35:28.859837+00:00"
           }
         },
         {
@@ -10922,7 +11242,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 14.0,
+            "gradedAt": "2026-11-30T04:35:28.859875+00:00"
           }
         },
         {
@@ -10973,7 +11295,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.859912+00:00"
           }
         },
         {
@@ -11024,7 +11348,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.859949+00:00"
           }
         },
         {
@@ -11075,7 +11401,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.859986+00:00"
           }
         },
         {
@@ -11126,7 +11454,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860022+00:00"
           }
         },
         {
@@ -11177,7 +11507,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860058+00:00"
           }
         },
         {
@@ -11228,7 +11560,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860107+00:00"
           }
         },
         {
@@ -11284,7 +11618,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860145+00:00"
           }
         },
         {
@@ -11335,7 +11671,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860182+00:00"
           }
         },
         {
@@ -11386,7 +11724,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860218+00:00"
           }
         },
         {
@@ -11437,7 +11777,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860254+00:00"
           }
         },
         {
@@ -11488,7 +11830,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860290+00:00"
           }
         },
         {
@@ -11539,7 +11883,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860325+00:00"
           }
         },
         {
@@ -11590,7 +11936,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860362+00:00"
           }
         },
         {
@@ -11641,7 +11989,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 52.0,
+            "gradedAt": "2026-11-30T04:35:28.860399+00:00"
           }
         },
         {
@@ -11692,7 +12042,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860433+00:00"
           }
         },
         {
@@ -11743,7 +12095,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860467+00:00"
           }
         },
         {
@@ -11794,7 +12148,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860500+00:00"
           }
         },
         {
@@ -11845,7 +12201,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860534+00:00"
           }
         },
         {
@@ -11896,7 +12254,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860569+00:00"
           }
         },
         {
@@ -11947,7 +12307,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860603+00:00"
           }
         },
         {
@@ -11998,7 +12360,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860637+00:00"
           }
         },
         {
@@ -12049,7 +12413,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860670+00:00"
           }
         },
         {
@@ -12100,7 +12466,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.860706+00:00"
           }
         },
         {
@@ -12151,7 +12519,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.860741+00:00"
           }
         },
         {
@@ -12202,7 +12572,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860777+00:00"
           }
         },
         {
@@ -12258,7 +12630,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 6.0,
+            "gradedAt": "2026-11-30T04:35:28.860813+00:00"
           }
         },
         {
@@ -12396,7 +12770,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.860911+00:00"
           }
         },
         {
@@ -12458,7 +12834,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.860981+00:00"
           }
         },
         {
@@ -12514,7 +12892,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.861019+00:00"
           }
         },
         {
@@ -12725,7 +13105,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861191+00:00"
           }
         },
         {
@@ -12776,7 +13158,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861228+00:00"
           }
         },
         {
@@ -12832,7 +13216,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861263+00:00"
           }
         },
         {
@@ -12888,7 +13274,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861299+00:00"
           }
         },
         {
@@ -12944,7 +13332,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861334+00:00"
           }
         },
         {
@@ -13000,7 +13390,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861368+00:00"
           }
         },
         {
@@ -13056,7 +13448,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861402+00:00"
           }
         },
         {
@@ -13112,7 +13506,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861436+00:00"
           }
         },
         {
@@ -13168,7 +13564,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861470+00:00"
           }
         },
         {
@@ -13224,7 +13622,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861504+00:00"
           }
         },
         {
@@ -13280,7 +13680,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861537+00:00"
           }
         },
         {
@@ -13336,7 +13738,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861571+00:00"
           }
         },
         {
@@ -13392,7 +13796,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861604+00:00"
           }
         },
         {
@@ -13448,7 +13854,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861637+00:00"
           }
         },
         {
@@ -13504,7 +13912,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861670+00:00"
           }
         },
         {
@@ -13560,7 +13970,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861703+00:00"
           }
         },
         {
@@ -13616,7 +14028,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.861737+00:00"
           }
         },
         {
@@ -13672,7 +14086,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.861768+00:00"
           }
         },
         {
@@ -13728,7 +14144,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.861799+00:00"
           }
         },
         {
@@ -13784,7 +14202,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.861830+00:00"
           }
         },
         {
@@ -13840,7 +14260,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.861860+00:00"
           }
         },
         {
@@ -13896,7 +14318,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.861891+00:00"
           }
         },
         {
@@ -13952,7 +14376,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.861923+00:00"
           }
         },
         {
@@ -14003,7 +14429,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.861955+00:00"
           }
         },
         {
@@ -14059,7 +14487,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.861990+00:00"
           }
         },
         {
@@ -14115,7 +14545,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.862024+00:00"
           }
         },
         {
@@ -15497,7 +15929,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.862830+00:00"
           }
         },
         {
@@ -15548,7 +15982,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.862873+00:00"
           }
         },
         {
@@ -15697,7 +16133,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 22.0,
+            "gradedAt": "2026-11-30T04:35:28.862992+00:00"
           }
         },
         {
@@ -15753,7 +16191,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 22.0,
+            "gradedAt": "2026-11-30T04:35:28.863030+00:00"
           }
         },
         {
@@ -15809,7 +16249,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 22.0,
+            "gradedAt": "2026-11-30T04:35:28.863078+00:00"
           }
         },
         {
@@ -15865,7 +16307,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 22.0,
+            "gradedAt": "2026-11-30T04:35:28.863119+00:00"
           }
         },
         {
@@ -15921,7 +16365,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863156+00:00"
           }
         },
         {
@@ -15977,7 +16423,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863193+00:00"
           }
         },
         {
@@ -16033,7 +16481,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863229+00:00"
           }
         },
         {
@@ -16089,7 +16539,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863266+00:00"
           }
         },
         {
@@ -16145,7 +16597,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863301+00:00"
           }
         },
         {
@@ -16201,7 +16655,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863337+00:00"
           }
         },
         {
@@ -16257,7 +16713,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863373+00:00"
           }
         },
         {
@@ -16313,7 +16771,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863409+00:00"
           }
         },
         {
@@ -16369,7 +16829,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863444+00:00"
           }
         },
         {
@@ -16425,7 +16887,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863479+00:00"
           }
         },
         {
@@ -16481,7 +16945,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863515+00:00"
           }
         },
         {
@@ -16537,7 +17003,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863550+00:00"
           }
         },
         {
@@ -16588,7 +17056,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863585+00:00"
           }
         },
         {
@@ -16639,7 +17109,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863620+00:00"
           }
         },
         {
@@ -16690,7 +17162,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 70.0,
+            "gradedAt": "2026-11-30T04:35:28.863655+00:00"
           }
         },
         {
@@ -16746,7 +17220,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.863689+00:00"
           }
         },
         {
@@ -16802,7 +17278,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.863722+00:00"
           }
         },
         {
@@ -16858,7 +17336,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.863755+00:00"
           }
         },
         {
@@ -16909,7 +17389,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.863789+00:00"
           }
         },
         {
@@ -16960,7 +17442,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.863822+00:00"
           }
         },
         {
@@ -17011,7 +17495,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.863855+00:00"
           }
         },
         {
@@ -17062,7 +17548,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.863890+00:00"
           }
         },
         {
@@ -17118,7 +17606,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.863926+00:00"
           }
         },
         {
@@ -17174,7 +17664,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.863963+00:00"
           }
         },
         {
@@ -17222,7 +17714,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.863993+00:00"
           }
         },
         {
@@ -17580,7 +18074,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 35.0,
+            "gradedAt": "2026-11-30T04:35:28.864234+00:00"
           }
         },
         {
@@ -17628,7 +18124,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 35.0,
+            "gradedAt": "2026-11-30T04:35:28.864263+00:00"
           }
         },
         {
@@ -17676,7 +18174,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 35.0,
+            "gradedAt": "2026-11-30T04:35:28.864291+00:00"
           }
         },
         {
@@ -17724,7 +18224,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 35.0,
+            "gradedAt": "2026-11-30T04:35:28.864318+00:00"
           }
         },
         {
@@ -17772,7 +18274,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864345+00:00"
           }
         },
         {
@@ -17820,7 +18324,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864372+00:00"
           }
         },
         {
@@ -17868,7 +18374,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864398+00:00"
           }
         },
         {
@@ -17916,7 +18424,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864425+00:00"
           }
         },
         {
@@ -17964,7 +18474,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864451+00:00"
           }
         },
         {
@@ -18012,7 +18524,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864477+00:00"
           }
         },
         {
@@ -18060,7 +18574,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864503+00:00"
           }
         },
         {
@@ -18108,7 +18624,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864529+00:00"
           }
         },
         {
@@ -18156,7 +18674,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864555+00:00"
           }
         },
         {
@@ -18204,7 +18724,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864581+00:00"
           }
         },
         {
@@ -18252,7 +18774,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864607+00:00"
           }
         },
         {
@@ -18300,7 +18824,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864633+00:00"
           }
         },
         {
@@ -18348,7 +18874,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864658+00:00"
           }
         },
         {
@@ -18396,7 +18924,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864684+00:00"
           }
         },
         {
@@ -18444,7 +18974,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 62.0,
+            "gradedAt": "2026-11-30T04:35:28.864715+00:00"
           }
         },
         {
@@ -18492,7 +19024,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.864740+00:00"
           }
         },
         {
@@ -18540,7 +19074,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.864763+00:00"
           }
         },
         {
@@ -18588,7 +19124,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.864787+00:00"
           }
         },
         {
@@ -18636,7 +19174,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.864811+00:00"
           }
         },
         {
@@ -18684,7 +19224,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.864835+00:00"
           }
         },
         {
@@ -18732,7 +19274,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.864858+00:00"
           }
         },
         {
@@ -18775,7 +19319,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.864882+00:00"
           }
         },
         {
@@ -18823,7 +19369,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 63.0,
+            "gradedAt": "2026-11-30T04:35:28.864913+00:00"
           }
         },
         {
@@ -18871,7 +19419,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 63.0,
+            "gradedAt": "2026-11-30T04:35:28.864945+00:00"
           }
         },
         {
@@ -18919,7 +19469,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.864972+00:00"
           }
         },
         {
@@ -18967,7 +19519,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.864998+00:00"
           }
         },
         {
@@ -19015,7 +19569,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.865025+00:00"
           }
         },
         {
@@ -19063,7 +19619,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.865051+00:00"
           }
         },
         {
@@ -19111,7 +19669,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.865091+00:00"
           }
         },
         {
@@ -19154,7 +19714,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.865120+00:00"
           }
         },
         {
@@ -19197,7 +19759,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.865146+00:00"
           }
         },
         {
@@ -19240,7 +19804,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.865171+00:00"
           }
         },
         {
@@ -19288,7 +19854,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.865198+00:00"
           }
         },
         {
@@ -19336,7 +19904,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.865226+00:00"
           }
         },
         {
@@ -19367,7 +19937,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.865271+00:00"
           }
         },
         {
@@ -19511,7 +20083,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.865350+00:00"
           }
         },
         {
@@ -19573,7 +20147,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.865417+00:00"
           }
         },
         {
@@ -19604,7 +20180,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.865459+00:00"
           }
         },
         {
@@ -19709,7 +20287,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.865535+00:00"
           }
         },
         {
@@ -19740,7 +20320,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.865578+00:00"
           }
         },
         {
@@ -19796,7 +20378,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.865617+00:00"
           }
         },
         {
@@ -20007,7 +20591,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 23.0,
+            "gradedAt": "2026-11-30T04:35:28.865776+00:00"
           }
         },
         {
@@ -20058,7 +20644,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 23.0,
+            "gradedAt": "2026-11-30T04:35:28.865812+00:00"
           }
         },
         {
@@ -20114,7 +20702,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 23.0,
+            "gradedAt": "2026-11-30T04:35:28.865848+00:00"
           }
         },
         {
@@ -20170,7 +20760,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 23.0,
+            "gradedAt": "2026-11-30T04:35:28.865883+00:00"
           }
         },
         {
@@ -20226,7 +20818,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.865918+00:00"
           }
         },
         {
@@ -20282,7 +20876,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.865953+00:00"
           }
         },
         {
@@ -20338,7 +20934,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.865987+00:00"
           }
         },
         {
@@ -20394,7 +20992,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866022+00:00"
           }
         },
         {
@@ -20450,7 +21050,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866056+00:00"
           }
         },
         {
@@ -20506,7 +21108,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866106+00:00"
           }
         },
         {
@@ -20562,7 +21166,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866143+00:00"
           }
         },
         {
@@ -20618,7 +21224,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866178+00:00"
           }
         },
         {
@@ -20674,7 +21282,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866213+00:00"
           }
         },
         {
@@ -20730,7 +21340,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866248+00:00"
           }
         },
         {
@@ -20786,7 +21398,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866282+00:00"
           }
         },
         {
@@ -20842,7 +21456,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866316+00:00"
           }
         },
         {
@@ -20898,7 +21514,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866351+00:00"
           }
         },
         {
@@ -20954,7 +21572,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 73.0,
+            "gradedAt": "2026-11-30T04:35:28.866385+00:00"
           }
         },
         {
@@ -21010,7 +21630,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.866418+00:00"
           }
         },
         {
@@ -21066,7 +21688,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.866451+00:00"
           }
         },
         {
@@ -21122,7 +21746,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.866483+00:00"
           }
         },
         {
@@ -21178,7 +21804,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.866515+00:00"
           }
         },
         {
@@ -21234,7 +21862,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.866546+00:00"
           }
         },
         {
@@ -21290,7 +21920,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.866578+00:00"
           }
         },
         {
@@ -21346,7 +21978,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.866610+00:00"
           }
         },
         {
@@ -21397,7 +22031,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.866644+00:00"
           }
         },
         {
@@ -21453,7 +22089,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.866679+00:00"
           }
         },
         {
@@ -21509,7 +22147,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-11-30T04:35:28.866715+00:00"
           }
         },
         {
@@ -21552,7 +22192,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.866747+00:00"
           }
         },
         {
@@ -21781,7 +22423,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.866949+00:00"
           }
         },
         {
@@ -21824,7 +22468,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.866978+00:00"
           }
         },
         {
@@ -21867,7 +22513,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867006+00:00"
           }
         },
         {
@@ -21910,7 +22558,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867034+00:00"
           }
         },
         {
@@ -21953,7 +22603,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867073+00:00"
           }
         },
         {
@@ -21996,7 +22648,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867104+00:00"
           }
         },
         {
@@ -22044,7 +22698,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867132+00:00"
           }
         },
         {
@@ -22087,7 +22743,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867160+00:00"
           }
         },
         {
@@ -22130,7 +22788,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867187+00:00"
           }
         },
         {
@@ -22173,7 +22833,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867214+00:00"
           }
         },
         {
@@ -22216,7 +22878,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867240+00:00"
           }
         },
         {
@@ -22259,7 +22923,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867267+00:00"
           }
         },
         {
@@ -22302,7 +22968,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867294+00:00"
           }
         },
         {
@@ -22345,7 +23013,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 19.0,
+            "gradedAt": "2026-11-30T04:35:28.867322+00:00"
           }
         },
         {
@@ -22388,7 +23058,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.867348+00:00"
           }
         },
         {
@@ -22419,7 +23091,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.867389+00:00"
           }
         },
         {
@@ -22450,7 +23124,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.867434+00:00"
           }
         },
         {
@@ -22481,7 +23157,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.867473+00:00"
           }
         },
         {
@@ -22537,7 +23215,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.867514+00:00"
           }
         },
         {
@@ -23058,7 +23738,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 13.0,
+            "gradedAt": "2026-11-30T04:35:28.868047+00:00"
           }
         },
         {
@@ -23114,7 +23796,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 13.0,
+            "gradedAt": "2026-11-30T04:35:28.868097+00:00"
           }
         },
         {
@@ -23170,7 +23854,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 13.0,
+            "gradedAt": "2026-11-30T04:35:28.868135+00:00"
           }
         },
         {
@@ -23226,7 +23912,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.868171+00:00"
           }
         },
         {
@@ -23282,7 +23970,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.868206+00:00"
           }
         },
         {
@@ -23338,7 +24028,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.868241+00:00"
           }
         },
         {
@@ -23394,7 +24086,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.868275+00:00"
           }
         },
         {
@@ -23450,7 +24144,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.868309+00:00"
           }
         },
         {
@@ -23506,7 +24202,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.868344+00:00"
           }
         },
         {
@@ -23562,7 +24260,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.868378+00:00"
           }
         },
         {
@@ -23618,7 +24318,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.868412+00:00"
           }
         },
         {
@@ -23674,7 +24376,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.868446+00:00"
           }
         },
         {
@@ -23730,7 +24434,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.868478+00:00"
           }
         },
         {
@@ -23786,7 +24492,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.868510+00:00"
           }
         },
         {
@@ -23842,7 +24550,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.868541+00:00"
           }
         },
         {
@@ -23898,7 +24608,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.868573+00:00"
           }
         },
         {
@@ -23954,7 +24666,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.868604+00:00"
           }
         },
         {
@@ -24010,7 +24724,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.868643+00:00"
           }
         },
         {
@@ -24066,7 +24782,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 66.0,
+            "gradedAt": "2026-11-30T04:35:28.868683+00:00"
           }
         },
         {
@@ -24122,7 +24840,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.868718+00:00"
           }
         },
         {
@@ -24178,7 +24898,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.868753+00:00"
           }
         },
         {
@@ -24234,7 +24956,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.868787+00:00"
           }
         },
         {
@@ -24290,7 +25014,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.868821+00:00"
           }
         },
         {
@@ -24346,7 +25072,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.868855+00:00"
           }
         },
         {
@@ -24402,7 +25130,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.868889+00:00"
           }
         },
         {
@@ -24458,7 +25188,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.868923+00:00"
           }
         },
         {
@@ -24514,7 +25246,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.868957+00:00"
           }
         },
         {
@@ -24570,7 +25304,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.868991+00:00"
           }
         },
         {
@@ -24626,7 +25362,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.869024+00:00"
           }
         },
         {
@@ -24677,7 +25415,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.869058+00:00"
           }
         },
         {
@@ -24728,7 +25468,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.869106+00:00"
           }
         },
         {
@@ -24779,7 +25521,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.869141+00:00"
           }
         },
         {
@@ -24830,7 +25574,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 42.0,
+            "gradedAt": "2026-11-30T04:35:28.869176+00:00"
           }
         },
         {
@@ -24886,7 +25632,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.869209+00:00"
           }
         },
         {
@@ -24937,7 +25685,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.869242+00:00"
           }
         },
         {
@@ -24993,7 +25743,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.869277+00:00"
           }
         },
         {
@@ -25049,7 +25801,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.869311+00:00"
           }
         },
         {
@@ -25080,7 +25834,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.869341+00:00"
           }
         },
         {
@@ -25142,7 +25898,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.869401+00:00"
           }
         },
         {
@@ -25198,7 +25956,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.869442+00:00"
           }
         },
         {
@@ -25440,7 +26200,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869638+00:00"
           }
         },
         {
@@ -25496,7 +26258,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869676+00:00"
           }
         },
         {
@@ -25552,7 +26316,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869714+00:00"
           }
         },
         {
@@ -25608,7 +26374,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869751+00:00"
           }
         },
         {
@@ -25664,7 +26432,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869788+00:00"
           }
         },
         {
@@ -25720,7 +26490,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869824+00:00"
           }
         },
         {
@@ -25776,7 +26548,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869861+00:00"
           }
         },
         {
@@ -25832,7 +26606,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869897+00:00"
           }
         },
         {
@@ -25888,7 +26664,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869933+00:00"
           }
         },
         {
@@ -25944,7 +26722,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869969+00:00"
           }
         },
         {
@@ -26000,7 +26780,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870005+00:00"
           }
         },
         {
@@ -26056,7 +26838,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870041+00:00"
           }
         },
         {
@@ -26112,7 +26896,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870095+00:00"
           }
         },
         {
@@ -26168,7 +26954,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870135+00:00"
           }
         },
         {
@@ -26224,7 +27012,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870172+00:00"
           }
         },
         {
@@ -26280,7 +27070,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870208+00:00"
           }
         },
         {
@@ -26336,7 +27128,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870244+00:00"
           }
         },
         {
@@ -26392,7 +27186,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870280+00:00"
           }
         },
         {
@@ -26448,7 +27244,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870316+00:00"
           }
         },
         {
@@ -26504,7 +27302,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.870353+00:00"
           }
         },
         {
@@ -26560,7 +27360,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.870387+00:00"
           }
         },
         {
@@ -26616,7 +27418,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.870422+00:00"
           }
         },
         {
@@ -26672,7 +27476,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.870455+00:00"
           }
         },
         {
@@ -26728,7 +27534,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.870489+00:00"
           }
         },
         {
@@ -26784,7 +27592,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.870522+00:00"
           }
         },
         {
@@ -26835,7 +27645,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.870555+00:00"
           }
         },
         {
@@ -26886,7 +27698,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.870589+00:00"
           }
         },
         {
@@ -26942,7 +27756,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.870624+00:00"
           }
         },
         {
@@ -26998,7 +27814,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.870661+00:00"
           }
         },
         {
@@ -27054,7 +27872,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-11-30T04:35:28.870698+00:00"
           }
         },
         {
@@ -27101,7 +27921,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.870736+00:00"
           }
         },
         {
@@ -27163,7 +27985,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-11-30T04:35:28.870788+00:00"
           }
         },
         {
@@ -27248,7 +28072,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870821+00:00"
           }
         },
         {
@@ -27302,7 +28128,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870835+00:00"
           }
         },
         {
@@ -27356,7 +28184,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870848+00:00"
           }
         },
         {
@@ -27410,7 +28240,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870860+00:00"
           }
         },
         {
@@ -27464,7 +28296,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870871+00:00"
           }
         },
         {
@@ -27518,7 +28352,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870883+00:00"
           }
         },
         {
@@ -27572,7 +28408,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870895+00:00"
           }
         },
         {
@@ -27626,7 +28464,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870906+00:00"
           }
         },
         {
@@ -27680,7 +28520,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870918+00:00"
           }
         },
         {
@@ -27734,7 +28576,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870930+00:00"
           }
         },
         {
@@ -27788,7 +28632,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870942+00:00"
           }
         },
         {
@@ -27842,7 +28688,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870953+00:00"
           }
         },
         {
@@ -27896,7 +28744,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870965+00:00"
           }
         },
         {
@@ -27950,7 +28800,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870976+00:00"
           }
         },
         {
@@ -28004,7 +28856,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870988+00:00"
           }
         },
         {
@@ -28058,7 +28912,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.870999+00:00"
           }
         },
         {
@@ -28112,7 +28968,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871011+00:00"
           }
         },
         {
@@ -28166,7 +29024,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871022+00:00"
           }
         },
         {
@@ -28220,7 +29080,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871034+00:00"
           }
         },
         {
@@ -28274,7 +29136,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871046+00:00"
           }
         },
         {
@@ -28328,7 +29192,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871057+00:00"
           }
         },
         {
@@ -28382,7 +29248,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871080+00:00"
           }
         },
         {
@@ -28436,7 +29304,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871093+00:00"
           }
         },
         {
@@ -28490,7 +29360,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871104+00:00"
           }
         },
         {
@@ -28544,7 +29416,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871116+00:00"
           }
         },
         {
@@ -28598,7 +29472,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871127+00:00"
           }
         },
         {
@@ -28652,7 +29528,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871139+00:00"
           }
         },
         {
@@ -28706,7 +29584,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871150+00:00"
           }
         },
         {
@@ -28760,7 +29640,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871162+00:00"
           }
         },
         {
@@ -28814,7 +29696,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871173+00:00"
           }
         },
         {
@@ -28868,7 +29752,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871185+00:00"
           }
         },
         {
@@ -28922,7 +29808,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871196+00:00"
           }
         },
         {
@@ -28976,7 +29864,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871208+00:00"
           }
         },
         {
@@ -29030,7 +29920,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871220+00:00"
           }
         },
         {
@@ -29084,7 +29976,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871231+00:00"
           }
         },
         {
@@ -29138,7 +30032,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871243+00:00"
           }
         },
         {
@@ -29192,7 +30088,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871255+00:00"
           }
         },
         {
@@ -29246,7 +30144,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871266+00:00"
           }
         },
         {
@@ -29300,7 +30200,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871278+00:00"
           }
         },
         {
@@ -29354,7 +30256,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871289+00:00"
           }
         },
         {
@@ -29408,7 +30312,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871301+00:00"
           }
         },
         {
@@ -29462,7 +30368,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871313+00:00"
           }
         },
         {
@@ -29516,7 +30424,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871324+00:00"
           }
         },
         {
@@ -29570,7 +30480,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871336+00:00"
           }
         },
         {
@@ -29624,7 +30536,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871347+00:00"
           }
         },
         {
@@ -29678,7 +30592,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871359+00:00"
           }
         },
         {
@@ -29732,7 +30648,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871370+00:00"
           }
         },
         {
@@ -29786,7 +30704,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871382+00:00"
           }
         },
         {
@@ -29840,7 +30760,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871394+00:00"
           }
         },
         {
@@ -29894,7 +30816,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871405+00:00"
           }
         },
         {
@@ -29948,7 +30872,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871417+00:00"
           }
         },
         {
@@ -30002,7 +30928,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871428+00:00"
           }
         },
         {
@@ -30056,7 +30984,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -3.0,
+            "gradedAt": "2026-11-30T04:35:28.871440+00:00"
           }
         },
         {
@@ -30110,7 +31040,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 13.0,
+            "gradedAt": "2026-11-30T04:35:28.871452+00:00"
           }
         },
         {
@@ -30164,7 +31096,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 13.0,
+            "gradedAt": "2026-11-30T04:35:28.871465+00:00"
           }
         },
         {
@@ -30218,7 +31152,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871486+00:00"
           }
         },
         {
@@ -30272,7 +31208,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871499+00:00"
           }
         },
         {
@@ -30326,7 +31264,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871512+00:00"
           }
         },
         {
@@ -30380,7 +31320,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871524+00:00"
           }
         },
         {
@@ -30434,7 +31376,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871536+00:00"
           }
         },
         {
@@ -30488,7 +31432,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871548+00:00"
           }
         },
         {
@@ -30542,7 +31488,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871560+00:00"
           }
         },
         {
@@ -30596,7 +31544,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871572+00:00"
           }
         },
         {
@@ -30650,7 +31600,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871584+00:00"
           }
         },
         {
@@ -30704,7 +31656,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871596+00:00"
           }
         },
         {
@@ -30758,7 +31712,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871608+00:00"
           }
         },
         {
@@ -30812,7 +31768,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871620+00:00"
           }
         },
         {
@@ -30866,7 +31824,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871632+00:00"
           }
         },
         {
@@ -30920,7 +31880,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871644+00:00"
           }
         },
         {
@@ -30974,7 +31936,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871655+00:00"
           }
         },
         {
@@ -31028,7 +31992,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871667+00:00"
           }
         },
         {
@@ -31082,7 +32048,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871679+00:00"
           }
         },
         {
@@ -31136,7 +32104,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871691+00:00"
           }
         },
         {
@@ -31190,7 +32160,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871703+00:00"
           }
         },
         {
@@ -31244,7 +32216,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871715+00:00"
           }
         },
         {
@@ -31298,7 +32272,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871727+00:00"
           }
         },
         {
@@ -31352,7 +32328,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871739+00:00"
           }
         },
         {
@@ -31406,7 +32384,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871751+00:00"
           }
         },
         {
@@ -31460,7 +32440,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871763+00:00"
           }
         },
         {
@@ -31514,7 +32496,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871774+00:00"
           }
         },
         {
@@ -31568,7 +32552,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871786+00:00"
           }
         },
         {
@@ -31622,7 +32608,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871798+00:00"
           }
         },
         {
@@ -31676,7 +32664,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871810+00:00"
           }
         },
         {
@@ -31730,7 +32720,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871822+00:00"
           }
         },
         {
@@ -31784,7 +32776,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871834+00:00"
           }
         },
         {
@@ -31838,7 +32832,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871845+00:00"
           }
         },
         {
@@ -31892,7 +32888,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871857+00:00"
           }
         },
         {
@@ -31946,7 +32944,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871869+00:00"
           }
         },
         {
@@ -32000,7 +33000,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871881+00:00"
           }
         },
         {
@@ -32054,7 +33056,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871893+00:00"
           }
         },
         {
@@ -32108,7 +33112,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871905+00:00"
           }
         },
         {
@@ -32162,7 +33168,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871917+00:00"
           }
         },
         {
@@ -32216,7 +33224,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871929+00:00"
           }
         },
         {
@@ -32270,7 +33280,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871941+00:00"
           }
         },
         {
@@ -32324,7 +33336,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871953+00:00"
           }
         },
         {
@@ -32378,7 +33392,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871964+00:00"
           }
         },
         {
@@ -32432,7 +33448,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871976+00:00"
           }
         },
         {
@@ -32486,7 +33504,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871988+00:00"
           }
         },
         {
@@ -32540,7 +33560,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872000+00:00"
           }
         },
         {
@@ -32594,7 +33616,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872012+00:00"
           }
         },
         {
@@ -32648,7 +33672,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872024+00:00"
           }
         },
         {
@@ -32702,7 +33728,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872036+00:00"
           }
         },
         {
@@ -32756,7 +33784,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872048+00:00"
           }
         },
         {
@@ -32810,7 +33840,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872059+00:00"
           }
         },
         {
@@ -32864,7 +33896,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872082+00:00"
           }
         },
         {
@@ -32918,7 +33952,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872094+00:00"
           }
         },
         {
@@ -32972,7 +34008,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872106+00:00"
           }
         },
         {
@@ -33026,7 +34064,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.872118+00:00"
           }
         },
         {
@@ -33080,7 +34120,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 16.0,
+            "gradedAt": "2026-11-30T04:35:28.872130+00:00"
           }
         },
         {
@@ -33134,7 +34176,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 16.0,
+            "gradedAt": "2026-11-30T04:35:28.872142+00:00"
           }
         }
       ],
@@ -33142,5 +34186,5 @@
       "snapshotKind": "last-pregame"
     }
   ],
-  "updatedAt": "2026-11-30T00:53:16.814167+00:00"
+  "updatedAt": "2026-11-30T04:35:28.872179+00:00"
 }

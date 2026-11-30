@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:17:10.972356+00:00",
+  "updatedAt": "2026-11-30T04:39:05.148413+00:00",
   "picks": [
     {
       "day": 1,
@@ -12315,7 +12315,9 @@
           "confidence": 87.6,
           "estimatedProbability": 0.876374,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-11-30T04:35:28.871929+00:00"
           }
         },
         {
@@ -12419,7 +12421,9 @@
           "confidence": 87.2,
           "estimatedProbability": 0.872263,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 24.0,
+            "gradedAt": "2026-11-30T04:35:28.869788+00:00"
           }
         },
         {
@@ -12471,7 +12475,9 @@
           "confidence": 81.7,
           "estimatedProbability": 0.817008,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 2.0,
+            "gradedAt": "2026-11-30T04:35:28.868478+00:00"
           }
         }
       ]
