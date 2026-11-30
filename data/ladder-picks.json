@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T22:41:22.692119+00:00",
+  "updatedAt": "2026-11-30T22:56:15.867464+00:00",
   "picks": [
     {
       "day": 1,
@@ -12753,6 +12753,517 @@
           "key": "36331654\u00a6Josh Cameron\u00a6Total Receptions\u00a6Under\u00a63.5\u00a6Under 3.5 Total Receptions",
           "confidence": 78.1,
           "estimatedProbability": 0.780597,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 17,
+      "day": 4,
+      "date": "2026-11-30",
+      "eventId": "36331659",
+      "matchup": "CAR @ TB",
+      "slot": "game-36331659",
+      "slotLabel": "Monday Night Football",
+      "slotOrder": 1,
+      "createdAt": "2026-11-30T22:56:15.867464+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 100,
+      "decimalOdds": 2.000431,
+      "estimatedProbability": 0.52473,
+      "confidence": 85.1,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "selection": "Over",
+          "awayAbbr": "CAR",
+          "proposition": "Over 9.5 Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2576925.png",
+          "odds": -580,
+          "player": "Darren Waller",
+          "line": 9.5,
+          "eventId": "36331659",
+          "alternate": true,
+          "matchup": "CAR @ TB",
+          "commenceTime": "2026-12-01T01:16:00.000Z",
+          "homeAbbr": "TB",
+          "team": "CAR",
+          "position": "TE",
+          "market": "Receiving Yards",
+          "scope": "player",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 50,
+              "hits": 1,
+              "total": 2
+            },
+            "current": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "previous": {
+              "pct": 78,
+              "hits": 7,
+              "total": 9
+            }
+          },
+          "decimalOdds": 1.172413793103448,
+          "key": "36331659\u00a6Darren Waller\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 84.5,
+          "estimatedProbability": 0.845163,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "selection": "Over",
+          "awayAbbr": "CAR",
+          "proposition": "Over 29.5 Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685472.png",
+          "odds": -550,
+          "player": "Tetairoa McMillan",
+          "line": 29.5,
+          "eventId": "36331659",
+          "alternate": true,
+          "matchup": "CAR @ TB",
+          "commenceTime": "2026-12-01T01:16:00.000Z",
+          "homeAbbr": "TB",
+          "team": "CAR",
+          "position": "WR",
+          "market": "Receiving Yards",
+          "scope": "player",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "decimalOdds": 1.181818181818182,
+          "key": "36331659\u00a6Tetairoa McMillan\u00a6Receiving Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Receiving Yards",
+          "confidence": 86.5,
+          "estimatedProbability": 0.865097,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "selection": "Over",
+          "awayAbbr": "CAR",
+          "proposition": "Over 1.5 Receptions",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567750.png",
+          "odds": -1000,
+          "player": "Emeka Egbuka",
+          "line": 1.5,
+          "eventId": "36331659",
+          "alternate": true,
+          "matchup": "CAR @ TB",
+          "commenceTime": "2026-12-01T01:16:00.000Z",
+          "homeAbbr": "TB",
+          "team": "TB",
+          "position": "WR",
+          "market": "Receptions",
+          "scope": "player",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 2
+            },
+            "current": {
+              "pct": 100,
+              "hits": 8,
+              "total": 8
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 15,
+              "total": 17
+            }
+          },
+          "decimalOdds": 1.1,
+          "key": "36331659\u00a6Emeka Egbuka\u00a6Receptions\u00a6Over\u00a61.5\u00a6Over 1.5 Receptions",
+          "confidence": 86.9,
+          "estimatedProbability": 0.868599,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "selection": "Over",
+          "awayAbbr": "CAR",
+          "proposition": "Over 0.5 Receptions",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567096.png",
+          "odds": -320,
+          "player": "John Metchie III",
+          "line": 0.5,
+          "eventId": "36331659",
+          "alternate": true,
+          "matchup": "CAR @ TB",
+          "commenceTime": "2026-12-01T01:16:00.000Z",
+          "homeAbbr": "TB",
+          "team": "CAR",
+          "position": "WR",
+          "market": "Receptions",
+          "scope": "player",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 89,
+              "hits": 8,
+              "total": 9
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 12,
+              "total": 16
+            }
+          },
+          "decimalOdds": 1.3125,
+          "key": "36331659\u00a6John Metchie III\u00a6Receptions\u00a6Over\u00a60.5\u00a6Over 0.5 Receptions",
+          "confidence": 82.6,
+          "estimatedProbability": 0.82625,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-11-30",
+      "eventId": "36331659",
+      "matchup": "CAR @ TB",
+      "slot": "game-36331659",
+      "slotLabel": "Monday Night Football",
+      "slotOrder": 91,
+      "createdAt": "2026-11-30T22:56:15.867464+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1023,
+      "decimalOdds": 11.228667,
+      "estimatedProbability": 0.137444,
+      "confidence": 67.9,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "selection": "Under",
+          "awayAbbr": "CAR",
+          "proposition": "Under 7.5 Rushing Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685350.png",
+          "odds": -115,
+          "player": "Trevor Etienne",
+          "line": 7.5,
+          "eventId": "36331659",
+          "alternate": false,
+          "matchup": "CAR @ TB",
+          "commenceTime": "2026-12-01T01:16:00.000Z",
+          "homeAbbr": "TB",
+          "team": "CAR",
+          "position": "RB",
+          "market": "Rushing Yards",
+          "scope": "player",
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 67,
+              "hits": 2,
+              "total": 3
+            },
+            "current": {
+              "pct": 67,
+              "hits": 4,
+              "total": 6
+            },
+            "previous": {
+              "pct": 76,
+              "hits": 13,
+              "total": 17
+            }
+          },
+          "decimalOdds": 1.869565217391304,
+          "key": "36331659\u00a6Trevor Etienne\u00a6Rushing Yards\u00a6Under\u00a67.5\u00a6Under 7.5 Rushing Yards",
+          "confidence": 63.5,
+          "estimatedProbability": 0.635005,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "selection": "Over",
+          "awayAbbr": "CAR",
+          "proposition": "Over 2.5 Chris Godwin - Total Receptions",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116165.png",
+          "odds": -122,
+          "player": "Chris Godwin Jr.",
+          "line": 2.5,
+          "eventId": "36331659",
+          "alternate": false,
+          "matchup": "CAR @ TB",
+          "commenceTime": "2026-12-01T01:16:00.000Z",
+          "homeAbbr": "TB",
+          "team": "TB",
+          "position": "WR",
+          "market": "Chris Godwin - Total Receptions",
+          "scope": "player",
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 67,
+              "hits": 2,
+              "total": 3
+            },
+            "current": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "previous": {
+              "pct": 78,
+              "hits": 7,
+              "total": 9
+            }
+          },
+          "decimalOdds": 1.819672131147541,
+          "key": "36331659\u00a6Chris Godwin Jr.\u00a6Chris Godwin - Total Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Chris Godwin - Total Receptions",
+          "confidence": 64.3,
+          "estimatedProbability": 0.643008,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "selection": "Over",
+          "awayAbbr": "CAR",
+          "proposition": "Player to Record a 10+ Yard Reception",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2576925.png",
+          "odds": -360,
+          "player": "Darren Waller",
+          "line": 9.5,
+          "eventId": "36331659",
+          "alternate": true,
+          "matchup": "CAR @ TB",
+          "commenceTime": "2026-12-01T01:16:00.000Z",
+          "homeAbbr": "TB",
+          "team": "CAR",
+          "position": "TE",
+          "market": "Player to Record a 10+ Yard Reception",
+          "scope": "player",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 50,
+              "hits": 1,
+              "total": 2
+            },
+            "current": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "previous": {
+              "pct": 67,
+              "hits": 6,
+              "total": 9
+            }
+          },
+          "decimalOdds": 1.277777777777778,
+          "key": "36331659\u00a6Darren Waller\u00a6Player to Record a 10+ Yard Reception\u00a6Over\u00a69.5\u00a6Player to Record a 10+ Yard Reception",
+          "confidence": 80.7,
+          "estimatedProbability": 0.807098,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "selection": "Under",
+          "awayAbbr": "CAR",
+          "proposition": "Under 82.5 Rushing Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4596448.png",
+          "odds": -113,
+          "player": "Bucky Irving",
+          "line": 82.5,
+          "eventId": "36331659",
+          "alternate": false,
+          "matchup": "CAR @ TB",
+          "commenceTime": "2026-12-01T01:16:00.000Z",
+          "homeAbbr": "TB",
+          "team": "TB",
+          "position": "RB",
+          "market": "Rushing Yards",
+          "scope": "player",
+          "hitRates": {
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 50,
+              "hits": 5,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 33,
+              "hits": 1,
+              "total": 3
+            },
+            "current": {
+              "pct": 50,
+              "hits": 5,
+              "total": 10
+            },
+            "previous": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            }
+          },
+          "decimalOdds": 1.884955752212389,
+          "key": "36331659\u00a6Bucky Irving\u00a6Rushing Yards\u00a6Under\u00a682.5\u00a6Under 82.5 Rushing Yards",
+          "confidence": 54.7,
+          "estimatedProbability": 0.547075,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "selection": "Over",
+          "awayAbbr": "CAR",
+          "proposition": "Over 0.5 Receptions",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608810.png",
+          "odds": -270,
+          "player": "Tez Johnson",
+          "line": 0.5,
+          "eventId": "36331659",
+          "alternate": true,
+          "matchup": "CAR @ TB",
+          "commenceTime": "2026-12-01T01:16:00.000Z",
+          "homeAbbr": "TB",
+          "team": "TB",
+          "position": "WR",
+          "market": "Receptions",
+          "scope": "player",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 12,
+              "total": 16
+            }
+          },
+          "decimalOdds": 1.37037037037037,
+          "key": "36331659\u00a6Tez Johnson\u00a6Receptions\u00a6Over\u00a60.5\u00a6Over 0.5 Receptions",
+          "confidence": 76.2,
+          "estimatedProbability": 0.762359,
           "result": {
             "status": "pending"
           }
