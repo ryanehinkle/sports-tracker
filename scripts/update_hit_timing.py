@@ -1,5 +1,6 @@
 import json
 import re
+from functools import lru_cache
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -32,7 +33,7 @@ BASE_METRICS = (
 )
 DERIVED_METRICS = ("touchdowns", "allPurposeYards", "passRushYards", "passRushRecYards")
 ALL_METRICS = BASE_METRICS + DERIVED_METRICS
-TIMING_REVISION = 4
+TIMING_REVISION = 5
 COMBINATIONS = {"touchdowns":("rushingTouchdowns","receivingTouchdowns"),"allPurposeYards":("rushingYards","receivingYards"),"passRushYards":("passingYards","rushingYards"),"passRushRecYards":("passingYards","rushingYards","receivingYards")}
 
 
@@ -134,6 +135,7 @@ def clean_player_name(value):
     return re.sub(r"\s+", " ", text).strip()
 
 
+@lru_cache(maxsize=4096)
 def compact_name_pattern(name):
     clean = clean_player_name(name)
     parts = clean.split()
@@ -148,6 +150,7 @@ def compact_name_pattern(name):
     return re.compile(r"\b" + re.escape(first[0]) + r"\.?\s*" + last_pattern + r"\b", re.IGNORECASE)
 
 
+@lru_cache(maxsize=4096)
 def full_name_pattern(name):
     clean = clean_player_name(name)
     if not clean:
@@ -160,73 +163,36 @@ def full_name_pattern(name):
 
 
 def infer_text_roles(play, player_names):
-    """Infer ESPN play participant roles from shortText/text when site summary omits participant IDs."""
-    short_text = str(play.get("shortText") or "")
-    long_text = str(play.get("text") or play.get("alternativeText") or "")
-    type_text = play_type_text(play)
-    roles = {}
-
-    def add(pid, role):
-        roles.setdefault(pid, [])
-        if role not in roles[pid]:
-            roles[pid].append(role)
-
-    for pid, name in player_names.items():
-        full = full_name_pattern(name)
-        compact = compact_name_pattern(name)
-        if not full and not compact:
-            continue
-
-        full_in_short = bool(full and full.search(short_text))
-        compact_in_long = bool(compact and compact.search(long_text))
-        if full and full.search(long_text):
-            short_text = short_text or long_text
-            full_in_short = True
-        if not full_in_short and not compact_in_long:
-            continue
-
-        # ESPN shortText is highly standardized and normally uses full names.
-        if full:
-            if re.search(r"^\s*" + full.pattern + r"\s+Pass\b", short_text, re.IGNORECASE):
-                add(pid, "passer")
-            if re.search(r"\bto\s+" + full.pattern + r"\b", short_text, re.IGNORECASE):
-                add(pid, "receiver")
-            if re.search(r"^\s*" + full.pattern + r"\s+(?:Rush|Run)\b", short_text, re.IGNORECASE):
-                add(pid, "rusher")
-            if re.search(r"^\s*" + full.pattern + r".*\bField Goal\b", short_text, re.IGNORECASE):
-                add(pid, "kicker")
-            if re.search(r"^\s*" + full.pattern + r".*\bExtra Point\b", short_text, re.IGNORECASE):
-                add(pid, "kicker")
-            if re.search(r"\bIntercepted by\s+" + full.pattern + r"\b", short_text, re.IGNORECASE):
-                add(pid, "interceptor")
-            if re.search(r"\bSacked(?:.*?\bby)?\s+" + full.pattern + r"\b", short_text, re.IGNORECASE):
-                add(pid, "sacker")
-
-        # Older/long-form play text uses J.Allen / S.Diggs-style names.
-        if compact:
-            cp = compact.pattern
-            if re.search(cp + r"\s+pass\b", long_text, re.IGNORECASE):
-                add(pid, "passer")
-            if re.search(r"\bto\s+" + cp + r"\b", long_text, re.IGNORECASE):
-                add(pid, "receiver")
-            if "rush" in type_text.lower() and re.search(cp + r".{0,55}\bfor\b", long_text, re.IGNORECASE):
-                add(pid, "rusher")
-            if "field goal" in (type_text + " " + short_text).lower() and re.search(cp, long_text, re.IGNORECASE):
-                add(pid, "kicker")
-            if re.search(r"\bintercepted(?:.*?\bby)?\s+" + cp + r"\b", long_text, re.IGNORECASE):
-                add(pid, "interceptor")
-            if re.search(r"\bsacked(?:.*?\bby)?\s+" + cp + r"\b", long_text, re.IGNORECASE):
-                add(pid, "sacker")
-
-        # Many defensive events only list tacklers in the final parenthesis.
-        for clause in re.findall(r"\(([^()]*)\)", long_text):
-            matches = (full and full.search(clause)) or (compact and compact.search(clause))
-            if not matches:continue
-            if re.search(r"\b(?:penalty|injured|reported|eligible|challenge|replay|review)\b",clause,re.I):continue
-            names = [name for name in player_names.values() if ((full_name_pattern(name) and full_name_pattern(name).search(clause)) or (compact_name_pattern(name) and compact_name_pattern(name).search(clause)))]
-            if names and re.search(r"\b(?:tackle|rush|run|pass|sack)\b",type_text,re.I):
-                add(pid,"tackler")
-                if len(names)>1:add(pid,"assist")
+    """Recognize both abbreviated and full names in both ESPN descriptions.
+    Strip the leading clock and do not mistake defensive credits for rushers.
+    """
+    texts = [str(play.get(k) or "") for k in ("text","shortText","alternativeText")]
+    kind=play_type_text(play)
+    roles={}
+    def add(pid,role):
+        if role not in roles.setdefault(pid,[]):roles[pid].append(role)
+    for pid,name in player_names.items():
+        patterns=[p.pattern for p in (full_name_pattern(name),compact_name_pattern(name)) if p]
+        if not patterns:continue
+        pattern="(?:"+"|".join(patterns)+")"
+        for raw in texts:
+            if not raw or not re.search(pattern,raw,re.I):continue
+            body=re.sub(r"^\s*\([^)]*\)\s*","",raw)
+            body=re.sub(r"^\s*(?:\d{1,2}:\d{2}\s*)","",body)
+            main=body.split(" PENALTY",1)[0]
+            if re.search(r"^\s*"+pattern+r"\s+(?:pass(?:es|ed)?|throws)\b",main,re.I):add(pid,"passer")
+            if re.search(r"\b(?:to|intended for)\s+"+pattern,main,re.I) and re.search(r"\bpass\b|pass reception|completion",kind+" "+main,re.I):add(pid,"receiver")
+            if re.search(r"^\s*"+pattern+r"\s+(?:rush(?:es|ed)?|run(?:s)?|scrambl(?:es|ed)|kneel(?:s|ed)?|left|right|up the middle|to\s+\w+)",main,re.I) and not re.search(r"^\s*"+pattern+r"\s+pass",main,re.I):add(pid,"rusher")
+            if re.search(r"^\s*"+pattern,main,re.I) and re.search(r"\brush\b|rushing|scramble|kneel",kind,re.I):add(pid,"rusher")
+            if re.search(r"^\s*"+pattern+r".*?\b(?:field goal|extra point|PAT)\b",main,re.I):add(pid,"kicker")
+            if re.search(r"\bintercepted(?:\s+by)?\s+"+pattern,main,re.I):add(pid,"interceptor")
+            if re.search(r"\bsacked(?:.*?\bby)?\s+"+pattern,main,re.I):add(pid,"sacker")
+            for clause in re.findall(r"\(([^()]*)\)",main):
+                if not re.search(pattern,clause,re.I) or re.search(r"\b(?:penalty|injured|reported|eligible|challenge|replay|review)\b",clause,re.I):continue
+                if re.search(r"\b(?:tackle|rush|run|pass|sack)\b",kind,re.I):
+                    names=[other for other,nm in player_names.items() if any(p and p.search(clause) for p in (full_name_pattern(nm),compact_name_pattern(nm)))]
+                    add(pid,"tackler")
+                    if len(set(names))>1:add(pid,"assist")
     return roles
 
 
@@ -264,10 +230,10 @@ def play_type_text(play):
     return ""
 
 
-def play_yards(play):
+def play_yards(play, text_first=False):
     direct = play.get("statYardage")
     try:
-        if direct is not None and direct != "":
+        if not text_first and direct is not None and direct != "":
             return float(direct)
     except (TypeError, ValueError):
         pass
@@ -281,6 +247,7 @@ def play_yards(play):
         return -float(match.group(1))
     if re.search(r"\bfor no gain\b", text, flags=re.IGNORECASE):
         return 0.0
+    if text_first and direct is not None:return number(direct)
     return 0.0
 
 
@@ -307,7 +274,7 @@ def derived_values(state):
     }
 
 
-def parse_event(payload, wanted_players):
+def parse_event(payload, wanted_players, mode='hybrid', text_yards=False):
     player_names = {str(pid): str(name or "") for pid, name in wanted_players.items()}
     wanted = set(player_names)
     states = {pid: {metric: 0.0 for metric in BASE_METRICS} for pid in wanted}
@@ -323,7 +290,9 @@ def parse_event(payload, wanted_players):
         if re.search(r"\bno play\b", context):
             continue
 
-        roles = merge_roles(participant_roles(play), infer_text_roles(play, player_names))
+        structured=participant_roles(play)
+        inferred=infer_text_roles(play,player_names) if mode!="structured" else {}
+        roles=structured if mode=="structured" else inferred if mode=="text" else merge_roles(structured,inferred)
         if not roles:
             continue
 
@@ -338,8 +307,9 @@ def parse_event(payload, wanted_players):
             if isinstance(clock_value, dict)
             else str(clock_value or "")
         )
-        yards = play_yards(play)
-        pass_play = bool(re.search(r"\bpass\b|interception", context))
+        if timing_order(quarter,clock) is None:continue
+        yards = play_yards(play,text_yards)
+        pass_play = bool(re.search(r"\bpass(?:es|ed|ing)?\b|interception|completion", context))
         receiver_on_play = any_role(roles, ("receiver", "reception"))
         # ESPN's summary feed often omits the receiver participant even when the
         # pass text itself is clearly a completion. Passer totals can be safely
@@ -350,7 +320,8 @@ def parse_event(payload, wanted_players):
         ) and (
             receiver_on_play
             or "complete" in context
-            or bool(re.search(r"\bto\s+[A-Z]\.", str(play.get("text") or ""), re.I))
+            or bool(re.search(r"\bto\s+[A-Z][\w.\'-]+", str(play.get("text") or "")+" "+str(play.get("shortText") or ""), re.I))
+            or bool(re.search(r"\bpass reception\b|\bpass complete\b", context))
         )
         touchdown = bool(play.get("scoringPlay")) and "touchdown" in context
 
@@ -510,6 +481,56 @@ def load_json(path, fallback):
         return fallback
 
 
+
+def recover_event(payload, player_names, player_games):
+    """Try independent feed/attribution strategies, retaining only reconciled
+    metrics. Parse all rostered game-log players, not just the missing ones."""
+    recovered={pid:{} for pid in player_games}
+    sources=[payload]
+    drives=payload.get("drives") or {}
+    drive_plays=[p for d in drives.get("previous") or [] for p in d.get("plays") or []]
+    if drive_plays and payload.get("plays"):
+        sources.append({**payload,"plays":drive_plays})
+    for source in sources:
+        for mode,text_yards in (("hybrid",False),("structured",False),("text",False),("hybrid",True),("text",True)):
+            parsed=parse_event(source,player_names,mode,text_yards)
+            for pid,g in player_games.items():
+                validated=validate_player_timelines(parsed.get(pid) or {},g)
+                for metric,rows in validated.items():recovered[pid].setdefault(metric,rows)
+            if all(all(abs(expected_value(g,k))<1e-9 or k in recovered[pid] for k in ALL_METRICS) for pid,g in player_games.items()):break
+    for pid,g in player_games.items():merge_verified_components(g,recovered[pid])
+    return recovered
+
+def timing_audit(stats,events):
+    by_season={};by_metric={};example=[]
+    sequence=[49,53,82,122,120,33,81,79,92,120]
+    for p in stats.get("players") or []:
+        pid=str(p.get("id") or "")
+        for season,logs in (p.get("gameLogsBySeason") or {}).items():
+            if str(season) not in {str(stats.get("season")),str(int(stats.get("season") or 0)-1)}:continue
+            games=sorted((g for g in logs if g.get("played") and g.get("eventId")),key=lambda g:str(g.get("date") or ""))
+            for g in games:
+                found=events.get(str(g["eventId"]),{}).get(pid,{})
+                for k in ALL_METRICS:
+                    if abs(expected_value(g,k))<1e-9:continue
+                    for group in (by_season.setdefault(str(season),[0,0]),by_metric.setdefault(k,[0,0])):
+                        group[1]+=1
+                        if found.get(k):group[0]+=1
+            for k in ("receivingYards","rushingYards","passingYards","allPurposeYards","passRushYards","passRushRecYards"):
+                for start in range(max(0,len(games)-len(sequence)+1)):
+                    segment=games[start:start+len(sequence)]
+                    if [expected_value(g,k) for g in segment]!=sequence:continue
+                    item={"player":p.get("name"),"metric":k,"games":[]}
+                    for g in segment:
+                        rows=events.get(str(g["eventId"]),{}).get(pid,{}).get(k,[])
+                        hit=next((row for row in rows if row[0]>39.5),None)
+                        item["games"].append({"date":g.get("date"),"eventId":g["eventId"],"value":expected_value(g,k),"firstHit":hit})
+                    example.append(item)
+    report={"bySeason":by_season,"byMetric":by_metric,"screenshotMatches":example}
+    print("NFL TIMING AUDIT "+json.dumps(report,separators=(",",":")))
+    return report
+
+
 def main():
     stats = load_json(STATS, {})
     players = stats.get("players") or []
@@ -566,7 +587,7 @@ def main():
         if incomplete and due:
             partial.append((event_id, incomplete, max(str(g.get("date") or "") for g in player_games.values())))
     # Repair missing metrics without overwriting already verified timelines.
-    for event_id, incomplete, _ in sorted(partial, key=lambda item: (item[2],item[0]), reverse=True)[:240]:
+    for event_id, incomplete, _ in sorted(partial, key=lambda item: (item[2],item[0]), reverse=True):
         pending[event_id] = list(dict.fromkeys(pending.get(event_id, []) + incomplete))
 
     print(f"Hit timing coverage: {len(wanted) - len(pending)}/{len(wanted)} events complete; {len(pending)} to fetch.")
@@ -581,8 +602,8 @@ def main():
             for future in as_completed(futures):
                 event_id = futures[future]
                 try:
-                    names = {pid: player_names.get(pid, "") for pid in pending[event_id]}
-                    fetched[event_id] = parse_event(future.result(), names)
+                    names = {pid: player_names.get(pid, "") for pid in wanted[event_id]}
+                    fetched[event_id] = recover_event(future.result(), names, wanted[event_id])
                     print(f"play-by-play: {event_id} ({len(pending[event_id])} players)")
                 except Exception as exc:
                     print(f"WARNING: play-by-play failed for {event_id}: {exc}", file=sys.stderr)
@@ -603,6 +624,7 @@ def main():
     if set(existing_events) != set(events):
         changed = True
 
+    audit=timing_audit(stats,events)
     if not changed and OUT.exists():
         print("Hit timing database already up to date.")
         return
@@ -610,6 +632,7 @@ def main():
     payload = {
         "schemaVersion": schema_version,
         "timingRevision": TIMING_REVISION,
+        "coverage": audit,
         "season": stats.get("season"),
         "availableSeasons": stats.get("availableSeasons") or [],
         "updatedAt": datetime.now(timezone.utc).isoformat(),
