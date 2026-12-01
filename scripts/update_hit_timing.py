@@ -14,6 +14,7 @@ STATS = Path("data/nfl-stats.json")
 OUT = Path("data/nfl-hit-timing.json")
 SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary"
 SUMMARY_FALLBACK = "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/summary"
+CORE_PLAYS = "https://sports.core.api.espn.com/v2/sports/football/nfl/leagues/nfl/events/{event}/competitions/{event}/plays"
 TIMEOUT = 30
 MAX_WORKERS = 12
 UA = {
@@ -33,7 +34,7 @@ BASE_METRICS = (
 )
 DERIVED_METRICS = ("touchdowns", "allPurposeYards", "passRushYards", "passRushRecYards")
 ALL_METRICS = BASE_METRICS + DERIVED_METRICS
-TIMING_REVISION = 5
+TIMING_REVISION = 6
 COMBINATIONS = {"touchdowns":("rushingTouchdowns","receivingTouchdowns"),"allPurposeYards":("rushingYards","receivingYards"),"passRushYards":("passingYards","rushingYards"),"passRushRecYards":("passingYards","rushingYards","receivingYards")}
 
 
@@ -54,7 +55,9 @@ def fetch_summary(event_id):
         try:
             response = requests.get(SUMMARY, params=params, headers=UA, timeout=TIMEOUT)
             response.raise_for_status()
-            return response.json()
+            payload=response.json()
+            if summary_plays(payload):return payload
+            raise ValueError('ESPN summary returned no play-by-play')
         except Exception as exc:
             errors.append(exc)
             if attempt < 2:
@@ -70,7 +73,9 @@ def fetch_summary(event_id):
                 timeout=TIMEOUT,
             )
             response.raise_for_status()
-            return response.json()
+            payload=response.json()
+            if summary_plays(payload):return payload
+            raise ValueError('ESPN summary returned no play-by-play')
         except Exception as exc:
             errors.append(exc)
 
@@ -90,6 +95,31 @@ def summary_plays(payload):
     if isinstance(current, dict):
         rows.extend(current.get("plays") or [])
     return rows
+
+
+def fetch_core_plays(event_id):
+    """Independent ESPN play collection fallback; never infer a missing clock."""
+    url=CORE_PLAYS.format(event=event_id)
+    rows=[]
+    for page in range(1,12):
+        response=requests.get(url,params={"limit":300,"page":page,"lang":"en","region":"us"},headers=UA,timeout=TIMEOUT)
+        response.raise_for_status()
+        payload=response.json()
+        items=payload.get("items") or []
+        if not items:break
+        # Core collections may contain references instead of inline plays.
+        # Resolve only ESPN play URLs, never arbitrary embedded references.
+        for item in items:
+            if "text" not in item and "shortText" not in item and item.get("$ref"):
+                ref=str(item["$ref"])
+                if ref.startswith("http://sports.core.api.espn.com/"):ref="https://"+ref[len("http://"):]
+                if not ref.startswith("https://sports.core.api.espn.com/"):continue
+                response=requests.get(ref,headers=UA,timeout=TIMEOUT)
+                response.raise_for_status()
+                item=response.json()
+            if isinstance(item,dict):rows.append(item)
+        if page>=int(payload.get("pageCount") or 1):break
+    return {"plays":rows}
 
 
 def role_text(participant):
@@ -281,7 +311,17 @@ def parse_event(payload, wanted_players, mode='hybrid', text_yards=False):
     timelines = {pid: {} for pid in wanted}
 
     seen = set()
-    for play in summary_plays(payload):
+    plays=summary_plays(payload)
+    # Some alternate feeds reverse the list. Preserve the provider's ordering
+    # at identical timestamps; sort by period/clock otherwise.
+    def play_order(pair):
+        i,p=pair
+        q=p.get("period") or {}
+        q=q.get("number") if isinstance(q,dict) else q
+        c=p.get("clock") or {}
+        c=c.get("displayValue") if isinstance(c,dict) else c
+        return (*(timing_order(q,c) or (999,0)),i)
+    for _,play in sorted(enumerate(plays),key=play_order):
         identity = str(play.get("id") or play.get("sequenceNumber") or "")
         if identity and identity in seen:continue
         if identity:seen.add(identity)
@@ -501,6 +541,26 @@ def recover_event(payload, player_names, player_games):
     for pid,g in player_games.items():merge_verified_components(g,recovered[pid])
     return recovered
 
+PRIMARY_METRICS=("passingYards","rushingYards","receivingYards","receptions","passingCompletions","rushingAttempts","passingTouchdowns","receivingTouchdowns","rushingTouchdowns")
+
+def recover_game(event_id,names,games,previous):
+    recovered={pid:{} for pid in games}
+    try:
+        recovered=recover_event(fetch_summary(event_id),names,games)
+    except Exception as exc:
+        print(f"WARNING: ESPN summary {event_id}: {exc}",file=sys.stderr)
+    def missing_primary(pid,g):
+        return any(abs(expected_value(g,k))>1e-9 and not recovered[pid].get(k) and not (previous.get(pid) or {}).get(k) for k in PRIMARY_METRICS)
+    if any(missing_primary(pid,g) for pid,g in games.items()):
+        try:
+            alternate=recover_event(fetch_core_plays(event_id),names,games)
+            for pid,g in games.items():
+                for k,rows in alternate[pid].items():recovered[pid].setdefault(k,rows)
+                merge_verified_components(g,recovered[pid])
+        except Exception as exc:
+            print(f"WARNING: ESPN alternate plays {event_id}: {exc}",file=sys.stderr)
+    return recovered
+
 def timing_audit(stats,events):
     by_season={};by_metric={};example=[]
     sequence=[49,53,82,122,120,33,81,79,92,120]
@@ -596,14 +656,13 @@ def main():
     if pending:
         with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
             futures = {
-                pool.submit(fetch_summary, event_id): event_id
+                pool.submit(recover_game, event_id, {pid: player_names.get(pid,"") for pid in wanted[event_id]}, wanted[event_id], events[event_id]): event_id
                 for event_id in pending
             }
             for future in as_completed(futures):
                 event_id = futures[future]
                 try:
-                    names = {pid: player_names.get(pid, "") for pid in wanted[event_id]}
-                    fetched[event_id] = recover_event(future.result(), names, wanted[event_id])
+                    fetched[event_id] = future.result()
                     print(f"play-by-play: {event_id} ({len(pending[event_id])} players)")
                 except Exception as exc:
                     print(f"WARNING: play-by-play failed for {event_id}: {exc}", file=sys.stderr)

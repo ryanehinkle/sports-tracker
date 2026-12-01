@@ -19,6 +19,13 @@ class NFLTimingTests(unittest.TestCase):
         recovered=recover_event({"plays":[play(1,"10:00",19),play(2,"8:00",30)]},names,games)
         self.assertEqual(recovered["2"]["receivingYards"],[[19,2,"10:00"],[49,2,"8:00"]])
         self.assertEqual(recovered["1"]["passingYards"][-1],[49,2,"8:00"])
+    def test_reversed_feed(self):
+        from update_hit_timing import parse_event
+        names={"1":"Example Receiver"}
+        def play(i,clock,yards):
+            return {"id":str(i),"period":{"number":2},"clock":{"displayValue":clock},"type":{"text":"Pass Reception"},"text":f"Pass complete to Example Receiver for {yards} yards","statYardage":yards}
+        rows=parse_event({"plays":[play(2,"8:00",30),play(1,"10:00",19)]},names)
+        self.assertEqual(rows["1"]["receivingYards"],[[19,2,"10:00"],[49,2,"8:00"]])
     def test_clock(self):
         self.assertLess(timing_order(2,"9:00"),timing_order(2,"3:00"))
 if __name__=="__main__":unittest.main()
