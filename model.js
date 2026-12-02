@@ -1480,9 +1480,12 @@ function renderSignals(){
   const colspan=state.modelHistorical?13:12;
   if(!rows.length){
     const unavailable=[...state.selectedMarkets].filter(m=>!state.odds.some(row=>(row._modelMarketLabel||modelSupportedMarketLabel(row))===m));
+    const cfg=controls(),playerRows=state.odds.filter(r=>r.scope==="player"&&(!cfg.games.size||cfg.games.has(String(r.eventId))));
+    const priceRows=playerRows.filter(r=>Number(r.odds)>=cfg.legOddsMin&&Number(r.odds)<=cfg.legOddsMax);
+    const noPlayerPrices=NBA_MODE&&(!cfg.scope||cfg.scope==="player")&&!priceRows.length;
     const message=unavailable.length===1
       ?"FanDuel has not posted "+unavailable[0]+" for this board."
-      :"No markets match the current filters.";
+      :noPlayerPrices?(playerRows.length?"No player props in the selected odds range. Widen per-leg odds or refresh the board.":"No player props in the loaded slate."):"No markets match the current filters.";
     $("signalBody").innerHTML='<tr><td colspan="'+colspan+'" class="model-empty">'+esc(message)+'</td></tr>';return
   }
   $("signalBody").innerHTML=rows.map(x=>{

@@ -57,7 +57,54 @@ LABELS={"pra":"Pts + Reb + Ast","pr":"Pts + Reb","pa":"Pts + Ast",
         "turnovers":"Turnovers","fgm":"Field Goals Made"}
 TABS=("popular","player-props","points","player-points","player-rebounds","rebounds",
       "player-assists","assists","threes","three-pointers","player-threes","player-combos",
-      "player-points-rebounds-assists","game-lines","game-props","team-totals","alternate-lines")
+      "player-points-rebounds-assists","game-lines","game-props","team-totals","alternate-lines",
+      "player-alternate-points","player-alternate-rebounds","player-alternate-assists","player-alternate-threes",
+      "player-alt-points","player-alt-rebounds","player-alt-assists","player-alt-threes","player-milestones",
+      "player-points-alternate","player-rebounds-alternate","player-assists-alternate","player-threes-alternate",
+      "player-made-threes","player-3-pointers","player-points-rebounds","player-points-assists","player-rebounds-assists")
+def nba_tabs(payload):
+    """NBA tab discovery must not inherit the NFL-only allow-list."""
+    found=set()
+    def add(s):
+        s=str(s).strip().lower()
+        if re.fullmatch(r"[a-z0-9][a-z0-9-]{1,60}",s) and any(k in s for k in ("point","rebound","assist","three","player","total","spread","combo","alternate","milestone","steal","block","turnover","basket","shooting","game-line","game-prop")):
+            found.add(s)
+    def walk(value,key=""):
+        if isinstance(value,dict):
+            for k,v in value.items():
+                if k=="attachments":continue
+                if isinstance(v,str):
+                    for slug in re.findall(r"[?&]tab=([a-z0-9-]+)",v,re.I):add(slug)
+                    if any(x in k.lower() for x in ("tab","slug")) or k.lower() in ("id","key"):add(v)
+                walk(v,k)
+        elif isinstance(value,list):
+            for v in value:
+                if isinstance(v,str) and "tab" in key.lower():add(v)
+                else:walk(v,key)
+    walk(payload)
+    # Canonical tabs are attempted even when one or more discovered tabs work.
+    # A successful game-lines or combos request is not evidence of full player coverage.
+    return list(dict.fromkeys(["popular",*sorted(found),*TABS]))
+
+def player_line(name,runner):
+    """Represent explicitly offered milestones as equivalent half-point lines.
+    Never invent a price or threshold, and never treat a bare player name as Over.
+    """
+    rn=str(runner.get("runnerName") or "")
+    text=name+" "+rn
+    side=choose_selection(rn)
+    explicit=re.search(r"\b(over|under)\s+(\d+(?:\.\d+)?)\b",rn,re.I)
+    if explicit:return explicit.group(1).title(),float(explicit.group(2)),bool("alt" in name.lower())
+    milestone=re.search(r"(?<![\d.])(\d+)\s*(?:\+|(?:or|and)\s+(?:more|over)\b)",text,re.I)
+    if milestone and not re.search(r"\b(?:first|last|most|race|each|both|every)\b",text,re.I):
+        n=int(milestone.group(1))
+        if n>=1:return ("Under" if side in ("Under","No") else "Over"),n-.5,True
+    if side in ("Over","Under"):
+        line=infer_line(name,runner)
+        if line is not None:return side,float(line),bool("alt" in name.lower())
+    # Yes/no requires an unambiguous integer milestone.
+    return None,None,False
+
 def load(path,default):
     try:return json.loads(path.read_text())
     except (OSError,ValueError):return default
@@ -109,7 +156,7 @@ def market_metric(label):
     points=bool(words & {"points","point","pts"})
     rebounds=bool(words & {"rebounds","rebound","rebs","reb"})
     assists=bool(words & {"assists","assist","asts","ast"})
-    if any(x in value for x in ("three pointer","3-pointer","three point","3pt","3pm","threes")):return "threes"
+    if any(x in value for x in ("three pointer","3-pointer","3 pointer","three point","3pt","3pm","threes")):return "threes"
     if points and rebounds and assists:return "pra"
     if points and rebounds:return "pr"
     if points and assists:return "pa"
@@ -200,9 +247,8 @@ def parse_event(event,pages,roster,season,team_reference):
                 odds=american_odds(runner)
                 if odds is None:continue
                 runner_name=str(runner.get("runnerName") or "").strip()
-                player=player_for_market(name,runner_name,roster) if metric else None
-                selection=choose_selection(runner_name)
-                line=infer_line(name,runner) if metric else None
+                player=player_for_market(name,runner_name,roster)
+                selection,line,alternate=player_line(name,runner) if metric and player else (None,None,False)
                 if player and player.get("team") in (result["homeAbbr"],result["awayAbbr"]) and selection in ("Over","Under","Yes","No") and line is not None:
                     # Yes/no thresholds are rare, but a missing milestone must
                     # never be interpreted as 0.5 or substituted with another.
@@ -221,7 +267,7 @@ def parse_event(event,pages,roster,season,team_reference):
                         "selection":selection,"line":threshold,"odds":odds,"decimalOdds":decimal_odds(runner),
                         "proposition":f"{player['name']} {LABELS[metric]} {selection} {threshold:g}",
                         "sourceTab":tab,"marketId":str(market_id),"selectionId":str(runner.get("selectionId") or ""),"marketName":name,"period":"fullGame",
-                        "alternate":bool("alt" in name.lower() or "+" in name),
+                        "alternate":alternate,
                     }
                     obj["hitRates"]=enrich(obj,player,opp,season)
                     key=("player",normalize_name(player["name"]),metric,selection,threshold)
@@ -229,6 +275,8 @@ def parse_event(event,pages,roster,season,team_reference):
                     continue
                 # Include only explicit, full-game lines. Do not label 1Q/1H
                 # lines as full-game totals, or blend player/team markets.
+                # A rejected or ambiguous player market must never become a team/game total.
+                if player:continue
                 lower=name.lower()
                 if partial_market(lower) or any(p in lower for p in ("player","rebounds","assists","three pointer","3-pointer","steals","blocks","turnovers","field goals","team to score","both teams","correct score")):continue
                 kind="total" if ("total" in lower or "over/under" in lower) else "spread" if "spread" in lower or "handicap" in lower else "moneyline" if any(x in lower for x in ("moneyline","money line","match winner","game winner")) else ""
@@ -330,26 +378,22 @@ def main():
         eid=event["eventId"]
         try:
             popular=fetch_json(EVENT_URL,{"eventId":eid,"tab":"popular","_ak":WEB_KEY})
-            available=discover_tabs(popular)
-            # Use advertised tabs first and supplement familiar basketball tabs.
-            tabs=["popular"]+[t for t in sorted(available) if any(word in t.lower() for word in
-                 ("point","rebound","assist","three","player","total","game-line","spread","combo"))][:35]
+            tabs=nba_tabs(popular)
             pages={"popular":popular}
-            for tab in dict.fromkeys(tabs[1:]):
+            failures=[]
+            for tab in tabs[1:]:
                 try:
                     page=fetch_json(EVENT_URL,{"eventId":eid,"tab":tab,"_ak":WEB_KEY})
                     if (page.get("attachments") or {}).get("markets"):pages[tab]=page
-                except Exception:pass
-                time.sleep(.06)
-            # If FanDuel omits tab discovery, try canonical basketball tabs.
-            if len(pages)<=1:
-                for tab in TABS[1:]:
-                    try:
-                        page=fetch_json(EVENT_URL,{"eventId":eid,"tab":tab,"_ak":WEB_KEY})
-                        if (page.get("attachments") or {}).get("markets"):pages[tab]=page
-                    except Exception:pass
+                except Exception:failures.append(tab)
+                time.sleep(.04)
             parsed=parse_event(event,pages,roster,season,teams)
-            if parsed and iso_dt(parsed["commenceTime"])>datetime.now(timezone.utc):fresh.append(parsed);refreshed.add(eid)
+            if parsed and iso_dt(parsed["commenceTime"])>datetime.now(timezone.utc):
+                fresh.append(parsed);refreshed.add(eid)
+                players=[p for p in parsed["props"] if p.get("scope")=="player"]
+                alternate_count=sum(p.get("alternate",False) for p in players)
+                ladder_count=sum(-1200<=p["odds"]<=-280 for p in players)
+                print(f"  {eid}: {len(players)} player props, {alternate_count} alternate, {ladder_count} in ladder price range; tabs={list(pages)}; failed={failures}")
             else:print(f"  {eid}: no eligible NBA markets; keeping previous snapshot if any")
         except Exception as exc:print(f"  NBA odds failed for {eid}: {exc}")
     captured=datetime.now(timezone.utc)
@@ -361,7 +405,10 @@ def main():
         prior=live_by_espn.get(event["espnEventId"])
         if not prior or len(event["props"])>len(prior["props"]):live_by_espn[event["espnEventId"]]=event
     live=sorted(live_by_espn.values(),key=lambda e:e["commenceTime"])
-    payload={"league":"NBA","bookmaker":"FanDuel","source":"FanDuel real NBA markets matched to ESPN schedule",
+    players=[p for e in live for p in e["props"] if p.get("scope")=="player"]
+    coverage={"playerProps":len(players),"alternatePlayerProps":sum(bool(p.get("alternate")) for p in players),"ladderPricePlayerProps":sum(-1200<=p["odds"]<=-280 for p in players)}
+    print("NBA PLAYER MARKET COVERAGE "+json.dumps(coverage))
+    payload={"playerMarketCoverage":coverage,"league":"NBA","bookmaker":"FanDuel","source":"FanDuel real NBA markets matched to ESPN schedule",
              "updatedAt":captured.isoformat(),"season":season,"events":live,"schemaVersion":2}
     from nba_pipeline import run
     run(payload,stats,teams,schedule,captured)

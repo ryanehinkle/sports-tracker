@@ -26,6 +26,23 @@ class NBAParityTests(unittest.TestCase):
         self.assertEqual(elapsed(4,"0.0"),2880)
         self.assertEqual(elapsed(2,"PT11M30S"),750)
         self.assertEqual(merge_components(("points","assists"),{"points":20,"assists":1},{"points":data["1"]["points"]}),[])
+    def test_nba_tabs_and_alternate_player_lines(self):
+        from update_nba_odds import nba_tabs, player_line, parse_event, normalize_name
+        tabs=nba_tabs({"navigation":{"tabs":[{"slug":"rebounds"},{"slug":"player-alternate-points"}]}})
+        self.assertIn("rebounds",tabs)
+        self.assertIn("player-assists",tabs)
+        self.assertIn("player-alternate-points",tabs)
+        self.assertEqual(player_line("Player To Score 10+ Points",{"runnerName":"Test Player"}),("Over",9.5,True))
+        self.assertEqual(player_line("Test Player - Alt Points",{"runnerName":"Over 9.5"}),("Over",9.5,True))
+        self.assertEqual(player_line("Test Player - 10+ Points",{"runnerName":"No"}),("Under",9.5,True))
+        self.assertEqual(player_line("Player Points",{"runnerName":"Test Player","handicap":10}),(None,None,False))
+        def runner(name,odds):
+            return {"runnerName":name,"runnerStatus":"ACTIVE","winRunnerOdds":{"americanDisplayOdds":{"americanOdds":odds}}}
+        markets={"m1":{"marketName":"Player To Score 10+ Points","marketStatus":"OPEN","runners":[runner("Test Player",-600)]},"m2":{"marketName":"Test Player - Alt Points","marketStatus":"OPEN","runners":[runner("Under 20.5",-400)]}}
+        event={"name":"Boston Celtics @ Chicago Bulls","eventId":"1","espnEventId":"2","verifiedTip":"2026-12-02T00:00:00Z"}
+        roster={normalize_name("Test Player"):{"name":"Test Player","team":"BOS","position":"G"}}
+        result=parse_event(event,{"player-points":{"attachments":{"markets":markets}}},roster,2027,{})
+        self.assertEqual({(p["selection"],p["line"],p["odds"]) for p in result["props"]},{("Over",9.5,-600),("Under",20.5,-400)})
     def test_outcome(self):
         self.assertEqual(outcome({"scope":"player","line":10,"selection":"Over"},10),"push")
         self.assertEqual(outcome({"scope":"player","line":10,"selection":"Yes"},10),"hit")
