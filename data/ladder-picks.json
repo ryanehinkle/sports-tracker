@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T17:31:21.624488+00:00",
+  "updatedAt": "2026-12-04T08:42:43.860702+00:00",
   "picks": [
     {
       "day": 1,
@@ -12497,7 +12497,7 @@
       "confidence": 77.8,
       "selectionTier": "Best available +1000",
       "simulations": 120000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "scope": "player",
@@ -12652,7 +12652,9 @@
           "confidence": 71.9,
           "estimatedProbability": 0.718678,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-12-04T08:42:44.614920+00:00"
           }
         },
         {
@@ -12754,7 +12756,9 @@
           "confidence": 78.1,
           "estimatedProbability": 0.780597,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-12-04T08:42:44.614975+00:00"
           }
         }
       ]
