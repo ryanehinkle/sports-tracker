@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:40:14.451493+00:00",
+  "updatedAt": "2026-12-06T17:15:29.886386+00:00",
   "picks": [
     {
       "day": 1,
@@ -13288,6 +13288,824 @@
             "status": "hit",
             "actual": 1.0,
             "gradedAt": "2026-12-01T11:53:40.398609+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 17,
+      "day": 5,
+      "provisionalDay": false,
+      "date": "2026-12-06",
+      "slot": "noon",
+      "slotLabel": "Noon slate",
+      "slotOrder": 1,
+      "createdAt": "2026-12-06T17:15:29.886386+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -100,
+      "decimalOdds": 1.995551,
+      "estimatedProbability": 0.695018,
+      "confidence": 88.6,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "homeAbbr": "CHI",
+          "odds": -360,
+          "player": "D'Andre Swift",
+          "selection": "Over",
+          "decimalOdds": 1.277777777777778,
+          "matchup": "JAX @ CHI",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png",
+          "proposition": "Over 29.5 Rushing Yards",
+          "eventId": "36359277",
+          "line": 29.5,
+          "position": "RB",
+          "commenceTime": "2026-12-06T18:01:00.000Z",
+          "team": "CHI",
+          "alternate": true,
+          "awayAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 11,
+              "total": 11
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 15,
+              "total": 16
+            }
+          },
+          "scope": "player",
+          "market": "Rushing Yards",
+          "key": "36359277\u00a6D'Andre Swift\u00a6Rushing Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Rushing Yards",
+          "confidence": 88.1,
+          "estimatedProbability": 0.881271,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "NO",
+          "odds": -290,
+          "player": "",
+          "selection": "Cover",
+          "decimalOdds": 1.344827586206897,
+          "matchup": "GB @ NO",
+          "headshot": "",
+          "teamName": "New Orleans Saints",
+          "proposition": "NO +12.5 Alt Spread",
+          "eventId": "36359284",
+          "line": 12.5,
+          "position": "TEAM",
+          "commenceTime": "2026-12-06T18:01:00.000Z",
+          "team": "NO",
+          "alternate": true,
+          "teamMarketType": "spread",
+          "awayAbbr": "GB",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 10,
+              "total": 11,
+              "pct": 90.9
+            },
+            "previous": {
+              "hits": 13,
+              "total": 17,
+              "pct": 76.5
+            }
+          },
+          "scope": "team",
+          "market": "Alt Spread",
+          "key": "36359284\u00a6NO\u00a6Alt Spread\u00a6Cover\u00a612.5\u00a6NO +12.5 Alt Spread",
+          "confidence": 85.8,
+          "estimatedProbability": 0.857914,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "NYG",
+          "odds": -620,
+          "player": "",
+          "selection": "Cover",
+          "decimalOdds": 1.161290322580645,
+          "matchup": "SF @ NYG",
+          "headshot": "",
+          "teamName": "New York Giants",
+          "proposition": "NYG +19.5 Alt Spread",
+          "eventId": "36359285",
+          "line": 19.5,
+          "position": "TEAM",
+          "commenceTime": "2026-12-06T18:01:00.000Z",
+          "team": "NYG",
+          "alternate": true,
+          "teamMarketType": "spread",
+          "awayAbbr": "SF",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": {
+              "hits": 1,
+              "total": 1,
+              "pct": 100.0
+            },
+            "current": {
+              "hits": 10,
+              "total": 11,
+              "pct": 90.9
+            },
+            "previous": {
+              "hits": 17,
+              "total": 17,
+              "pct": 100.0
+            }
+          },
+          "scope": "team",
+          "market": "Alt Spread",
+          "key": "36359285\u00a6NYG\u00a6Alt Spread\u00a6Cover\u00a619.5\u00a6NYG +19.5 Alt Spread",
+          "confidence": 91.9,
+          "estimatedProbability": 0.91927,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 17,
+      "day": 6,
+      "provisionalDay": true,
+      "date": "2026-12-06",
+      "slot": "mid",
+      "slotLabel": "Mid-afternoon slate",
+      "slotOrder": 2,
+      "createdAt": "2026-12-06T17:15:29.886386+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -101,
+      "decimalOdds": 1.988495,
+      "estimatedProbability": 0.701346,
+      "confidence": 88.9,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "homeAbbr": "DEN",
+          "odds": -310,
+          "player": "",
+          "selection": "Cover",
+          "decimalOdds": 1.32258064516129,
+          "matchup": "MIA @ DEN",
+          "headshot": "",
+          "teamName": "Miami Dolphins",
+          "proposition": "MIA +23.5 Alt Spread",
+          "eventId": "36359283",
+          "line": 23.5,
+          "position": "TEAM",
+          "commenceTime": "2026-12-06T21:06:00.000Z",
+          "team": "MIA",
+          "alternate": true,
+          "teamMarketType": "spread",
+          "awayAbbr": "MIA",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 11,
+              "total": 11,
+              "pct": 100.0
+            },
+            "previous": {
+              "hits": 13,
+              "total": 17,
+              "pct": 76.5
+            }
+          },
+          "scope": "team",
+          "market": "Alt Spread",
+          "key": "36359283\u00a6MIA\u00a6Alt Spread\u00a6Cover\u00a623.5\u00a6MIA +23.5 Alt Spread",
+          "confidence": 88.1,
+          "estimatedProbability": 0.881186,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "MIN",
+          "odds": -650,
+          "player": "",
+          "selection": "Cover",
+          "decimalOdds": 1.153846153846154,
+          "matchup": "CAR @ MIN",
+          "headshot": "",
+          "teamName": "Carolina Panthers",
+          "proposition": "CAR +19.5 Alt Spread",
+          "eventId": "36359286",
+          "line": 19.5,
+          "position": "TEAM",
+          "commenceTime": "2026-12-06T21:26:00.000Z",
+          "team": "CAR",
+          "alternate": true,
+          "teamMarketType": "spread",
+          "awayAbbr": "CAR",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 9,
+              "total": 11,
+              "pct": 81.8
+            },
+            "previous": {
+              "hits": 15,
+              "total": 17,
+              "pct": 88.2
+            }
+          },
+          "scope": "team",
+          "market": "Alt Spread",
+          "key": "36359286\u00a6CAR\u00a6Alt Spread\u00a6Cover\u00a619.5\u00a6CAR +19.5 Alt Spread",
+          "confidence": 90.8,
+          "estimatedProbability": 0.907611,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "ARI",
+          "odds": -330,
+          "player": "Trey McBride",
+          "selection": "Over",
+          "decimalOdds": 1.303030303030303,
+          "matchup": "PHI @ ARI",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
+          "proposition": "Over 4.5 Receptions",
+          "eventId": "36359281",
+          "line": 4.5,
+          "position": "TE",
+          "commenceTime": "2026-12-06T21:06:00.000Z",
+          "team": "ARI",
+          "alternate": true,
+          "awayAbbr": "PHI",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 12,
+              "total": 12
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "scope": "player",
+          "market": "Receptions",
+          "key": "36359281\u00a6Trey McBride\u00a6Receptions\u00a6Over\u00a64.5\u00a6Over 4.5 Receptions",
+          "confidence": 87.7,
+          "estimatedProbability": 0.876929,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 17,
+      "day": 7,
+      "provisionalDay": true,
+      "date": "2026-12-06",
+      "slot": "snf",
+      "slotLabel": "Sunday Night Football",
+      "slotOrder": 3,
+      "createdAt": "2026-12-06T17:15:29.886386+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -100,
+      "decimalOdds": 1.999898,
+      "estimatedProbability": 0.62579,
+      "confidence": 85.6,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "homeAbbr": "PIT",
+          "odds": -470,
+          "player": "Dalton Schultz",
+          "selection": "Over",
+          "decimalOdds": 1.212765957446809,
+          "matchup": "HOU @ PIT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117256.png",
+          "proposition": "Over 9.5 Receiving Yards",
+          "eventId": "36359288",
+          "line": 9.5,
+          "position": "TE",
+          "commenceTime": "2026-12-07T01:21:00.000Z",
+          "team": "HOU",
+          "alternate": true,
+          "awayAbbr": "HOU",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "scope": "player",
+          "market": "Receiving Yards",
+          "key": "36359288\u00a6Dalton Schultz\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 87.2,
+          "estimatedProbability": 0.872446,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "PIT",
+          "odds": -320,
+          "player": "C.J. Stroud",
+          "selection": "Over",
+          "decimalOdds": 1.3125,
+          "matchup": "HOU @ PIT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432577.png",
+          "proposition": "Over 0.5 Passing TDs",
+          "eventId": "36359288",
+          "line": 0.5,
+          "position": "QB",
+          "commenceTime": "2026-12-07T01:21:00.000Z",
+          "team": "HOU",
+          "alternate": true,
+          "awayAbbr": "HOU",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 79,
+              "hits": 11,
+              "total": 14
+            }
+          },
+          "scope": "player",
+          "market": "Passing TDs",
+          "key": "36359288\u00a6C.J. Stroud\u00a6Passing TDs\u00a6Over\u00a60.5\u00a6Over 0.5 Passing TDs",
+          "confidence": 83.1,
+          "estimatedProbability": 0.831386,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "PIT",
+          "odds": -390,
+          "player": "Xavier Hutchinson",
+          "selection": "Over",
+          "decimalOdds": 1.256410256410256,
+          "matchup": "HOU @ PIT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686422.png",
+          "proposition": "Over 9.5 Receiving Yards",
+          "eventId": "36359288",
+          "line": 9.5,
+          "position": "WR",
+          "commenceTime": "2026-12-07T01:21:00.000Z",
+          "team": "HOU",
+          "alternate": true,
+          "awayAbbr": "HOU",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 11,
+              "total": 11
+            },
+            "previous": {
+              "pct": 76,
+              "hits": 13,
+              "total": 17
+            }
+          },
+          "scope": "player",
+          "market": "Receiving Yards",
+          "key": "36359288\u00a6Xavier Hutchinson\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 86.3,
+          "estimatedProbability": 0.862755,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-06",
+      "slot": "all-sunday",
+      "slotLabel": "Full Sunday slate",
+      "slotOrder": 99,
+      "createdAt": "2026-12-06T17:15:29.886386+00:00",
+      "target": "Sunday Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1003,
+      "decimalOdds": 11.031449,
+      "estimatedProbability": 0.227538,
+      "confidence": 78.8,
+      "selectionTier": "Best available +1000",
+      "simulations": 120000,
+      "status": "pending",
+      "legs": [
+        {
+          "homeAbbr": "NYG",
+          "odds": -1100,
+          "player": "Christian McCaffrey",
+          "selection": "Over",
+          "decimalOdds": 1.090909090909091,
+          "matchup": "SF @ NYG",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png",
+          "proposition": "Over 9.5 Receiving Yards",
+          "eventId": "36359285",
+          "line": 9.5,
+          "position": "RB",
+          "commenceTime": "2026-12-06T18:01:00.000Z",
+          "team": "SF",
+          "alternate": true,
+          "awayAbbr": "SF",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 100,
+              "hits": 11,
+              "total": 11
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 17,
+              "total": 17
+            }
+          },
+          "scope": "player",
+          "market": "Receiving Yards",
+          "key": "36359285\u00a6Christian McCaffrey\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 93.1,
+          "estimatedProbability": 0.93136,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "ARI",
+          "odds": -700,
+          "player": "Trey McBride",
+          "selection": "Over",
+          "decimalOdds": 1.142857142857143,
+          "matchup": "PHI @ ARI",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
+          "proposition": "Over 3.5 Receptions",
+          "eventId": "36359281",
+          "line": 3.5,
+          "position": "TE",
+          "commenceTime": "2026-12-06T21:06:00.000Z",
+          "team": "ARI",
+          "alternate": true,
+          "awayAbbr": "PHI",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 12,
+              "total": 12
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 17,
+              "total": 17
+            }
+          },
+          "scope": "player",
+          "market": "Receptions",
+          "key": "36359281\u00a6Trey McBride\u00a6Receptions\u00a6Over\u00a63.5\u00a6Over 3.5 Receptions",
+          "confidence": 91.9,
+          "estimatedProbability": 0.918702,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "DEN",
+          "odds": -140,
+          "player": "Jonah Coleman",
+          "selection": "Over",
+          "decimalOdds": 1.714285714285714,
+          "matchup": "MIA @ DEN",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702555.png",
+          "proposition": "Over 14.5 Receiving Yards",
+          "eventId": "36359283",
+          "line": 14.5,
+          "position": "RB",
+          "commenceTime": "2026-12-06T21:06:00.000Z",
+          "team": "DEN",
+          "alternate": true,
+          "awayAbbr": "MIA",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 6,
+              "total": 6
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 6,
+              "total": 6
+            },
+            "previous": null
+          },
+          "scope": "player",
+          "market": "Receiving Yards",
+          "key": "36359283\u00a6Jonah Coleman\u00a6Receiving Yards\u00a6Over\u00a614.5\u00a6Over 14.5 Receiving Yards",
+          "confidence": 78.5,
+          "estimatedProbability": 0.784797,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "CHI",
+          "odds": -138,
+          "player": "Josh Cameron",
+          "selection": "Under",
+          "decimalOdds": 1.72463768115942,
+          "matchup": "JAX @ CHI",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4879194.png",
+          "proposition": "Under 3.5 Total Receptions",
+          "eventId": "36359277",
+          "line": 3.5,
+          "position": "WR",
+          "commenceTime": "2026-12-06T18:01:00.000Z",
+          "team": "JAX",
+          "alternate": false,
+          "awayAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": null
+          },
+          "scope": "player",
+          "market": "Total Receptions",
+          "key": "36359277\u00a6Josh Cameron\u00a6Total Receptions\u00a6Under\u00a63.5\u00a6Under 3.5 Total Receptions",
+          "confidence": 71.5,
+          "estimatedProbability": 0.715371,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "PIT",
+          "odds": -138,
+          "player": "Michael Pittman Jr.",
+          "selection": "Over",
+          "decimalOdds": 1.72463768115942,
+          "matchup": "HOU @ PIT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035687.png",
+          "proposition": "Over 1.5 Total Receptions",
+          "eventId": "36359288",
+          "line": 1.5,
+          "position": "WR",
+          "commenceTime": "2026-12-07T01:21:00.000Z",
+          "team": "PIT",
+          "alternate": false,
+          "awayAbbr": "HOU",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 50,
+              "hits": 1,
+              "total": 2
+            },
+            "current": {
+              "pct": 75,
+              "hits": 3,
+              "total": 4
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "scope": "player",
+          "market": "Total Receptions",
+          "key": "36359288\u00a6Michael Pittman Jr.\u00a6Total Receptions\u00a6Over\u00a61.5\u00a6Over 1.5 Total Receptions",
+          "confidence": 69.7,
+          "estimatedProbability": 0.696823,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "homeAbbr": "CLE",
+          "odds": -136,
+          "player": "Harold Fannin Jr.",
+          "selection": "Over",
+          "decimalOdds": 1.735294117647059,
+          "matchup": "CIN @ CLE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5083076.png",
+          "proposition": "Over 39.5 Receiving Yards",
+          "eventId": "36359282",
+          "line": 39.5,
+          "position": "TE",
+          "commenceTime": "2026-12-06T18:01:00.000Z",
+          "team": "CLE",
+          "alternate": true,
+          "awayAbbr": "CIN",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 64,
+              "hits": 7,
+              "total": 11
+            },
+            "previous": {
+              "pct": 56,
+              "hits": 9,
+              "total": 16
+            }
+          },
+          "scope": "player",
+          "market": "Receiving Yards",
+          "key": "36359282\u00a6Harold Fannin Jr.\u00a6Receiving Yards\u00a6Over\u00a639.5\u00a6Over 39.5 Receiving Yards",
+          "confidence": 68.0,
+          "estimatedProbability": 0.679752,
+          "result": {
+            "status": "pending"
           }
         }
       ]
