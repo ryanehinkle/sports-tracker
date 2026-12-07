@@ -21129,7 +21129,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-07T08:15:08.534760+00:00"
           }
         },
         {
@@ -50425,7 +50427,9 @@
             "season": 2026
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-07T08:15:08.539290+00:00"
           }
         },
         {
@@ -50503,7 +50507,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-07T08:15:08.539348+00:00"
           }
         },
         {
@@ -358417,5 +358423,5 @@
       "snapshotKind": "last-pregame"
     }
   ],
-  "updatedAt": "2026-12-07T04:44:55.990336+00:00"
+  "updatedAt": "2026-12-07T08:15:08.584625+00:00"
 }
