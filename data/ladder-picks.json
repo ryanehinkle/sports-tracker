@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T21:59:23.732488+00:00",
+  "updatedAt": "2026-12-08T00:49:09.559614+00:00",
   "picks": [
     {
       "day": 1,
@@ -14136,6 +14136,485 @@
             "status": "hit",
             "actual": 61.0,
             "gradedAt": "2026-12-07T01:07:04.712429+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 20,
+      "day": 1,
+      "date": "2026-12-07",
+      "eventId": "36359289",
+      "matchup": "DAL @ SEA",
+      "slot": "game-36359289",
+      "slotLabel": "Monday Night Football",
+      "slotOrder": 1,
+      "createdAt": "2026-12-08T00:49:09.559614+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 100,
+      "decimalOdds": 2.002907,
+      "estimatedProbability": 0.672929,
+      "confidence": 87.7,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "player": "Javonte Williams",
+          "proposition": "Over 39.5 Rushing Yards",
+          "team": "DAL",
+          "commenceTime": "2026-12-08T01:16:00.000Z",
+          "eventId": "36359289",
+          "homeAbbr": "SEA",
+          "odds": -320,
+          "selection": "Over",
+          "scope": "player",
+          "awayAbbr": "DAL",
+          "line": 39.5,
+          "decimalOdds": 1.3125,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 92,
+              "hits": 11,
+              "total": 12
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 14,
+              "total": 16
+            }
+          },
+          "position": "RB",
+          "matchup": "DAL @ SEA",
+          "market": "Rushing Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png",
+          "alternate": true,
+          "key": "36359289\u00a6Javonte Williams\u00a6Rushing Yards\u00a6Over\u00a639.5\u00a6Over 39.5 Rushing Yards",
+          "confidence": 86.4,
+          "estimatedProbability": 0.863889,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "",
+          "proposition": "DAL +15.5 Alt Spread",
+          "team": "DAL",
+          "commenceTime": "2026-12-08T01:16:00.000Z",
+          "eventId": "36359289",
+          "homeAbbr": "SEA",
+          "odds": -430,
+          "selection": "Cover",
+          "scope": "team",
+          "teamName": "Dallas Cowboys",
+          "awayAbbr": "DAL",
+          "line": 15.5,
+          "decimalOdds": 1.232558139534884,
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 12,
+              "total": 12,
+              "pct": 100.0
+            },
+            "previous": {
+              "hits": 13,
+              "total": 17,
+              "pct": 76.5
+            }
+          },
+          "position": "TEAM",
+          "matchup": "DAL @ SEA",
+          "market": "Alt Spread",
+          "headshot": "",
+          "teamMarketType": "spread",
+          "alternate": true,
+          "key": "36359289\u00a6DAL\u00a6Alt Spread\u00a6Cover\u00a615.5\u00a6DAL +15.5 Alt Spread",
+          "confidence": 90.3,
+          "estimatedProbability": 0.902857,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "George Pickens",
+          "proposition": "Over 39.5 Receiving Yards",
+          "team": "DAL",
+          "commenceTime": "2026-12-08T01:16:00.000Z",
+          "eventId": "36359289",
+          "homeAbbr": "SEA",
+          "odds": -420,
+          "selection": "Over",
+          "scope": "player",
+          "awayAbbr": "DAL",
+          "line": 39.5,
+          "decimalOdds": 1.238095238095238,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 76,
+              "hits": 13,
+              "total": 17
+            }
+          },
+          "position": "WR",
+          "matchup": "DAL @ SEA",
+          "market": "Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426354.png",
+          "alternate": true,
+          "key": "36359289\u00a6George Pickens\u00a6Receiving Yards\u00a6Over\u00a639.5\u00a6Over 39.5 Receiving Yards",
+          "confidence": 86.3,
+          "estimatedProbability": 0.862764,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-07",
+      "eventId": "36359289",
+      "matchup": "DAL @ SEA",
+      "slot": "game-36359289",
+      "slotLabel": "Monday Night Football",
+      "slotOrder": 91,
+      "createdAt": "2026-12-08T00:49:09.559614+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1285,
+      "decimalOdds": 13.846418,
+      "estimatedProbability": 0.194809,
+      "confidence": 76.6,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "player": "",
+          "proposition": "DAL +9.5 Alt Spread",
+          "team": "DAL",
+          "commenceTime": "2026-12-08T01:16:00.000Z",
+          "eventId": "36359289",
+          "homeAbbr": "SEA",
+          "odds": -205,
+          "selection": "Cover",
+          "scope": "team",
+          "teamName": "Dallas Cowboys",
+          "awayAbbr": "DAL",
+          "line": 9.5,
+          "decimalOdds": 1.48780487804878,
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 11,
+              "total": 12,
+              "pct": 91.7
+            },
+            "previous": {
+              "hits": 11,
+              "total": 17,
+              "pct": 64.7
+            }
+          },
+          "position": "TEAM",
+          "matchup": "DAL @ SEA",
+          "market": "Alt Spread",
+          "headshot": "",
+          "teamMarketType": "spread",
+          "alternate": true,
+          "key": "36359289\u00a6DAL\u00a6Alt Spread\u00a6Cover\u00a69.5\u00a6DAL +9.5 Alt Spread",
+          "confidence": 82.2,
+          "estimatedProbability": 0.821599,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Cooper Kupp",
+          "proposition": "Over 19.5 Receiving Yards",
+          "team": "SEA",
+          "commenceTime": "2026-12-08T01:16:00.000Z",
+          "eventId": "36359289",
+          "homeAbbr": "SEA",
+          "odds": -166,
+          "selection": "Over",
+          "scope": "player",
+          "awayAbbr": "DAL",
+          "line": 19.5,
+          "decimalOdds": 1.602409638554217,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 73,
+              "hits": 8,
+              "total": 11
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 14,
+              "total": 16
+            }
+          },
+          "position": "WR",
+          "matchup": "DAL @ SEA",
+          "market": "Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2977187.png",
+          "alternate": true,
+          "key": "36359289\u00a6Cooper Kupp\u00a6Receiving Yards\u00a6Over\u00a619.5\u00a6Over 19.5 Receiving Yards",
+          "confidence": 71.9,
+          "estimatedProbability": 0.718507,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Zach Charbonnet",
+          "proposition": "Under 13.5 Receiving Yards",
+          "team": "SEA",
+          "commenceTime": "2026-12-08T01:16:00.000Z",
+          "eventId": "36359289",
+          "homeAbbr": "SEA",
+          "odds": -113,
+          "selection": "Under",
+          "scope": "player",
+          "awayAbbr": "DAL",
+          "line": 13.5,
+          "decimalOdds": 1.884955752212389,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 4,
+              "total": 4
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 12,
+              "total": 16
+            }
+          },
+          "position": "RB",
+          "matchup": "DAL @ SEA",
+          "market": "Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426385.png",
+          "alternate": false,
+          "key": "36359289\u00a6Zach Charbonnet\u00a6Receiving Yards\u00a6Under\u00a613.5\u00a6Under 13.5 Receiving Yards",
+          "confidence": 68.4,
+          "estimatedProbability": 0.684298,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Kendre Miller",
+          "proposition": "Over 4.5 Rushing Yards",
+          "team": "NO",
+          "commenceTime": "2026-12-08T01:16:00.000Z",
+          "eventId": "36359289",
+          "homeAbbr": "SEA",
+          "odds": -240,
+          "selection": "Over",
+          "scope": "player",
+          "awayAbbr": "DAL",
+          "line": 4.5,
+          "decimalOdds": 1.416666666666667,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 6,
+              "total": 6
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 7,
+              "total": 7
+            }
+          },
+          "position": "RB",
+          "matchup": "DAL @ SEA",
+          "market": "Rushing Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4599739.png",
+          "alternate": true,
+          "key": "36359289\u00a6Kendre Miller\u00a6Rushing Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Rushing Yards",
+          "confidence": 86.8,
+          "estimatedProbability": 0.86784,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Jaxon Smith-Njigba",
+          "proposition": "Over 69.5 Receiving Yards",
+          "team": "SEA",
+          "commenceTime": "2026-12-08T01:16:00.000Z",
+          "eventId": "36359289",
+          "homeAbbr": "SEA",
+          "odds": -650,
+          "selection": "Over",
+          "scope": "player",
+          "awayAbbr": "DAL",
+          "line": 69.5,
+          "decimalOdds": 1.153846153846154,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "position": "WR",
+          "matchup": "DAL @ SEA",
+          "market": "Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
+          "alternate": true,
+          "key": "36359289\u00a6Jaxon Smith-Njigba\u00a6Receiving Yards\u00a6Over\u00a669.5\u00a6Over 69.5 Receiving Yards",
+          "confidence": 86.0,
+          "estimatedProbability": 0.859581,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Dak Prescott",
+          "proposition": "Over 252.5 Passing Yards",
+          "team": "DAL",
+          "commenceTime": "2026-12-08T01:16:00.000Z",
+          "eventId": "36359289",
+          "homeAbbr": "SEA",
+          "odds": -113,
+          "selection": "Over",
+          "scope": "player",
+          "awayAbbr": "DAL",
+          "line": 252.5,
+          "decimalOdds": 1.884955752212389,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 75,
+              "hits": 9,
+              "total": 12
+            },
+            "previous": {
+              "pct": 59,
+              "hits": 10,
+              "total": 17
+            }
+          },
+          "position": "QB",
+          "matchup": "DAL @ SEA",
+          "market": "Passing Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png",
+          "alternate": false,
+          "key": "36359289\u00a6Dak Prescott\u00a6Passing Yards\u00a6Over\u00a6252.5\u00a6Over 252.5 Passing Yards",
+          "confidence": 64.6,
+          "estimatedProbability": 0.646467,
+          "result": {
+            "status": "pending"
           }
         }
       ]
