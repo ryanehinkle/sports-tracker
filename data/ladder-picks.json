@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T00:49:09.559614+00:00",
+  "updatedAt": "2026-12-08T07:49:28.380975+00:00",
   "picks": [
     {
       "day": 1,
@@ -14158,7 +14158,7 @@
       "confidence": 87.7,
       "selectionTier": "Exact Even Ladder",
       "simulations": 30000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "player": "Javonte Williams",
@@ -14205,7 +14205,9 @@
           "confidence": 86.4,
           "estimatedProbability": 0.863889,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 32.0,
+            "gradedAt": "2026-12-08T07:45:27.178273+00:00"
           }
         },
         {
@@ -14255,7 +14257,9 @@
           "confidence": 90.3,
           "estimatedProbability": 0.902857,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -26.0,
+            "gradedAt": "2026-12-08T07:45:27.188794+00:00"
           }
         },
         {
@@ -14303,7 +14307,9 @@
           "confidence": 86.3,
           "estimatedProbability": 0.862764,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 23.0,
+            "gradedAt": "2026-12-08T07:45:27.175610+00:00"
           }
         }
       ]
@@ -14325,7 +14331,7 @@
       "confidence": 76.6,
       "selectionTier": "Best available",
       "simulations": 90000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "player": "",
@@ -14374,7 +14380,9 @@
           "confidence": 82.2,
           "estimatedProbability": 0.821599,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -26.0,
+            "gradedAt": "2026-12-08T07:45:27.188729+00:00"
           }
         },
         {
@@ -14422,7 +14430,9 @@
           "confidence": 71.9,
           "estimatedProbability": 0.718507,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 12.0,
+            "gradedAt": "2026-12-08T07:45:27.171513+00:00"
           }
         },
         {
@@ -14470,7 +14480,9 @@
           "confidence": 68.4,
           "estimatedProbability": 0.684298,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 14.0,
+            "gradedAt": "2026-12-08T07:45:27.187363+00:00"
           }
         },
         {
@@ -14518,7 +14530,9 @@
           "confidence": 86.8,
           "estimatedProbability": 0.86784,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 18.0,
+            "gradedAt": "2026-12-08T07:45:27.181024+00:00"
           }
         },
         {
@@ -14566,7 +14580,9 @@
           "confidence": 86.0,
           "estimatedProbability": 0.859581,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 32.0,
+            "gradedAt": "2026-12-08T07:45:27.179839+00:00"
           }
         },
         {
@@ -14614,7 +14630,9 @@
           "confidence": 64.6,
           "estimatedProbability": 0.646467,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 193.0,
+            "gradedAt": "2026-12-08T07:45:27.173365+00:00"
           }
         }
       ]
