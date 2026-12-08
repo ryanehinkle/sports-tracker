@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "label": "Mon, Dec 7, 2026",
+  "capturedAt": "2026-12-08T00:49:22.454199+00:00",
+  "sourceCommit": "04ed9e0d13a613c456c770f9b1a8a5578950e7ab",
+  "kind": "pregame-model-freeze",
+  "note": "Immutable full-model input snapshot captured before the first kickoff window.",
+  "files": {
+    "stats": "data/nfl-stats.json",
+    "teamStats": "data/nfl-team-stats.json",
+    "odds": "data/nfl-odds.json",
+    "calibration": "data/model-calibration.json",
+    "learning": "data/model-learning.json",
+    "ladder": "data/ladder-picks.json"
+  }
+}
