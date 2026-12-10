@@ -4978,7 +4978,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-12-10T09:43:09.560036+00:00"
           }
         },
         {
@@ -41636,5 +41638,5 @@
       "snapshotKind": "last-pregame"
     }
   ],
-  "updatedAt": "2026-12-07T01:07:03.697491+00:00"
+  "updatedAt": "2026-12-10T09:43:09.565998+00:00"
 }
