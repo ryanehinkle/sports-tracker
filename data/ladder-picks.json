@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T03:01:15.284571+00:00",
+  "updatedAt": "2026-12-13T17:48:37.845726+00:00",
   "picks": [
     {
       "day": 1,
@@ -14633,6 +14633,834 @@
             "status": "miss",
             "actual": 193.0,
             "gradedAt": "2026-12-08T07:45:27.173365+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 21,
+      "day": 1,
+      "provisionalDay": false,
+      "date": "2026-12-13",
+      "slot": "noon",
+      "slotLabel": "Noon slate",
+      "slotOrder": 1,
+      "createdAt": "2026-12-13T17:48:37.845726+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 101,
+      "decimalOdds": 2.007937,
+      "estimatedProbability": 0.646402,
+      "confidence": 86.5,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "line": 0.5,
+          "odds": -360,
+          "position": "WR",
+          "scope": "player",
+          "eventId": "36387061",
+          "commenceTime": "2026-12-13T18:01:00.000Z",
+          "homeAbbr": "CAR",
+          "matchup": "NO @ CAR",
+          "player": "John Metchie III",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567096.png",
+          "proposition": "Over 0.5 Receptions",
+          "team": "CAR",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 12,
+              "total": 16
+            }
+          },
+          "decimalOdds": 1.277777777777778,
+          "awayAbbr": "NO",
+          "selection": "Over",
+          "alternate": true,
+          "market": "Receptions",
+          "key": "36387061\u00a6John Metchie III\u00a6Receptions\u00a6Over\u00a60.5\u00a6Over 0.5 Receptions",
+          "confidence": 85.5,
+          "estimatedProbability": 0.854879,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 1.5,
+          "odds": -350,
+          "position": "RB",
+          "scope": "player",
+          "eventId": "36387064",
+          "commenceTime": "2026-12-13T18:01:00.000Z",
+          "homeAbbr": "PHI",
+          "matchup": "IND @ PHI",
+          "player": "Jonathan Taylor",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242335.png",
+          "proposition": "Over 1.5 Receptions",
+          "team": "IND",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 92,
+              "hits": 11,
+              "total": 12
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "decimalOdds": 1.285714285714286,
+          "awayAbbr": "IND",
+          "selection": "Over",
+          "alternate": true,
+          "market": "Receptions",
+          "key": "36387064\u00a6Jonathan Taylor\u00a6Receptions\u00a6Over\u00a61.5\u00a6Over 1.5 Receptions",
+          "confidence": 85.9,
+          "estimatedProbability": 0.858622,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 14.5,
+          "odds": -450,
+          "position": "WR",
+          "scope": "player",
+          "eventId": "36387057",
+          "commenceTime": "2026-12-13T18:01:00.000Z",
+          "homeAbbr": "MIA",
+          "matchup": "CHI @ MIA",
+          "player": "Rome Odunze",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431299.png",
+          "proposition": "Player to Record a 15+ Yard Reception",
+          "team": "CHI",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 12,
+              "total": 12
+            },
+            "previous": {
+              "pct": 83,
+              "hits": 10,
+              "total": 12
+            }
+          },
+          "decimalOdds": 1.222222222222222,
+          "awayAbbr": "CHI",
+          "selection": "Over",
+          "alternate": true,
+          "market": "Player to Record a 15+ Yard Reception",
+          "key": "36387057\u00a6Rome Odunze\u00a6Player to Record a 15+ Yard Reception\u00a6Over\u00a614.5\u00a6Player to Record a 15+ Yard Reception",
+          "confidence": 88.1,
+          "estimatedProbability": 0.880635,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 21,
+      "day": 2,
+      "provisionalDay": true,
+      "date": "2026-12-13",
+      "slot": "mid",
+      "slotLabel": "Mid-afternoon slate",
+      "slotOrder": 2,
+      "createdAt": "2026-12-13T17:48:37.845726+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 100,
+      "decimalOdds": 2.001,
+      "estimatedProbability": 0.699836,
+      "confidence": 88.8,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "line": 29.5,
+          "odds": -450,
+          "position": "WR",
+          "scope": "player",
+          "eventId": "36387056",
+          "commenceTime": "2026-12-13T21:26:00.000Z",
+          "homeAbbr": "SF",
+          "matchup": "LAR @ SF",
+          "player": "Mike Evans",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png",
+          "proposition": "Over 29.5 Receiving Yards",
+          "team": "SF",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 100,
+              "hits": 9,
+              "total": 9
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 7,
+              "total": 8
+            }
+          },
+          "decimalOdds": 1.222222222222222,
+          "awayAbbr": "LAR",
+          "selection": "Over",
+          "alternate": true,
+          "market": "Receiving Yards",
+          "key": "36387056\u00a6Mike Evans\u00a6Receiving Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Receiving Yards",
+          "confidence": 89.0,
+          "estimatedProbability": 0.890301,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 12.5,
+          "odds": -290,
+          "position": "TEAM",
+          "scope": "team",
+          "eventId": "36387056",
+          "commenceTime": "2026-12-13T21:26:00.000Z",
+          "homeAbbr": "SF",
+          "matchup": "LAR @ SF",
+          "player": "",
+          "headshot": "",
+          "teamName": "Los Angeles Rams",
+          "proposition": "LAR +12.5 Alt Spread",
+          "team": "LAR",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": {
+              "hits": 2,
+              "total": 3,
+              "pct": 66.7
+            },
+            "current": {
+              "hits": 11,
+              "total": 12,
+              "pct": 91.7
+            },
+            "previous": {
+              "hits": 17,
+              "total": 17,
+              "pct": 100.0
+            }
+          },
+          "decimalOdds": 1.344827586206897,
+          "awayAbbr": "LAR",
+          "selection": "Cover",
+          "alternate": true,
+          "teamMarketType": "spread",
+          "market": "Alt Spread",
+          "key": "36387056\u00a6LAR\u00a6Alt Spread\u00a6Cover\u00a612.5\u00a6LAR +12.5 Alt Spread",
+          "confidence": 86.8,
+          "estimatedProbability": 0.867787,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 19.5,
+          "odds": -460,
+          "position": "TEAM",
+          "scope": "team",
+          "eventId": "36387066",
+          "commenceTime": "2026-12-13T21:26:00.000Z",
+          "homeAbbr": "SEA",
+          "matchup": "NYG @ SEA",
+          "player": "",
+          "headshot": "",
+          "teamName": "New York Giants",
+          "proposition": "NYG +19.5 Alt Spread",
+          "team": "NYG",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 11,
+              "total": 12,
+              "pct": 91.7
+            },
+            "previous": {
+              "hits": 17,
+              "total": 17,
+              "pct": 100.0
+            }
+          },
+          "decimalOdds": 1.217391304347826,
+          "awayAbbr": "NYG",
+          "selection": "Cover",
+          "alternate": true,
+          "teamMarketType": "spread",
+          "market": "Alt Spread",
+          "key": "36387066\u00a6NYG\u00a6Alt Spread\u00a6Cover\u00a619.5\u00a6NYG +19.5 Alt Spread",
+          "confidence": 90.6,
+          "estimatedProbability": 0.905829,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 21,
+      "day": 3,
+      "provisionalDay": true,
+      "date": "2026-12-13",
+      "slot": "snf",
+      "slotLabel": "Sunday Night Football",
+      "slotOrder": 3,
+      "createdAt": "2026-12-13T17:48:37.845726+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -102,
+      "decimalOdds": 1.983871,
+      "estimatedProbability": 0.611946,
+      "confidence": 84.9,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "line": 24.5,
+          "odds": -320,
+          "position": "WR",
+          "scope": "player",
+          "eventId": "36387058",
+          "commenceTime": "2026-12-14T01:21:00.000Z",
+          "homeAbbr": "GB",
+          "matchup": "BUF @ GB",
+          "player": "Khalil Shakir",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373678.png",
+          "proposition": "Over 24.5 Receiving Yards",
+          "team": "BUF",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 92,
+              "hits": 11,
+              "total": 12
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 12,
+              "total": 16
+            }
+          },
+          "decimalOdds": 1.3125,
+          "awayAbbr": "BUF",
+          "selection": "Over",
+          "alternate": true,
+          "market": "Receiving Yards",
+          "key": "36387058\u00a6Khalil Shakir\u00a6Receiving Yards\u00a6Over\u00a624.5\u00a6Over 24.5 Receiving Yards",
+          "confidence": 82.9,
+          "estimatedProbability": 0.828871,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 2.5,
+          "odds": -700,
+          "position": "WR",
+          "scope": "player",
+          "eventId": "36387058",
+          "commenceTime": "2026-12-14T01:21:00.000Z",
+          "homeAbbr": "GB",
+          "matchup": "BUF @ GB",
+          "player": "Christian Watson",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png",
+          "proposition": "Over 2.5 Receptions",
+          "team": "GB",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 12,
+              "total": 12
+            },
+            "previous": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            }
+          },
+          "decimalOdds": 1.142857142857143,
+          "awayAbbr": "BUF",
+          "selection": "Over",
+          "alternate": true,
+          "market": "Receptions",
+          "key": "36387058\u00a6Christian Watson\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 88.3,
+          "estimatedProbability": 0.88305,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 4.5,
+          "odds": -310,
+          "position": "TEAM",
+          "scope": "team",
+          "eventId": "36387058",
+          "commenceTime": "2026-12-14T01:21:00.000Z",
+          "homeAbbr": "GB",
+          "matchup": "BUF @ GB",
+          "player": "",
+          "headshot": "",
+          "teamName": "Buffalo Bills",
+          "proposition": "BUF +4.5 Alt Spread",
+          "team": "BUF",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 12,
+              "total": 12,
+              "pct": 100.0
+            },
+            "previous": {
+              "hits": 15,
+              "total": 17,
+              "pct": 88.2
+            }
+          },
+          "decimalOdds": 1.32258064516129,
+          "awayAbbr": "BUF",
+          "selection": "Cover",
+          "alternate": true,
+          "teamMarketType": "spread",
+          "market": "Alt Spread",
+          "key": "36387058\u00a6BUF\u00a6Alt Spread\u00a6Cover\u00a64.5\u00a6BUF +4.5 Alt Spread",
+          "confidence": 83.6,
+          "estimatedProbability": 0.836066,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-13",
+      "slot": "all-sunday",
+      "slotLabel": "Full Sunday slate",
+      "slotOrder": 99,
+      "createdAt": "2026-12-13T17:48:37.845726+00:00",
+      "target": "Sunday Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1004,
+      "decimalOdds": 11.037962,
+      "estimatedProbability": 0.255567,
+      "confidence": 80.1,
+      "selectionTier": "Best available +1000",
+      "simulations": 120000,
+      "status": "pending",
+      "legs": [
+        {
+          "line": 4.5,
+          "odds": -650,
+          "position": "WR",
+          "scope": "player",
+          "eventId": "36387066",
+          "commenceTime": "2026-12-13T21:26:00.000Z",
+          "homeAbbr": "SEA",
+          "matchup": "NYG @ SEA",
+          "player": "Cooper Kupp",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2977187.png",
+          "proposition": "Over 4.5 Receiving Yards",
+          "team": "SEA",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 12,
+              "total": 12
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 16,
+              "total": 16
+            }
+          },
+          "decimalOdds": 1.153846153846154,
+          "awayAbbr": "NYG",
+          "selection": "Over",
+          "alternate": true,
+          "market": "Receiving Yards",
+          "key": "36387066\u00a6Cooper Kupp\u00a6Receiving Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Receiving Yards",
+          "confidence": 91.6,
+          "estimatedProbability": 0.916458,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 9.5,
+          "odds": -580,
+          "position": "RB",
+          "scope": "player",
+          "eventId": "36387056",
+          "commenceTime": "2026-12-13T21:26:00.000Z",
+          "homeAbbr": "SF",
+          "matchup": "LAR @ SF",
+          "player": "Kyren Williams",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
+          "proposition": "Over 9.5 Rushing Yards",
+          "team": "LAR",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 100,
+              "hits": 12,
+              "total": 12
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 17,
+              "total": 17
+            }
+          },
+          "decimalOdds": 1.172413793103448,
+          "awayAbbr": "LAR",
+          "selection": "Over",
+          "alternate": true,
+          "market": "Rushing Yards",
+          "key": "36387056\u00a6Kyren Williams\u00a6Rushing Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Rushing Yards",
+          "confidence": 91.4,
+          "estimatedProbability": 0.914185,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 2.5,
+          "odds": -148,
+          "position": "WR",
+          "scope": "player",
+          "eventId": "36387064",
+          "commenceTime": "2026-12-13T18:01:00.000Z",
+          "homeAbbr": "PHI",
+          "matchup": "IND @ PHI",
+          "player": "Anthony Gould",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429684.png",
+          "proposition": "Under 2.5 Total Receptions",
+          "team": "IND",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 9,
+              "total": 9
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 11,
+              "total": 11
+            }
+          },
+          "decimalOdds": 1.675675675675676,
+          "awayAbbr": "IND",
+          "selection": "Under",
+          "alternate": false,
+          "market": "Total Receptions",
+          "key": "36387064\u00a6Anthony Gould\u00a6Total Receptions\u00a6Under\u00a62.5\u00a6Under 2.5 Total Receptions",
+          "confidence": 81.9,
+          "estimatedProbability": 0.819187,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 2.5,
+          "odds": -148,
+          "position": "WR",
+          "scope": "player",
+          "eventId": "36387064",
+          "commenceTime": "2026-12-13T18:01:00.000Z",
+          "homeAbbr": "PHI",
+          "matchup": "IND @ PHI",
+          "player": "Darius Cooper",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4715355.png",
+          "proposition": "Under 2.5 Total Receptions",
+          "team": "PHI",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 83,
+              "hits": 10,
+              "total": 12
+            },
+            "previous": {
+              "pct": 92,
+              "hits": 12,
+              "total": 13
+            }
+          },
+          "decimalOdds": 1.675675675675676,
+          "awayAbbr": "IND",
+          "selection": "Under",
+          "alternate": false,
+          "market": "Total Receptions",
+          "key": "36387064\u00a6Darius Cooper\u00a6Total Receptions\u00a6Under\u00a62.5\u00a6Under 2.5 Total Receptions",
+          "confidence": 72.7,
+          "estimatedProbability": 0.727092,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 29.5,
+          "odds": -146,
+          "position": "RB",
+          "scope": "player",
+          "eventId": "36387066",
+          "commenceTime": "2026-12-13T21:26:00.000Z",
+          "homeAbbr": "SEA",
+          "matchup": "NYG @ SEA",
+          "player": "Cam Skattebo",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696981.png",
+          "proposition": "Over 29.5 Rushing Yards",
+          "team": "NYG",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 6,
+              "total": 8
+            }
+          },
+          "decimalOdds": 1.684931506849315,
+          "awayAbbr": "NYG",
+          "selection": "Over",
+          "alternate": true,
+          "market": "Rushing Yards",
+          "key": "36387066\u00a6Cam Skattebo\u00a6Rushing Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Rushing Yards",
+          "confidence": 73.6,
+          "estimatedProbability": 0.736443,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "line": 3.5,
+          "odds": -138,
+          "position": "QB",
+          "scope": "player",
+          "eventId": "36387060",
+          "commenceTime": "2026-12-13T18:01:00.000Z",
+          "homeAbbr": "BAL",
+          "matchup": "TB @ BAL",
+          "player": "Jacoby Brissett",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2578570.png",
+          "proposition": "Over 3.5 Rushing Yards",
+          "team": "BAL",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 82,
+              "hits": 9,
+              "total": 11
+            },
+            "previous": {
+              "pct": 71,
+              "hits": 10,
+              "total": 14
+            }
+          },
+          "decimalOdds": 1.72463768115942,
+          "awayAbbr": "TB",
+          "selection": "Over",
+          "alternate": false,
+          "market": "Rushing Yards",
+          "key": "36387060\u00a6Jacoby Brissett\u00a6Rushing Yards\u00a6Over\u00a63.5\u00a6Over 3.5 Rushing Yards",
+          "confidence": 69.5,
+          "estimatedProbability": 0.695418,
+          "result": {
+            "status": "pending"
           }
         }
       ]
