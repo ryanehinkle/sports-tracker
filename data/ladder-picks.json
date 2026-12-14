@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T18:00:19.229193+00:00",
+  "updatedAt": "2026-12-14T08:02:33.876798+00:00",
   "picks": [
     {
       "day": 1,
@@ -14654,7 +14654,7 @@
       "confidence": 86.5,
       "selectionTier": "Exact Even Ladder",
       "simulations": 30000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "line": 0.5,
@@ -14705,7 +14705,9 @@
           "confidence": 85.5,
           "estimatedProbability": 0.854879,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-14T07:59:00.078974+00:00"
           }
         },
         {
@@ -14753,7 +14755,9 @@
           "confidence": 85.9,
           "estimatedProbability": 0.858622,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 4.0,
+            "gradedAt": "2026-12-14T07:59:00.133637+00:00"
           }
         },
         {
@@ -14801,14 +14805,16 @@
           "confidence": 88.1,
           "estimatedProbability": 0.880635,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 30.0,
+            "gradedAt": "2026-12-14T07:59:00.047666+00:00"
           }
         }
       ]
     },
     {
-      "run": 21,
-      "day": 2,
+      "run": 22,
+      "day": 1,
       "provisionalDay": true,
       "date": "2026-12-13",
       "slot": "mid",
@@ -14823,7 +14829,7 @@
       "confidence": 88.8,
       "selectionTier": "Exact Even Ladder",
       "simulations": 30000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "line": 29.5,
@@ -14874,7 +14880,9 @@
           "confidence": 89.0,
           "estimatedProbability": 0.890301,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 18.0,
+            "gradedAt": "2026-12-14T08:02:34.946566+00:00"
           }
         },
         {
@@ -14928,7 +14936,9 @@
           "confidence": 86.8,
           "estimatedProbability": 0.867787,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -15.0,
+            "gradedAt": "2026-12-14T08:02:34.946615+00:00"
           }
         },
         {
@@ -14978,14 +14988,16 @@
           "confidence": 90.6,
           "estimatedProbability": 0.905829,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -28.0,
+            "gradedAt": "2026-12-14T08:02:34.946639+00:00"
           }
         }
       ]
     },
     {
-      "run": 21,
-      "day": 3,
+      "run": 23,
+      "day": 1,
       "provisionalDay": true,
       "date": "2026-12-13",
       "slot": "snf",
@@ -15000,7 +15012,7 @@
       "confidence": 84.9,
       "selectionTier": "Exact Even Ladder",
       "simulations": 30000,
-      "status": "pending",
+      "status": "hit",
       "legs": [
         {
           "line": 24.5,
@@ -15047,7 +15059,9 @@
           "confidence": 82.9,
           "estimatedProbability": 0.828871,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 68.0,
+            "gradedAt": "2026-12-14T08:02:34.946702+00:00"
           }
         },
         {
@@ -15095,7 +15109,9 @@
           "confidence": 88.3,
           "estimatedProbability": 0.88305,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 6.0,
+            "gradedAt": "2026-12-14T08:02:34.946751+00:00"
           }
         },
         {
@@ -15145,7 +15161,9 @@
           "confidence": 83.6,
           "estimatedProbability": 0.836066,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-12-14T08:02:34.946773+00:00"
           }
         }
       ]
@@ -15165,7 +15183,7 @@
       "confidence": 80.1,
       "selectionTier": "Best available +1000",
       "simulations": 120000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "line": 4.5,
@@ -15212,7 +15230,9 @@
           "confidence": 91.6,
           "estimatedProbability": 0.916458,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 2.0,
+            "gradedAt": "2026-12-14T08:02:34.946829+00:00"
           }
         },
         {
@@ -15264,7 +15284,9 @@
           "confidence": 91.4,
           "estimatedProbability": 0.914185,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 35.0,
+            "gradedAt": "2026-12-14T08:02:34.946886+00:00"
           }
         },
         {
@@ -15312,7 +15334,9 @@
           "confidence": 81.9,
           "estimatedProbability": 0.819187,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-12-14T07:59:00.126003+00:00"
           }
         },
         {
@@ -15360,7 +15384,9 @@
           "confidence": 72.7,
           "estimatedProbability": 0.727092,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 2.0,
+            "gradedAt": "2026-12-14T07:59:00.128798+00:00"
           }
         },
         {
@@ -15408,7 +15434,9 @@
           "confidence": 73.6,
           "estimatedProbability": 0.736443,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 45.0,
+            "gradedAt": "2026-12-14T08:02:34.946945+00:00"
           }
         },
         {
@@ -15460,7 +15488,9 @@
           "confidence": 69.5,
           "estimatedProbability": 0.695418,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -6.0,
+            "gradedAt": "2026-12-14T07:59:00.061709+00:00"
           }
         }
       ]
