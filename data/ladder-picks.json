@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T21:19:29.411704+00:00",
+  "updatedAt": "2026-12-17T23:08:16.049821+00:00",
   "picks": [
     {
       "day": 1,
@@ -15491,6 +15491,585 @@
             "status": "miss",
             "actual": -6.0,
             "gradedAt": "2026-12-14T07:59:00.061709+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 23,
+      "day": 2,
+      "date": "2026-12-17",
+      "eventId": "36416008",
+      "matchup": "SF @ LAC",
+      "slot": "game-36416008",
+      "slotLabel": "Thursday Night Football",
+      "slotOrder": 1,
+      "createdAt": "2026-12-17T23:08:16.049821+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -100,
+      "decimalOdds": 1.995736,
+      "estimatedProbability": 0.560127,
+      "confidence": 89.1,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "market": "Alt Spread",
+          "decimalOdds": 1.090909090909091,
+          "proposition": "LAC +25.5 Alt Spread",
+          "team": "LAC",
+          "awayAbbr": "SF",
+          "odds": -1100,
+          "line": 25.5,
+          "headshot": "",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 13,
+              "total": 13,
+              "pct": 100.0
+            },
+            "previous": {
+              "hits": 16,
+              "total": 17,
+              "pct": 94.1
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": true,
+          "matchup": "SF @ LAC",
+          "teamMarketType": "spread",
+          "player": "",
+          "eventId": "36416008",
+          "scope": "team",
+          "homeAbbr": "LAC",
+          "selection": "Cover",
+          "position": "TEAM",
+          "teamName": "Los Angeles Chargers",
+          "key": "36416008\u00a6LAC\u00a6Alt Spread\u00a6Cover\u00a625.5\u00a6LAC +25.5 Alt Spread",
+          "confidence": 93.0,
+          "estimatedProbability": 0.930419,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "market": "Rushing Yards",
+          "decimalOdds": 1.238095238095238,
+          "proposition": "Over 39.5 Rushing Yards",
+          "team": "SF",
+          "awayAbbr": "SF",
+          "odds": -420,
+          "line": 39.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": true,
+          "matchup": "SF @ LAC",
+          "player": "Christian McCaffrey",
+          "eventId": "36416008",
+          "scope": "player",
+          "homeAbbr": "LAC",
+          "selection": "Over",
+          "position": "RB",
+          "key": "36416008\u00a6Christian McCaffrey\u00a6Rushing Yards\u00a6Over\u00a639.5\u00a6Over 39.5 Rushing Yards",
+          "confidence": 85.1,
+          "estimatedProbability": 0.850598,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "market": "Deebo Samuel Receiving Yards",
+          "decimalOdds": 1.142857142857143,
+          "proposition": "Over 14.5 Deebo Samuel Receiving Yards",
+          "team": "SF",
+          "awayAbbr": "SF",
+          "odds": -700,
+          "line": 14.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126486.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 100,
+              "hits": 9,
+              "total": 9
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 14,
+              "total": 16
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": true,
+          "matchup": "SF @ LAC",
+          "player": "Deebo Samuel Sr.",
+          "eventId": "36416008",
+          "scope": "player",
+          "homeAbbr": "LAC",
+          "selection": "Over",
+          "position": "WR",
+          "key": "36416008\u00a6Deebo Samuel Sr.\u00a6Deebo Samuel Receiving Yards\u00a6Over\u00a614.5\u00a6Over 14.5 Deebo Samuel Receiving Yards",
+          "confidence": 91.1,
+          "estimatedProbability": 0.911483,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "market": "Receptions",
+          "decimalOdds": 1.125,
+          "proposition": "Over 1.5 Receptions",
+          "team": "SF",
+          "awayAbbr": "SF",
+          "odds": -800,
+          "line": 1.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15818.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 92,
+              "hits": 12,
+              "total": 13
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": true,
+          "matchup": "SF @ LAC",
+          "player": "Keenan Allen",
+          "eventId": "36416008",
+          "scope": "player",
+          "homeAbbr": "LAC",
+          "selection": "Over",
+          "position": "WR",
+          "key": "36416008\u00a6Keenan Allen\u00a6Receptions\u00a6Over\u00a61.5\u00a6Over 1.5 Receptions",
+          "confidence": 91.2,
+          "estimatedProbability": 0.912287,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "market": "Rushing Yards",
+          "decimalOdds": 1.149253731343284,
+          "proposition": "Over 29.5 Rushing Yards",
+          "team": "LAC",
+          "awayAbbr": "SF",
+          "odds": -670,
+          "line": 29.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            },
+            "previous": {
+              "pct": 78,
+              "hits": 7,
+              "total": 9
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": true,
+          "matchup": "SF @ LAC",
+          "player": "Omarion Hampton",
+          "eventId": "36416008",
+          "scope": "player",
+          "homeAbbr": "LAC",
+          "selection": "Over",
+          "position": "RB",
+          "key": "36416008\u00a6Omarion Hampton\u00a6Rushing Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Rushing Yards",
+          "confidence": 85.1,
+          "estimatedProbability": 0.851146,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-17",
+      "eventId": "36416008",
+      "matchup": "SF @ LAC",
+      "slot": "game-36416008",
+      "slotLabel": "Thursday Night Football",
+      "slotOrder": 91,
+      "createdAt": "2026-12-17T23:08:16.049821+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1073,
+      "decimalOdds": 11.729478,
+      "estimatedProbability": 0.14797,
+      "confidence": 73.2,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "market": "Passing Yards",
+          "decimalOdds": 1.884955752212389,
+          "proposition": "Under 220.5 Passing Yards",
+          "team": "LAC",
+          "awayAbbr": "SF",
+          "odds": -113,
+          "line": 220.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4038941.png",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 75,
+              "hits": 9,
+              "total": 12
+            },
+            "previous": {
+              "pct": 44,
+              "hits": 7,
+              "total": 16
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": false,
+          "matchup": "SF @ LAC",
+          "player": "Justin Herbert",
+          "eventId": "36416008",
+          "scope": "player",
+          "homeAbbr": "LAC",
+          "selection": "Under",
+          "position": "QB",
+          "key": "36416008\u00a6Justin Herbert\u00a6Passing Yards\u00a6Under\u00a6220.5\u00a6Under 220.5 Passing Yards",
+          "confidence": 60.7,
+          "estimatedProbability": 0.607482,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "market": "Receiving Yards",
+          "decimalOdds": 1.125,
+          "proposition": "Over 9.5 Receiving Yards",
+          "team": "LAC",
+          "awayAbbr": "SF",
+          "odds": -800,
+          "line": 9.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429025.png",
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 75,
+              "hits": 9,
+              "total": 12
+            },
+            "previous": {
+              "pct": 79,
+              "hits": 11,
+              "total": 14
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": true,
+          "matchup": "SF @ LAC",
+          "player": "Quentin Johnston",
+          "eventId": "36416008",
+          "scope": "player",
+          "homeAbbr": "LAC",
+          "selection": "Over",
+          "position": "WR",
+          "key": "36416008\u00a6Quentin Johnston\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 78.7,
+          "estimatedProbability": 0.787451,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "market": "Rushing Yards",
+          "decimalOdds": 1.238095238095238,
+          "proposition": "Over 39.5 Rushing Yards",
+          "team": "SF",
+          "awayAbbr": "SF",
+          "odds": -420,
+          "line": 39.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": true,
+          "matchup": "SF @ LAC",
+          "player": "Christian McCaffrey",
+          "eventId": "36416008",
+          "scope": "player",
+          "homeAbbr": "LAC",
+          "selection": "Over",
+          "position": "RB",
+          "key": "36416008\u00a6Christian McCaffrey\u00a6Rushing Yards\u00a6Over\u00a639.5\u00a6Over 39.5 Rushing Yards",
+          "confidence": 85.1,
+          "estimatedProbability": 0.850598,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "market": "Spread",
+          "decimalOdds": 1.952380952380952,
+          "proposition": "LAC +9.5 Spread",
+          "team": "LAC",
+          "awayAbbr": "SF",
+          "odds": -105,
+          "line": 9.5,
+          "headshot": "",
+          "hitRates": {
+            "l5": {
+              "hits": 4,
+              "total": 5,
+              "pct": 80.0
+            },
+            "l10": {
+              "hits": 6,
+              "total": 10,
+              "pct": 60.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 7,
+              "total": 13,
+              "pct": 53.8
+            },
+            "previous": {
+              "hits": 13,
+              "total": 17,
+              "pct": 76.5
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": false,
+          "matchup": "SF @ LAC",
+          "teamMarketType": "spread",
+          "player": "",
+          "eventId": "36416008",
+          "scope": "team",
+          "homeAbbr": "LAC",
+          "selection": "Cover",
+          "position": "TEAM",
+          "teamName": "Los Angeles Chargers",
+          "key": "36416008\u00a6LAC\u00a6Spread\u00a6Cover\u00a69.5\u00a6LAC +9.5 Spread",
+          "confidence": 65.9,
+          "estimatedProbability": 0.659211,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "market": "Receiving Yards",
+          "decimalOdds": 1.625,
+          "proposition": "Over 4.5 Receiving Yards",
+          "team": "LAC",
+          "awayAbbr": "SF",
+          "odds": -160,
+          "line": 4.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 82,
+              "hits": 9,
+              "total": 11
+            },
+            "previous": {
+              "pct": 47,
+              "hits": 8,
+              "total": 17
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": true,
+          "matchup": "SF @ LAC",
+          "player": "Charlie Kolar",
+          "eventId": "36416008",
+          "scope": "player",
+          "homeAbbr": "LAC",
+          "selection": "Over",
+          "position": "TE",
+          "key": "36416008\u00a6Charlie Kolar\u00a6Receiving Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Receiving Yards",
+          "confidence": 70.1,
+          "estimatedProbability": 0.700989,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "market": "Receiving Yards",
+          "decimalOdds": 1.408163265306122,
+          "proposition": "Over 24.5 Receiving Yards",
+          "team": "SF",
+          "awayAbbr": "SF",
+          "odds": -245,
+          "line": 24.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15818.png",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "commenceTime": "2026-12-18T01:16:00.000Z",
+          "alternate": true,
+          "matchup": "SF @ LAC",
+          "player": "Keenan Allen",
+          "eventId": "36416008",
+          "scope": "player",
+          "homeAbbr": "LAC",
+          "selection": "Over",
+          "position": "WR",
+          "key": "36416008\u00a6Keenan Allen\u00a6Receiving Yards\u00a6Over\u00a624.5\u00a6Over 24.5 Receiving Yards",
+          "confidence": 78.7,
+          "estimatedProbability": 0.786967,
+          "result": {
+            "status": "pending"
           }
         }
       ]
