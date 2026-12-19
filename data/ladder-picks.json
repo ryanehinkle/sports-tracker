@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:31:31.799279+00:00",
+  "updatedAt": "2026-12-19T21:59:47.464069+00:00",
   "picks": [
     {
       "day": 1,
@@ -16092,6 +16092,485 @@
             "status": "miss",
             "actual": 13.0,
             "gradedAt": "2026-12-18T06:38:59.742439+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 24,
+      "day": 1,
+      "date": "2026-12-19",
+      "eventId": "36416009",
+      "matchup": "SEA @ PHI",
+      "slot": "game-36416009",
+      "slotLabel": "Standalone game",
+      "slotOrder": 1,
+      "createdAt": "2026-12-19T21:59:47.464069+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -101,
+      "decimalOdds": 1.994975,
+      "estimatedProbability": 0.604369,
+      "confidence": 88.2,
+      "selectionTier": "Relaxed history",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "hitRates": {
+            "l5": {
+              "hits": 4,
+              "total": 5,
+              "pct": 80.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 11,
+              "total": 13,
+              "pct": 84.6
+            },
+            "previous": {
+              "hits": 17,
+              "total": 17,
+              "pct": 100.0
+            }
+          },
+          "team": "PHI",
+          "selection": "Cover",
+          "scope": "team",
+          "decimalOdds": 1.32258064516129,
+          "player": "",
+          "commenceTime": "2026-12-19T22:01:00.000Z",
+          "proposition": "PHI +18.5 Alt Spread",
+          "line": 18.5,
+          "alternate": true,
+          "headshot": "",
+          "odds": -310,
+          "awayAbbr": "SEA",
+          "matchup": "SEA @ PHI",
+          "homeAbbr": "PHI",
+          "position": "TEAM",
+          "teamName": "Philadelphia Eagles",
+          "eventId": "36416009",
+          "market": "Alt Spread",
+          "teamMarketType": "spread",
+          "key": "36416009\u00a6PHI\u00a6Alt Spread\u00a6Cover\u00a618.5\u00a6PHI +18.5 Alt Spread",
+          "confidence": 85.7,
+          "estimatedProbability": 0.85716,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 89,
+              "hits": 16,
+              "total": 18
+            }
+          },
+          "team": "SEA",
+          "selection": "Over",
+          "scope": "player",
+          "decimalOdds": 1.166666666666667,
+          "player": "Rashid Shaheed",
+          "commenceTime": "2026-12-19T22:01:00.000Z",
+          "proposition": "Over 0.5 Receptions",
+          "line": 0.5,
+          "alternate": true,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4032473.png",
+          "odds": -600,
+          "awayAbbr": "SEA",
+          "matchup": "SEA @ PHI",
+          "homeAbbr": "PHI",
+          "position": "WR",
+          "eventId": "36416009",
+          "market": "Receptions",
+          "key": "36416009\u00a6Rashid Shaheed\u00a6Receptions\u00a6Over\u00a60.5\u00a6Over 0.5 Receptions",
+          "confidence": 84.7,
+          "estimatedProbability": 0.846765,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 16,
+              "total": 16
+            }
+          },
+          "team": "SEA",
+          "selection": "Over",
+          "scope": "player",
+          "decimalOdds": 1.149253731343284,
+          "player": "Cooper Kupp",
+          "commenceTime": "2026-12-19T22:01:00.000Z",
+          "proposition": "Over 0.5 Receptions",
+          "line": 0.5,
+          "alternate": true,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2977187.png",
+          "odds": -670,
+          "awayAbbr": "SEA",
+          "matchup": "SEA @ PHI",
+          "homeAbbr": "PHI",
+          "position": "WR",
+          "eventId": "36416009",
+          "market": "Receptions",
+          "key": "36416009\u00a6Cooper Kupp\u00a6Receptions\u00a6Over\u00a60.5\u00a6Over 0.5 Receptions",
+          "confidence": 91.7,
+          "estimatedProbability": 0.916739,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 15,
+              "total": 17
+            }
+          },
+          "team": "SEA",
+          "selection": "Over",
+          "scope": "player",
+          "decimalOdds": 1.125,
+          "player": "AJ Barner",
+          "commenceTime": "2026-12-19T22:01:00.000Z",
+          "proposition": "Over 4.5 Receiving Yards",
+          "line": 4.5,
+          "alternate": true,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4576297.png",
+          "odds": -800,
+          "awayAbbr": "SEA",
+          "matchup": "SEA @ PHI",
+          "homeAbbr": "PHI",
+          "position": "TE",
+          "eventId": "36416009",
+          "market": "Receiving Yards",
+          "key": "36416009\u00a6AJ Barner\u00a6Receiving Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Receiving Yards",
+          "confidence": 90.8,
+          "estimatedProbability": 0.908304,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-19",
+      "eventId": "36416009",
+      "matchup": "SEA @ PHI",
+      "slot": "game-36416009",
+      "slotLabel": "Standalone game",
+      "slotOrder": 91,
+      "createdAt": "2026-12-19T21:59:47.464069+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1030,
+      "decimalOdds": 11.29521,
+      "estimatedProbability": 0.176515,
+      "confidence": 71.0,
+      "selectionTier": "Best available",
+      "simulations": 60000,
+      "status": "pending",
+      "legs": [
+        {
+          "hitRates": {
+            "l5": {
+              "hits": 4,
+              "total": 5,
+              "pct": 80.0
+            },
+            "l10": {
+              "hits": 7,
+              "total": 10,
+              "pct": 70.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 9,
+              "total": 13,
+              "pct": 69.2
+            },
+            "previous": {
+              "hits": 16,
+              "total": 17,
+              "pct": 94.1
+            }
+          },
+          "team": "PHI",
+          "selection": "Cover",
+          "scope": "team",
+          "decimalOdds": 1.8,
+          "player": "",
+          "commenceTime": "2026-12-19T22:01:00.000Z",
+          "proposition": "PHI +12.5 Alt Spread",
+          "line": 12.5,
+          "alternate": true,
+          "headshot": "",
+          "odds": -125,
+          "awayAbbr": "SEA",
+          "matchup": "SEA @ PHI",
+          "homeAbbr": "PHI",
+          "position": "TEAM",
+          "teamName": "Philadelphia Eagles",
+          "eventId": "36416009",
+          "market": "Alt Spread",
+          "teamMarketType": "spread",
+          "key": "36416009\u00a6PHI\u00a6Alt Spread\u00a6Cover\u00a612.5\u00a6PHI +12.5 Alt Spread",
+          "confidence": 75.7,
+          "estimatedProbability": 0.757472,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "previous": {
+              "pct": 41,
+              "hits": 7,
+              "total": 17
+            }
+          },
+          "team": "SEA",
+          "selection": "Over",
+          "scope": "player",
+          "decimalOdds": 1.87719298245614,
+          "player": "Sam Darnold",
+          "commenceTime": "2026-12-19T22:01:00.000Z",
+          "proposition": "Over 4.5 Rushing Yards",
+          "line": 4.5,
+          "alternate": true,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3912547.png",
+          "odds": -114,
+          "awayAbbr": "SEA",
+          "matchup": "SEA @ PHI",
+          "homeAbbr": "PHI",
+          "position": "QB",
+          "eventId": "36416009",
+          "market": "Rushing Yards",
+          "key": "36416009\u00a6Sam Darnold\u00a6Rushing Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Rushing Yards",
+          "confidence": 62.1,
+          "estimatedProbability": 0.621339,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 82,
+              "hits": 9,
+              "total": 11
+            },
+            "previous": {
+              "pct": 56,
+              "hits": 5,
+              "total": 9
+            }
+          },
+          "team": "PHI",
+          "selection": "Under",
+          "scope": "player",
+          "decimalOdds": 1.884955752212389,
+          "player": "Elijah Moore",
+          "commenceTime": "2026-12-19T22:01:00.000Z",
+          "proposition": "Under 12.5 Receiving Yards",
+          "line": 12.5,
+          "alternate": false,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372414.png",
+          "odds": -113,
+          "awayAbbr": "SEA",
+          "matchup": "SEA @ PHI",
+          "homeAbbr": "PHI",
+          "position": "WR",
+          "eventId": "36416009",
+          "market": "Receiving Yards",
+          "key": "36416009\u00a6Elijah Moore\u00a6Receiving Yards\u00a6Under\u00a612.5\u00a6Under 12.5 Receiving Yards",
+          "confidence": 65.0,
+          "estimatedProbability": 0.650071,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "team": "SEA",
+          "selection": "Over",
+          "scope": "player",
+          "decimalOdds": 1.294117647058824,
+          "player": "AJ Barner",
+          "commenceTime": "2026-12-19T22:01:00.000Z",
+          "proposition": "Over 9.5 Receiving Yards",
+          "line": 9.5,
+          "alternate": true,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4576297.png",
+          "odds": -340,
+          "awayAbbr": "SEA",
+          "matchup": "SEA @ PHI",
+          "homeAbbr": "PHI",
+          "position": "TE",
+          "eventId": "36416009",
+          "market": "Receiving Yards",
+          "key": "36416009\u00a6AJ Barner\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 80.4,
+          "estimatedProbability": 0.803851,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 77,
+              "hits": 10,
+              "total": 13
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "team": "SEA",
+          "selection": "Over",
+          "scope": "player",
+          "decimalOdds": 1.37037037037037,
+          "player": "Jaxon Smith-Njigba",
+          "commenceTime": "2026-12-19T22:01:00.000Z",
+          "proposition": "Over 79.5 Receiving Yards",
+          "line": 79.5,
+          "alternate": true,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
+          "odds": -270,
+          "awayAbbr": "SEA",
+          "matchup": "SEA @ PHI",
+          "homeAbbr": "PHI",
+          "position": "WR",
+          "eventId": "36416009",
+          "market": "Receiving Yards",
+          "key": "36416009\u00a6Jaxon Smith-Njigba\u00a6Receiving Yards\u00a6Over\u00a679.5\u00a6Over 79.5 Receiving Yards",
+          "confidence": 71.8,
+          "estimatedProbability": 0.717711,
+          "result": {
+            "status": "pending"
           }
         }
       ]
