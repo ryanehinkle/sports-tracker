@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:31:30.550182+00:00",
+  "updatedAt": "2026-12-19T22:17:05.034919+00:00",
   "source": "Frozen pregame FanDuel boards graded from completed ESPN game logs",
   "objective": "Maximize out-of-sample hit rate among the highest-scored legs while preserving probability calibration",
   "samples": 57985,
-  "completedGames": 109,
+  "completedGames": 110,
   "status": "held",
-  "promotionReason": "Champion setup held (steady); weights refit with 57,985 graded legs",
-  "liveBlend": 0.387,
+  "promotionReason": "Champion setup held: incumbent 0.805 vs challenger 0.805; weights still refit on every graded leg",
+  "liveBlend": 0.386,
   "features": [
     "book",
     "l5",
@@ -87,23 +87,23 @@
       "game"
     ],
     "trainedSamples": 57985,
-    "trainedGames": 109
+    "trainedGames": 110
   },
   "candidate": {
     "config": {
-      "name": "steady",
-      "l2": 0.04,
-      "decay": 0.995,
-      "lr": 0.05
+      "name": "fast-reacting",
+      "l2": 0.015,
+      "decay": 0.97,
+      "lr": 0.04
     },
     "validation": {
-      "n": 18009,
-      "accuracy": 0.743573,
-      "brier": 0.168736,
-      "hitRate": 0.406075,
-      "topHitRate": 0.819872,
-      "topThreshold": 0.661334,
-      "objective": 0.807278
+      "n": 17491,
+      "accuracy": 0.744154,
+      "brier": 0.169452,
+      "hitRate": 0.405408,
+      "topHitRate": 0.817091,
+      "topThreshold": 0.672092,
+      "objective": 0.805308
     },
     "testedSetups": [
       {
@@ -114,13 +114,13 @@
           "lr": 0.05
         },
         "validation": {
-          "n": 18009,
-          "accuracy": 0.743573,
-          "brier": 0.168736,
-          "hitRate": 0.406075,
-          "topHitRate": 0.819872,
-          "topThreshold": 0.661334,
-          "objective": 0.807278
+          "n": 17491,
+          "accuracy": 0.743582,
+          "brier": 0.169238,
+          "hitRate": 0.405408,
+          "topHitRate": 0.816519,
+          "topThreshold": 0.665097,
+          "objective": 0.804815
         }
       },
       {
@@ -131,13 +131,13 @@
           "lr": 0.045
         },
         "validation": {
-          "n": 18009,
-          "accuracy": 0.743684,
-          "brier": 0.168779,
-          "hitRate": 0.406075,
-          "topHitRate": 0.819317,
-          "topThreshold": 0.66568,
-          "objective": 0.806894
+          "n": 17491,
+          "accuracy": 0.743525,
+          "brier": 0.16925,
+          "hitRate": 0.405408,
+          "topHitRate": 0.816805,
+          "topThreshold": 0.670152,
+          "objective": 0.805009
         }
       },
       {
@@ -148,13 +148,13 @@
           "lr": 0.055
         },
         "validation": {
-          "n": 18009,
-          "accuracy": 0.742296,
-          "brier": 0.16934,
-          "hitRate": 0.406075,
-          "topHitRate": 0.818762,
-          "topThreshold": 0.647862,
-          "objective": 0.806188
+          "n": 17491,
+          "accuracy": 0.742382,
+          "brier": 0.169814,
+          "hitRate": 0.405408,
+          "topHitRate": 0.816233,
+          "topThreshold": 0.650868,
+          "objective": 0.804335
         }
       },
       {
@@ -165,13 +165,13 @@
           "lr": 0.04
         },
         "validation": {
-          "n": 18009,
-          "accuracy": 0.743628,
-          "brier": 0.169066,
-          "hitRate": 0.406075,
-          "topHitRate": 0.81793,
-          "topThreshold": 0.665926,
-          "objective": 0.805856
+          "n": 17491,
+          "accuracy": 0.744154,
+          "brier": 0.169452,
+          "hitRate": 0.405408,
+          "topHitRate": 0.817091,
+          "topThreshold": 0.672092,
+          "objective": 0.805308
         }
       }
     ]
@@ -187,22 +187,22 @@
       "objective": 0.797572
     },
     "validation": {
-      "n": 18009,
-      "accuracy": 0.743573,
-      "brier": 0.168736,
-      "hitRate": 0.406075,
-      "topHitRate": 0.819872,
-      "topThreshold": 0.661334,
-      "objective": 0.807278
+      "n": 17491,
+      "accuracy": 0.743582,
+      "brier": 0.169238,
+      "hitRate": 0.405408,
+      "topHitRate": 0.816519,
+      "topThreshold": 0.665097,
+      "objective": 0.804815
     },
     "previousChampionValidation": {
-      "n": 18009,
-      "accuracy": 0.743573,
-      "brier": 0.168736,
-      "hitRate": 0.406075,
-      "topHitRate": 0.819872,
-      "topThreshold": 0.661334,
-      "objective": 0.807278
+      "n": 17491,
+      "accuracy": 0.743582,
+      "brier": 0.169238,
+      "hitRate": 0.405408,
+      "topHitRate": 0.816519,
+      "topThreshold": 0.665097,
+      "objective": 0.804815
     },
     "scoreBuckets": [
       {
@@ -427,19 +427,6 @@
     }
   ],
   "trainingRuns": [
-    {
-      "updatedAt": "2026-11-26T05:10:05.718185+00:00",
-      "samples": 44902,
-      "completedGames": 85,
-      "promoted": false,
-      "status": "held",
-      "topHitRate": 0.802138,
-      "topThreshold": 0.670282,
-      "accuracy": 0.747005,
-      "brier": 0.165914,
-      "liveBlend": 0.371,
-      "setup": "steady"
-    },
     {
       "updatedAt": "2026-11-27T00:39:15.104971+00:00",
       "samples": 44903,
@@ -685,6 +672,19 @@
       "accuracy": 0.7454,
       "brier": 0.167341,
       "liveBlend": 0.387,
+      "setup": "steady"
+    },
+    {
+      "updatedAt": "2026-12-19T22:17:05.034919+00:00",
+      "samples": 57985,
+      "completedGames": 110,
+      "promoted": false,
+      "status": "held",
+      "topHitRate": 0.805742,
+      "topThreshold": 0.675111,
+      "accuracy": 0.7454,
+      "brier": 0.167341,
+      "liveBlend": 0.386,
       "setup": "steady"
     }
   ],
