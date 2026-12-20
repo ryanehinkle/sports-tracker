@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T01:07:44.881486+00:00",
+  "updatedAt": "2026-12-20T06:25:51.470147+00:00",
   "picks": [
     {
       "day": 1,
@@ -16163,7 +16163,9 @@
           "confidence": 85.7,
           "estimatedProbability": 0.85716,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -8.0,
+            "gradedAt": "2026-12-20T06:23:08.953654+00:00"
           }
         },
         {
@@ -16259,7 +16261,9 @@
           "confidence": 91.7,
           "estimatedProbability": 0.916739,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 6.0,
+            "gradedAt": "2026-12-20T06:23:08.947195+00:00"
           }
         },
         {
@@ -16330,7 +16334,7 @@
       "confidence": 87.3,
       "selectionTier": "Exact Even Ladder",
       "simulations": 30000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "odds": -650,
@@ -16377,7 +16381,9 @@
           "confidence": 89.5,
           "estimatedProbability": 0.895016,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 27.0,
+            "gradedAt": "2026-12-20T06:23:08.969865+00:00"
           }
         },
         {
@@ -16427,7 +16433,9 @@
           "confidence": 84.5,
           "estimatedProbability": 0.845253,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -6.0,
+            "gradedAt": "2026-12-20T06:23:08.973245+00:00"
           }
         },
         {
@@ -16475,7 +16483,9 @@
           "confidence": 88.0,
           "estimatedProbability": 0.880191,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 25.0,
+            "gradedAt": "2026-12-20T06:23:08.958029+00:00"
           }
         }
       ]
@@ -16546,7 +16556,9 @@
           "confidence": 75.7,
           "estimatedProbability": 0.757472,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -8.0,
+            "gradedAt": "2026-12-20T06:23:08.953609+00:00"
           }
         },
         {
@@ -16766,7 +16778,7 @@
       "confidence": 72.0,
       "selectionTier": "Best available",
       "simulations": 90000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "odds": -140,
@@ -16809,7 +16821,9 @@
           "confidence": 71.5,
           "estimatedProbability": 0.71535,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-12-20T06:23:08.970941+00:00"
           }
         },
         {
@@ -16857,7 +16871,9 @@
           "confidence": 71.3,
           "estimatedProbability": 0.7134,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 115.0,
+            "gradedAt": "2026-12-20T06:23:08.962143+00:00"
           }
         },
         {
@@ -16901,7 +16917,9 @@
           "confidence": 77.0,
           "estimatedProbability": 0.769809,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 0.0,
+            "gradedAt": "2026-12-20T06:23:08.969032+00:00"
           }
         },
         {
@@ -16951,7 +16969,9 @@
           "confidence": 73.6,
           "estimatedProbability": 0.735616,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -6.0,
+            "gradedAt": "2026-12-20T06:23:08.973210+00:00"
           }
         },
         {
@@ -16995,7 +17015,9 @@
           "confidence": 66.4,
           "estimatedProbability": 0.663586,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-12-20T06:23:08.972605+00:00"
           }
         }
       ]
