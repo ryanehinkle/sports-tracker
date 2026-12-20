@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T00:46:18.181575+00:00",
+  "updatedAt": "2026-12-20T01:07:44.881486+00:00",
   "picks": [
     {
       "day": 1,
@@ -16594,7 +16594,9 @@
           "confidence": 62.1,
           "estimatedProbability": 0.621339,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -1.0,
+            "gradedAt": "2026-12-20T01:03:16.152289+00:00"
           }
         },
         {
@@ -16642,7 +16644,9 @@
           "confidence": 65.0,
           "estimatedProbability": 0.650071,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 22.0,
+            "gradedAt": "2026-12-20T01:03:16.144560+00:00"
           }
         },
         {
@@ -16738,7 +16742,9 @@
           "confidence": 71.8,
           "estimatedProbability": 0.717711,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 65.0,
+            "gradedAt": "2026-12-20T01:03:16.147860+00:00"
           }
         }
       ]

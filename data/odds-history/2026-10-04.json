@@ -152961,7 +152961,9 @@
             "previous": null
           },
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-20T01:03:13.706057+00:00"
           }
         },
         {
@@ -417759,5 +417761,5 @@
       "snapshotKind": "last-pregame"
     }
   ],
-  "updatedAt": "2026-12-07T01:07:03.120920+00:00"
+  "updatedAt": "2026-12-20T01:03:13.764996+00:00"
 }
