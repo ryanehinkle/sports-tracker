@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T18:30:19.910352+00:00",
+  "updatedAt": "2026-12-20T20:12:41.313588+00:00",
   "picks": [
     {
       "day": 1,
@@ -17018,6 +17018,821 @@
             "status": "hit",
             "actual": 1.0,
             "gradedAt": "2026-12-20T06:23:08.972605+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 25,
+      "day": 2,
+      "provisionalDay": true,
+      "date": "2026-12-20",
+      "slot": "mid",
+      "slotLabel": "Mid-afternoon slate",
+      "slotOrder": 2,
+      "createdAt": "2026-12-20T20:12:41.313588+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 100,
+      "decimalOdds": 2.001732,
+      "estimatedProbability": 0.551528,
+      "confidence": 88.8,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "odds": -1100,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png",
+          "player": "Ashton Jeanty",
+          "line": 1.5,
+          "decimalOdds": 1.090909090909091,
+          "commenceTime": "2026-12-20T21:26:00.000Z",
+          "scope": "player",
+          "matchup": "DEN @ LV",
+          "position": "RB",
+          "alternate": true,
+          "proposition": "Over 1.5 Receptions",
+          "team": "LV",
+          "selection": "Over",
+          "eventId": "36416015",
+          "market": "Receptions",
+          "awayAbbr": "DEN",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "homeAbbr": "LV",
+          "key": "36416015\u00a6Ashton Jeanty\u00a6Receptions\u00a6Over\u00a61.5\u00a6Over 1.5 Receptions",
+          "confidence": 91.3,
+          "estimatedProbability": 0.913122,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -750,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png",
+          "player": "Trey McBride",
+          "line": 29.5,
+          "decimalOdds": 1.133333333333333,
+          "commenceTime": "2026-12-20T21:06:00.000Z",
+          "scope": "player",
+          "matchup": "NYJ @ ARI",
+          "position": "TE",
+          "alternate": true,
+          "proposition": "Over 29.5 Receiving Yards",
+          "team": "ARI",
+          "selection": "Over",
+          "eventId": "36416020",
+          "market": "Receiving Yards",
+          "awayAbbr": "NYJ",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "homeAbbr": "ARI",
+          "key": "36416020\u00a6Trey McBride\u00a6Receiving Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Receiving Yards",
+          "confidence": 91.4,
+          "estimatedProbability": 0.914085,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -750,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569618.png",
+          "player": "Garrett Wilson",
+          "line": 2.5,
+          "decimalOdds": 1.133333333333333,
+          "commenceTime": "2026-12-20T21:06:00.000Z",
+          "scope": "player",
+          "matchup": "NYJ @ ARI",
+          "position": "WR",
+          "alternate": true,
+          "proposition": "Over 2.5 Receptions",
+          "team": "NYJ",
+          "selection": "Over",
+          "eventId": "36416020",
+          "market": "Receptions",
+          "awayAbbr": "NYJ",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 92,
+              "hits": 11,
+              "total": 12
+            },
+            "previous": {
+              "pct": 86,
+              "hits": 6,
+              "total": 7
+            }
+          },
+          "homeAbbr": "ARI",
+          "key": "36416020\u00a6Garrett Wilson\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 88.2,
+          "estimatedProbability": 0.881681,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -400,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4808766.png",
+          "player": "Mason Taylor",
+          "line": 9.5,
+          "decimalOdds": 1.25,
+          "commenceTime": "2026-12-20T21:06:00.000Z",
+          "scope": "player",
+          "matchup": "NYJ @ ARI",
+          "position": "TE",
+          "alternate": true,
+          "proposition": "Over 9.5 Receiving Yards",
+          "team": "NYJ",
+          "selection": "Over",
+          "eventId": "36416020",
+          "market": "Receiving Yards",
+          "awayAbbr": "NYJ",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 82,
+              "hits": 9,
+              "total": 11
+            },
+            "previous": {
+              "pct": 77,
+              "hits": 10,
+              "total": 13
+            }
+          },
+          "homeAbbr": "ARI",
+          "key": "36416020\u00a6Mason Taylor\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 83.4,
+          "estimatedProbability": 0.834105,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -700,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4568490.png",
+          "player": "RJ Harvey",
+          "line": 4.5,
+          "decimalOdds": 1.142857142857143,
+          "commenceTime": "2026-12-20T21:26:00.000Z",
+          "scope": "player",
+          "matchup": "DEN @ LV",
+          "position": "RB",
+          "alternate": true,
+          "proposition": "Over 4.5 Rushing Yards",
+          "team": "DEN",
+          "selection": "Over",
+          "eventId": "36416015",
+          "market": "Rushing Yards",
+          "awayAbbr": "DEN",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 100,
+              "hits": 8,
+              "total": 8
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "homeAbbr": "LV",
+          "key": "36416015\u00a6RJ Harvey\u00a6Rushing Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Rushing Yards",
+          "confidence": 89.9,
+          "estimatedProbability": 0.898503,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 25,
+      "day": 3,
+      "provisionalDay": true,
+      "date": "2026-12-20",
+      "slot": "snf",
+      "slotLabel": "Sunday Night Football",
+      "slotOrder": 3,
+      "createdAt": "2026-12-20T20:12:41.313588+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 100,
+      "decimalOdds": 2.001373,
+      "estimatedProbability": 0.648956,
+      "confidence": 89.8,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "odds": -800,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360569.png",
+          "player": "Jordan Mason",
+          "line": 19.5,
+          "decimalOdds": 1.125,
+          "commenceTime": "2026-12-21T01:21:00.000Z",
+          "scope": "player",
+          "matchup": "DET @ MIN",
+          "position": "RB",
+          "alternate": true,
+          "proposition": "Over 19.5 Rushing Yards",
+          "team": "MIN",
+          "selection": "Over",
+          "eventId": "36416022",
+          "market": "Rushing Yards",
+          "awayAbbr": "DET",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 100,
+              "hits": 9,
+              "total": 9
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 14,
+              "total": 16
+            }
+          },
+          "homeAbbr": "MIN",
+          "key": "36416022\u00a6Jordan Mason\u00a6Rushing Yards\u00a6Over\u00a619.5\u00a6Over 19.5 Rushing Yards",
+          "confidence": 91.0,
+          "estimatedProbability": 0.909926,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "teamName": "Detroit Lions",
+          "odds": -620,
+          "headshot": "",
+          "player": "",
+          "line": 15.5,
+          "decimalOdds": 1.161290322580645,
+          "commenceTime": "2026-12-21T01:21:00.000Z",
+          "scope": "team",
+          "matchup": "DET @ MIN",
+          "position": "TEAM",
+          "alternate": true,
+          "proposition": "DET +15.5 Alt Spread",
+          "team": "DET",
+          "selection": "Cover",
+          "eventId": "36416022",
+          "market": "Alt Spread",
+          "awayAbbr": "DET",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": {
+              "hits": 3,
+              "total": 3,
+              "pct": 100.0
+            },
+            "current": {
+              "hits": 13,
+              "total": 13,
+              "pct": 100.0
+            },
+            "previous": {
+              "hits": 17,
+              "total": 17,
+              "pct": 100.0
+            }
+          },
+          "homeAbbr": "MIN",
+          "teamMarketType": "spread",
+          "key": "36416022\u00a6DET\u00a6Alt Spread\u00a6Cover\u00a615.5\u00a6DET +15.5 Alt Spread",
+          "confidence": 93.1,
+          "estimatedProbability": 0.930777,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -380,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426388.png",
+          "player": "Jameson Williams",
+          "line": 14.5,
+          "decimalOdds": 1.263157894736842,
+          "commenceTime": "2026-12-21T01:21:00.000Z",
+          "scope": "player",
+          "matchup": "DET @ MIN",
+          "position": "WR",
+          "alternate": true,
+          "proposition": "Player to Record a 15+ Yard Reception",
+          "team": "DET",
+          "selection": "Over",
+          "eventId": "36416022",
+          "market": "Player to Record a 15+ Yard Reception",
+          "awayAbbr": "DET",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 76,
+              "hits": 13,
+              "total": 17
+            }
+          },
+          "homeAbbr": "MIN",
+          "key": "36416022\u00a6Jameson Williams\u00a6Player to Record a 15+ Yard Reception\u00a6Over\u00a614.5\u00a6Player to Record a 15+ Yard Reception",
+          "confidence": 86.6,
+          "estimatedProbability": 0.866313,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -470,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046779.png",
+          "player": "Jared Goff",
+          "line": 0.5,
+          "decimalOdds": 1.212765957446809,
+          "commenceTime": "2026-12-21T01:21:00.000Z",
+          "scope": "player",
+          "matchup": "DET @ MIN",
+          "position": "QB",
+          "alternate": true,
+          "proposition": "Over 0.5 Passing TDs",
+          "team": "DET",
+          "selection": "Over",
+          "eventId": "36416022",
+          "market": "Passing TDs",
+          "awayAbbr": "DET",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 92,
+              "hits": 12,
+              "total": 13
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 17,
+              "total": 17
+            }
+          },
+          "homeAbbr": "MIN",
+          "key": "36416022\u00a6Jared Goff\u00a6Passing TDs\u00a6Over\u00a60.5\u00a6Over 0.5 Passing TDs",
+          "confidence": 88.4,
+          "estimatedProbability": 0.884482,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-20",
+      "slot": "all-sunday",
+      "slotLabel": "Full Sunday slate",
+      "slotOrder": 99,
+      "createdAt": "2026-12-20T20:12:41.313588+00:00",
+      "target": "Sunday Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1019,
+      "decimalOdds": 11.185982,
+      "estimatedProbability": 0.222695,
+      "confidence": 78.1,
+      "selectionTier": "Best available +1000",
+      "simulations": 120000,
+      "status": "pending",
+      "legs": [
+        {
+          "odds": -470,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046779.png",
+          "player": "Jared Goff",
+          "line": 0.5,
+          "decimalOdds": 1.212765957446809,
+          "commenceTime": "2026-12-21T01:21:00.000Z",
+          "scope": "player",
+          "matchup": "DET @ MIN",
+          "position": "QB",
+          "alternate": true,
+          "proposition": "Over 0.5 Passing TDs",
+          "team": "DET",
+          "selection": "Over",
+          "eventId": "36416022",
+          "market": "Passing TDs",
+          "awayAbbr": "DET",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 92,
+              "hits": 12,
+              "total": 13
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 17,
+              "total": 17
+            }
+          },
+          "homeAbbr": "MIN",
+          "key": "36416022\u00a6Jared Goff\u00a6Passing TDs\u00a6Over\u00a60.5\u00a6Over 0.5 Passing TDs",
+          "confidence": 88.4,
+          "estimatedProbability": 0.884482,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -300,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372519.png",
+          "player": "Jashaun Corbin",
+          "line": 4.5,
+          "decimalOdds": 1.333333333333333,
+          "commenceTime": "2026-12-20T21:26:00.000Z",
+          "scope": "player",
+          "matchup": "DAL @ LAR",
+          "position": "RB",
+          "alternate": true,
+          "proposition": "Over 4.5 Rushing Yards",
+          "team": "DAL",
+          "selection": "Over",
+          "eventId": "36416021",
+          "market": "Rushing Yards",
+          "awayAbbr": "DAL",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "previous": null
+          },
+          "homeAbbr": "LAR",
+          "key": "36416021\u00a6Jashaun Corbin\u00a6Rushing Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Rushing Yards",
+          "confidence": 84.3,
+          "estimatedProbability": 0.84349,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -180,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360739.png",
+          "player": "Simi Fehoko",
+          "line": 2.5,
+          "decimalOdds": 1.555555555555556,
+          "commenceTime": "2026-12-20T21:06:00.000Z",
+          "scope": "player",
+          "matchup": "NYJ @ ARI",
+          "position": "WR",
+          "alternate": false,
+          "proposition": "Under 2.5 Total Receptions",
+          "team": "ARI",
+          "selection": "Under",
+          "eventId": "36416020",
+          "market": "Total Receptions",
+          "awayAbbr": "NYJ",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 92,
+              "hits": 12,
+              "total": 13
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 8,
+              "total": 8
+            }
+          },
+          "homeAbbr": "ARI",
+          "key": "36416020\u00a6Simi Fehoko\u00a6Total Receptions\u00a6Under\u00a62.5\u00a6Under 2.5 Total Receptions",
+          "confidence": 77.7,
+          "estimatedProbability": 0.777329,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -170,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426388.png",
+          "player": "Jameson Williams",
+          "line": 19.5,
+          "decimalOdds": 1.588235294117647,
+          "commenceTime": "2026-12-21T01:21:00.000Z",
+          "scope": "player",
+          "matchup": "DET @ MIN",
+          "position": "WR",
+          "alternate": true,
+          "proposition": "Player To Record a 20+ Yard Reception",
+          "team": "DET",
+          "selection": "Over",
+          "eventId": "36416022",
+          "market": "Player To Record a 20+ Yard Reception",
+          "awayAbbr": "DET",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            },
+            "previous": {
+              "pct": 76,
+              "hits": 13,
+              "total": 17
+            }
+          },
+          "homeAbbr": "MIN",
+          "key": "36416022\u00a6Jameson Williams\u00a6Player To Record a 20+ Yard Reception\u00a6Over\u00a619.5\u00a6Player To Record a 20+ Yard Reception",
+          "confidence": 75.4,
+          "estimatedProbability": 0.753596,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -125,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2573401.png",
+          "player": "Tyler Higbee",
+          "line": 3.5,
+          "decimalOdds": 1.8,
+          "commenceTime": "2026-12-20T21:26:00.000Z",
+          "scope": "player",
+          "matchup": "DAL @ LAR",
+          "position": "TE",
+          "alternate": false,
+          "proposition": "Under 3.5 Total Receptions",
+          "team": "LAR",
+          "selection": "Under",
+          "eventId": "36416021",
+          "market": "Total Receptions",
+          "awayAbbr": "DAL",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 69,
+              "hits": 9,
+              "total": 13
+            },
+            "previous": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            }
+          },
+          "homeAbbr": "LAR",
+          "key": "36416021\u00a6Tyler Higbee\u00a6Total Receptions\u00a6Under\u00a63.5\u00a6Under 3.5 Total Receptions",
+          "confidence": 68.1,
+          "estimatedProbability": 0.681104,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -180,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
+          "player": "Jahmyr Gibbs",
+          "line": 0.5,
+          "decimalOdds": 1.555555555555556,
+          "commenceTime": "2026-12-21T01:21:00.000Z",
+          "scope": "player",
+          "matchup": "DET @ MIN",
+          "position": "RB",
+          "alternate": false,
+          "proposition": "Any Time Touchdown Scorer",
+          "team": "DET",
+          "selection": "Yes",
+          "eventId": "36416022",
+          "market": "Any Time Touchdown Scorer",
+          "awayAbbr": "DET",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 33,
+              "hits": 1,
+              "total": 3
+            },
+            "current": {
+              "pct": 92,
+              "hits": 11,
+              "total": 12
+            },
+            "previous": {
+              "pct": 59,
+              "hits": 10,
+              "total": 17
+            }
+          },
+          "homeAbbr": "MIN",
+          "key": "36416022\u00a6Jahmyr Gibbs\u00a6Any Time Touchdown Scorer\u00a6Yes\u00a60.5\u00a6Any Time Touchdown Scorer",
+          "confidence": 74.8,
+          "estimatedProbability": 0.748144,
+          "result": {
+            "status": "pending"
           }
         }
       ]
