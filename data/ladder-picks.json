@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T22:17:07.318112+00:00",
+  "updatedAt": "2026-12-20T00:46:18.181575+00:00",
   "picks": [
     {
       "day": 1,
@@ -16313,6 +16313,174 @@
       ]
     },
     {
+      "run": 24,
+      "day": 2,
+      "date": "2026-12-19",
+      "eventId": "36416014",
+      "matchup": "CHI @ BUF",
+      "slot": "game-36416014",
+      "slotLabel": "Standalone game",
+      "slotOrder": 1,
+      "createdAt": "2026-12-20T00:46:18.181575+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -101,
+      "decimalOdds": 1.986403,
+      "estimatedProbability": 0.665878,
+      "confidence": 87.3,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "odds": -650,
+          "position": "WR",
+          "player": "Rome Odunze",
+          "alternate": true,
+          "commenceTime": "2026-12-20T01:21:00.000Z",
+          "line": 14.5,
+          "homeAbbr": "BUF",
+          "selection": "Over",
+          "team": "CHI",
+          "awayAbbr": "CHI",
+          "eventId": "36416014",
+          "matchup": "CHI @ BUF",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431299.png",
+          "proposition": "Player to Record a 15+ Yard Reception",
+          "market": "Player to Record a 15+ Yard Reception",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 83,
+              "hits": 10,
+              "total": 12
+            }
+          },
+          "scope": "player",
+          "decimalOdds": 1.153846153846154,
+          "key": "36416014\u00a6Rome Odunze\u00a6Player to Record a 15+ Yard Reception\u00a6Over\u00a614.5\u00a6Player to Record a 15+ Yard Reception",
+          "confidence": 89.5,
+          "estimatedProbability": 0.895016,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -295,
+          "position": "TEAM",
+          "player": "",
+          "alternate": true,
+          "commenceTime": "2026-12-20T01:21:00.000Z",
+          "line": 8.5,
+          "teamName": "Chicago Bears",
+          "homeAbbr": "BUF",
+          "selection": "Cover",
+          "team": "CHI",
+          "awayAbbr": "CHI",
+          "eventId": "36416014",
+          "matchup": "CHI @ BUF",
+          "headshot": "",
+          "teamMarketType": "spread",
+          "proposition": "CHI +8.5 Alt Spread",
+          "market": "Alt Spread",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 12,
+              "total": 13,
+              "pct": 92.3
+            },
+            "previous": {
+              "hits": 15,
+              "total": 17,
+              "pct": 88.2
+            }
+          },
+          "scope": "team",
+          "decimalOdds": 1.338983050847458,
+          "key": "36416014\u00a6CHI\u00a6Alt Spread\u00a6Cover\u00a68.5\u00a6CHI +8.5 Alt Spread",
+          "confidence": 84.5,
+          "estimatedProbability": 0.845253,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -350,
+          "position": "RB",
+          "player": "D'Andre Swift",
+          "alternate": true,
+          "commenceTime": "2026-12-20T01:21:00.000Z",
+          "line": 29.5,
+          "homeAbbr": "BUF",
+          "selection": "Over",
+          "team": "CHI",
+          "awayAbbr": "CHI",
+          "eventId": "36416014",
+          "matchup": "CHI @ BUF",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png",
+          "proposition": "Over 29.5 Rushing Yards",
+          "market": "Rushing Yards",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 12,
+              "total": 12
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 15,
+              "total": 16
+            }
+          },
+          "scope": "player",
+          "decimalOdds": 1.285714285714286,
+          "key": "36416014\u00a6D'Andre Swift\u00a6Rushing Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Rushing Yards",
+          "confidence": 88.0,
+          "estimatedProbability": 0.880191,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
       "kind": "longshot",
       "date": "2026-12-19",
       "eventId": "36416009",
@@ -16569,6 +16737,257 @@
           "key": "36416009\u00a6Jaxon Smith-Njigba\u00a6Receiving Yards\u00a6Over\u00a679.5\u00a6Over 79.5 Receiving Yards",
           "confidence": 71.8,
           "estimatedProbability": 0.717711,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-19",
+      "eventId": "36416014",
+      "matchup": "CHI @ BUF",
+      "slot": "game-36416014",
+      "slotLabel": "Standalone game",
+      "slotOrder": 91,
+      "createdAt": "2026-12-20T00:46:18.181575+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1061,
+      "decimalOdds": 11.609463,
+      "estimatedProbability": 0.191771,
+      "confidence": 72.0,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "odds": -140,
+          "position": "TE",
+          "player": "Sam Roush",
+          "alternate": false,
+          "commenceTime": "2026-12-20T01:21:00.000Z",
+          "line": 2.5,
+          "homeAbbr": "BUF",
+          "selection": "Under",
+          "team": "CHI",
+          "awayAbbr": "CHI",
+          "eventId": "36416014",
+          "matchup": "CHI @ BUF",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685504.png",
+          "proposition": "Under 2.5 Total Receptions",
+          "market": "Total Receptions",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 92,
+              "hits": 12,
+              "total": 13
+            },
+            "previous": null
+          },
+          "scope": "player",
+          "decimalOdds": 1.714285714285714,
+          "key": "36416014\u00a6Sam Roush\u00a6Total Receptions\u00a6Under\u00a62.5\u00a6Under 2.5 Total Receptions",
+          "confidence": 71.5,
+          "estimatedProbability": 0.71535,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -188,
+          "position": "RB",
+          "player": "James Cook III",
+          "alternate": true,
+          "commenceTime": "2026-12-20T01:21:00.000Z",
+          "line": 79.5,
+          "homeAbbr": "BUF",
+          "selection": "Over",
+          "team": "BUF",
+          "awayAbbr": "CHI",
+          "eventId": "36416014",
+          "matchup": "CHI @ BUF",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379399.png",
+          "proposition": "Over 79.5 James Cook Rushing Yards",
+          "market": "James Cook Rushing Yards",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 77,
+              "hits": 10,
+              "total": 13
+            },
+            "previous": {
+              "pct": 65,
+              "hits": 11,
+              "total": 17
+            }
+          },
+          "scope": "player",
+          "decimalOdds": 1.531914893617021,
+          "key": "36416014\u00a6James Cook III\u00a6James Cook Rushing Yards\u00a6Over\u00a679.5\u00a6Over 79.5 James Cook Rushing Yards",
+          "confidence": 71.3,
+          "estimatedProbability": 0.7134,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -136,
+          "position": "TE",
+          "player": "Qadir Ismail",
+          "alternate": false,
+          "commenceTime": "2026-12-20T01:21:00.000Z",
+          "line": 0.5,
+          "homeAbbr": "BUF",
+          "selection": "Under",
+          "team": "CHI",
+          "awayAbbr": "CHI",
+          "eventId": "36416014",
+          "matchup": "CHI @ BUF",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379769.png",
+          "proposition": "Under 0.5 Total Receptions",
+          "market": "Total Receptions",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "previous": null
+          },
+          "scope": "player",
+          "decimalOdds": 1.735294117647059,
+          "key": "36416014\u00a6Qadir Ismail\u00a6Total Receptions\u00a6Under\u00a60.5\u00a6Under 0.5 Total Receptions",
+          "confidence": 77.0,
+          "estimatedProbability": 0.769809,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -122,
+          "position": "TEAM",
+          "player": "",
+          "alternate": true,
+          "commenceTime": "2026-12-20T01:21:00.000Z",
+          "line": 3.5,
+          "teamName": "Chicago Bears",
+          "homeAbbr": "BUF",
+          "selection": "Cover",
+          "team": "CHI",
+          "awayAbbr": "CHI",
+          "eventId": "36416014",
+          "matchup": "CHI @ BUF",
+          "headshot": "",
+          "teamMarketType": "spread",
+          "proposition": "CHI +3.5 Alt Spread",
+          "market": "Alt Spread",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 11,
+              "total": 13,
+              "pct": 84.6
+            },
+            "previous": {
+              "hits": 13,
+              "total": 17,
+              "pct": 76.5
+            }
+          },
+          "scope": "team",
+          "decimalOdds": 1.819672131147541,
+          "key": "36416014\u00a6CHI\u00a6Alt Spread\u00a6Cover\u00a63.5\u00a6CHI +3.5 Alt Spread",
+          "confidence": 73.6,
+          "estimatedProbability": 0.735616,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "odds": -250,
+          "position": "WR",
+          "player": "Zavion Thomas",
+          "alternate": false,
+          "commenceTime": "2026-12-20T01:21:00.000Z",
+          "line": 1.5,
+          "homeAbbr": "BUF",
+          "selection": "Under",
+          "team": "CHI",
+          "awayAbbr": "CHI",
+          "eventId": "36416014",
+          "matchup": "CHI @ BUF",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869748.png",
+          "proposition": "Under 1.5 Total Receptions",
+          "market": "Total Receptions",
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 77,
+              "hits": 10,
+              "total": 13
+            },
+            "previous": null
+          },
+          "scope": "player",
+          "decimalOdds": 1.4,
+          "key": "36416014\u00a6Zavion Thomas\u00a6Total Receptions\u00a6Under\u00a61.5\u00a6Under 1.5 Total Receptions",
+          "confidence": 66.4,
+          "estimatedProbability": 0.663586,
           "result": {
             "status": "pending"
           }
