@@ -6,13 +6,13 @@
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("nflTrackerTheme")||"night"}catch(_){document.documentElement.dataset.theme="night"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=nba-2"><link rel="stylesheet" href="model.css?v=model-parlay-2">
+<link rel="stylesheet" href="styles.css?v=comps-1"><link rel="stylesheet" href="model.css?v=model-parlay-2">
 </head>
 <body>
 <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
 <main class="shell model-shell">
 <header class="hero model-hero"><div><div class="eyebrow">NFL • TRACKER</div><h1>NFL Tracker</h1></div><div class="hero-meta"><div class="status-pill"><span class="status-dot"></span><span id="modelSeason">Loading model…</span></div><div class="updated" id="modelUpdated">Building analytical index…</div></div></header>
-<nav class="main-tabs model-nav" aria-label="NFL tracker sections"><a class="main-tab" href="index.html#stats">Player Stats</a><a class="main-tab" href="index.html#teams">Team Stats</a><a class="main-tab" href="index.html#odds">Odds</a><a class="main-tab active" href="model.html" aria-current="page">Model</a></nav>
+<nav class="main-tabs model-nav" aria-label="NFL tracker sections"><a class="main-tab" href="index.html#stats">Player Stats</a><a class="main-tab" href="index.html#teams">Team Stats</a><a class="main-tab" href="index.html#odds">Odds</a><a class="main-tab active" href="model.html" aria-current="page">Model</a><a class="main-tab" href="comps.html?sport=nfl">Comps</a></nav>
 <section class="model-layout">
 <aside class="model-controls">
 <div class="model-control-header"><div><span class="model-kicker">LIVE CRITERIA</span><h2>Build constraints</h2></div><div class="model-control-actions"><div class="preset-control"><button id="modelPresetButton" class="model-preset-button" type="button" aria-expanded="false"><span>Presets</span><span class="filter-caret">⌄</span></button><div id="modelPresetPopover" class="model-preset-popover" hidden><div class="preset-popover-title">Model presets</div><button type="button" class="preset-option" data-preset="even-ladder"><strong>Even Ladder</strong><span>~+100</span></button><button type="button" class="preset-option" data-preset="ten-x"><strong>+1000 Sharp</strong><span>3–5 legs</span></button><button type="button" class="preset-option" data-preset="high-confidence"><strong>High Confidence</strong><span>Conservative</span></button><button type="button" class="preset-option" data-preset="balanced-value"><strong>Balanced Value</strong><span>Value focused</span></button></div></div><button id="resetModel" class="model-reset" type="button">Reset</button></div></div>

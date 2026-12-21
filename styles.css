@@ -1474,3 +1474,9 @@ body:has(script[src^="nba.js"]) #statsView table{min-width:1730px}
 .nba-model-criteria select,.nba-model-criteria input{min-width:0}
 .nba-model-criteria .range-row output{min-width:44px;text-align:right}
 @media(max-width:760px){.nba-slip-grid{grid-template-columns:1fr}.nba-model-criteria{gap:12px}}
+
+/* Keep five tracker sections reachable on narrow screens. */
+@media(max-width:760px){
+  .main-tabs:has(a[href^="comps.html"]){max-width:100%;overflow-x:auto;scrollbar-width:thin}
+  .main-tabs:has(a[href^="comps.html"]) .main-tab{flex:0 0 auto;padding:9px 11px;font-size:.72rem;white-space:nowrap}
+}

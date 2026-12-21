@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#151922">
+  <title>Comps • Sports Tracker</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("nflTrackerTheme")||"night"}catch(_){document.documentElement.dataset.theme="night"};document.documentElement.dataset.sport=new URLSearchParams(location.search).get("sport")==="nba"?"nba":"nfl";</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=comps-1">
+  <link rel="stylesheet" href="comps.css?v=1">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell comps-shell">
+    <header class="hero">
+      <div><div class="eyebrow" id="compsEyebrow">NFL • TRACKER</div><h1 id="compsTitle">NFL Tracker</h1></div>
+      <div class="hero-meta"><div class="status-pill"><span class="status-dot"></span><span id="compsSeasonLabel">Loading season…</span></div><div class="updated" id="compsUpdated">Loading game logs…</div></div>
+    </header>
+    <nav class="main-tabs comps-nav" aria-label="Tracker sections">
+      <a class="main-tab" id="compsNavStats" href="index.html#stats">Player Stats</a>
+      <a class="main-tab" id="compsNavTeams" href="index.html#teams">Team Stats</a>
+      <a class="main-tab" id="compsNavOdds" href="index.html#odds">Odds</a>
+      <a class="main-tab" id="compsNavModel" href="model.html">Model</a>
+      <a class="main-tab active" id="compsNavSelf" href="comps.html?sport=nfl" aria-current="page">Comps</a>
+    </nav>
+    <section class="comps-modes" aria-label="Comparison modes" id="compsModes"></section>
+    <div class="comps-layout">
+      <aside class="comps-panel comps-controls">
+        <div class="comps-panel-head"><h2 id="compsModeTitle">YourWay</h2><button type="button" class="comps-quiet" id="compsReset">Reset</button></div>
+        <div id="compsBuilder"></div>
+        <div class="comps-control-section comps-history-controls">
+          <label class="comps-field">Season<select id="compsSeason" disabled></select></label>
+          <label class="comps-field">Sample<select id="compsSample"><option value="all">Full season</option><option value="5">Last 5</option><option value="10">Last 10</option><option value="20">Last 20</option></select></label>
+          <label class="comps-field comps-align" id="compsAlignWrap" hidden>Align games<select id="compsAlign"><option value="calendar">Same week / date</option><option value="sequence">Game sequence</option></select></label>
+          <p class="comps-note comps-align" id="compsAlignNote" hidden></p>
+        </div>
+      </aside>
+      <section class="comps-results" aria-label="Comparison results">
+        <div id="compsOverview" class="comps-overview"></div>
+        <article class="comps-panel comps-chart-panel">
+          <header class="comps-panel-head comps-chart-head"><div><h2 id="compsChartTitle">Game logs</h2><p id="compsChartSubtitle" class="comps-note"></p></div><div id="compsLegend" class="comps-legend"></div></header>
+          <div id="compsChart" class="comps-chart"><div class="comps-empty"><span class="spinner"></span>Loading player game logs…</div></div>
+          <div id="compsDetail" class="comps-detail" hidden></div>
+        </article>
+        <article class="comps-panel comps-table-panel" id="compsLogPanel" hidden>
+          <header class="comps-panel-head"><h2>Game log breakdown</h2><span id="compsLogCount" class="comps-note"></span></header>
+          <div class="comps-table-wrap"><table id="compsLogTable"><thead></thead><tbody></tbody></table></div>
+        </article>
+      </section>
+    </div>
+    <footer><span>Historical player statistics • ESPN</span><span>Completed games only</span></footer>
+  </main>
+  <script src="theme.js?v=comps-1"></script>
+  <script src="comps-core.js?v=1"></script>
+  <script src="comps.js?v=1"></script>
+</body>
+</html>

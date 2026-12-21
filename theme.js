@@ -67,14 +67,15 @@ function build(){
   (shell||document.body).appendChild(wrap);
   // League navigation is independent of the appearance menu and follows the
   // current Stats/Teams/Odds/Model view when switching sports.
-  const currentNBA=/\/nba(?:-model)?\.html$/i.test(location.pathname);
+  const onComps=/(?:^|\/)comps\.html$/i.test(location.pathname);
+  const currentNBA=onComps?new URLSearchParams(location.search).get("sport")==="nba":/\/nba(?:-model)?\.html$/i.test(location.pathname);
   const onModel=/(?:^|\/)(?:nba-)?model\.html$/i.test(location.pathname);
   const league=document.createElement("nav");
   league.className="league-switch";
   league.setAttribute("aria-label","Select sport");
   for(const [name,active,target] of [
-    ["NFL",!currentNBA,onModel?"model.html":"index.html"],
-    ["NBA",currentNBA,onModel?"nba-model.html":"nba.html"]
+    ["NFL",!currentNBA,onComps?"comps.html?sport=nfl":onModel?"model.html":"index.html"],
+    ["NBA",currentNBA,onComps?"comps.html?sport=nba":onModel?"nba-model.html":"nba.html"]
   ]){
     const a=document.createElement("a");
     a.textContent=name;
