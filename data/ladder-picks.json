@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T20:57:32.297076+00:00",
+  "updatedAt": "2026-12-23T23:07:57.222173+00:00",
   "picks": [
     {
       "day": 1,
@@ -16114,7 +16114,7 @@
       "confidence": 88.2,
       "selectionTier": "Relaxed history",
       "simulations": 30000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "hitRates": {
@@ -16213,7 +16213,9 @@
           "confidence": 84.7,
           "estimatedProbability": 0.846765,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-23T23:02:48.137041+00:00"
           }
         },
         {
@@ -16311,14 +16313,16 @@
           "confidence": 90.8,
           "estimatedProbability": 0.908304,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 48.0,
+            "gradedAt": "2026-12-23T23:02:48.131186+00:00"
           }
         }
       ]
     },
     {
-      "run": 24,
-      "day": 2,
+      "run": 25,
+      "day": 1,
       "date": "2026-12-19",
       "eventId": "36416014",
       "matchup": "CHI @ BUF",
@@ -16507,7 +16511,7 @@
       "confidence": 71.0,
       "selectionTier": "Best available",
       "simulations": 60000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "hitRates": {
@@ -16706,7 +16710,9 @@
           "confidence": 80.4,
           "estimatedProbability": 0.803851,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 48.0,
+            "gradedAt": "2026-12-23T23:02:48.131225+00:00"
           }
         },
         {
@@ -17023,7 +17029,7 @@
       ]
     },
     {
-      "run": 25,
+      "run": 26,
       "day": 1,
       "provisionalDay": true,
       "date": "2026-12-20",
@@ -17302,7 +17308,7 @@
       ]
     },
     {
-      "run": 25,
+      "run": 26,
       "day": 2,
       "provisionalDay": true,
       "date": "2026-12-20",
