@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T17:52:30.856917+00:00",
+  "updatedAt": "2026-12-24T23:01:45.620724+00:00",
   "picks": [
     {
       "day": 1,
@@ -17869,6 +17869,479 @@
             "status": "hit",
             "actual": 2.0,
             "gradedAt": "2026-12-21T09:03:52.193164+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 27,
+      "day": 1,
+      "date": "2026-12-24",
+      "eventId": "35610172",
+      "matchup": "HOU @ PHI",
+      "slot": "game-35610172",
+      "slotLabel": "Thursday Night Football",
+      "slotOrder": 1,
+      "createdAt": "2026-12-24T23:01:45.620724+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 100,
+      "decimalOdds": 2.002404,
+      "estimatedProbability": 0.594632,
+      "confidence": 87.9,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "matchup": "HOU @ PHI",
+          "eventId": "35610172",
+          "line": 9.5,
+          "commenceTime": "2026-12-25T01:15:00.000Z",
+          "team": "",
+          "headshot": "",
+          "player": "Marvin Harrison Jr.",
+          "selection": "Over",
+          "proposition": "Player to Record a 10+ Yard Reception",
+          "decimalOdds": 1.3125,
+          "scope": "player",
+          "homeAbbr": "PHI",
+          "market": "Player to Record a 10+ Yard Reception",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 82,
+              "hits": 9,
+              "total": 11
+            },
+            "previous": {
+              "pct": 92,
+              "hits": 11,
+              "total": 12
+            }
+          },
+          "odds": -320,
+          "alternate": true,
+          "position": "",
+          "awayAbbr": "HOU",
+          "key": "35610172\u00a6Marvin Harrison Jr.\u00a6Player to Record a 10+ Yard Reception\u00a6Over\u00a69.5\u00a6Player to Record a 10+ Yard Reception",
+          "confidence": 82.5,
+          "estimatedProbability": 0.824786,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "HOU @ PHI",
+          "eventId": "35610172",
+          "line": 149.5,
+          "commenceTime": "2026-12-25T01:15:00.000Z",
+          "team": "HOU",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432577.png",
+          "player": "C.J. Stroud",
+          "selection": "Over",
+          "proposition": "Over 149.5 Passing Yards",
+          "decimalOdds": 1.133333333333333,
+          "scope": "player",
+          "homeAbbr": "PHI",
+          "market": "Passing Yards",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 14,
+              "total": 14
+            },
+            "previous": {
+              "pct": 93,
+              "hits": 13,
+              "total": 14
+            }
+          },
+          "odds": -750,
+          "alternate": true,
+          "position": "QB",
+          "awayAbbr": "HOU",
+          "key": "35610172\u00a6C.J. Stroud\u00a6Passing Yards\u00a6Over\u00a6149.5\u00a6Over 149.5 Passing Yards",
+          "confidence": 91.2,
+          "estimatedProbability": 0.912272,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "HOU @ PHI",
+          "eventId": "35610172",
+          "line": 9.5,
+          "commenceTime": "2026-12-25T01:15:00.000Z",
+          "team": "HOU",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686422.png",
+          "player": "Xavier Hutchinson",
+          "selection": "Over",
+          "proposition": "Over 9.5 Receiving Yards",
+          "decimalOdds": 1.153846153846154,
+          "scope": "player",
+          "homeAbbr": "PHI",
+          "market": "Receiving Yards",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 14,
+              "total": 14
+            },
+            "previous": {
+              "pct": 76,
+              "hits": 13,
+              "total": 17
+            }
+          },
+          "odds": -650,
+          "alternate": true,
+          "position": "WR",
+          "awayAbbr": "HOU",
+          "key": "35610172\u00a6Xavier Hutchinson\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 88.7,
+          "estimatedProbability": 0.886884,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "HOU @ PHI",
+          "eventId": "35610172",
+          "line": 2.5,
+          "commenceTime": "2026-12-25T01:15:00.000Z",
+          "team": "HOU",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258173.png",
+          "player": "Nico Collins",
+          "selection": "Over",
+          "proposition": "Over 2.5 Receptions",
+          "decimalOdds": 1.166666666666667,
+          "scope": "player",
+          "homeAbbr": "PHI",
+          "market": "Receptions",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 92,
+              "hits": 11,
+              "total": 12
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 15,
+              "total": 15
+            }
+          },
+          "odds": -600,
+          "alternate": true,
+          "position": "WR",
+          "awayAbbr": "HOU",
+          "key": "35610172\u00a6Nico Collins\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 89.1,
+          "estimatedProbability": 0.891078,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-24",
+      "eventId": "35610172",
+      "matchup": "HOU @ PHI",
+      "slot": "game-35610172",
+      "slotLabel": "Thursday Night Football",
+      "slotOrder": 91,
+      "createdAt": "2026-12-24T23:01:45.620724+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1033,
+      "decimalOdds": 11.329103,
+      "estimatedProbability": 0.180285,
+      "confidence": 71.4,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "matchup": "HOU @ PHI",
+          "eventId": "35610172",
+          "line": 24.5,
+          "commenceTime": "2026-12-25T01:15:00.000Z",
+          "team": "",
+          "headshot": "",
+          "player": "Marvin Harrison Jr.",
+          "selection": "Over",
+          "proposition": "Over 24.5 Receiving Yards",
+          "decimalOdds": 1.735294117647059,
+          "scope": "player",
+          "homeAbbr": "PHI",
+          "market": "Receiving Yards",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 60,
+              "hits": 6,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 64,
+              "hits": 7,
+              "total": 11
+            },
+            "previous": {
+              "pct": 83,
+              "hits": 10,
+              "total": 12
+            }
+          },
+          "odds": -136,
+          "alternate": true,
+          "position": "",
+          "awayAbbr": "HOU",
+          "key": "35610172\u00a6Marvin Harrison Jr.\u00a6Receiving Yards\u00a6Over\u00a624.5\u00a6Over 24.5 Receiving Yards",
+          "confidence": 66.2,
+          "estimatedProbability": 0.662093,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "HOU @ PHI",
+          "eventId": "35610172",
+          "line": 216.5,
+          "commenceTime": "2026-12-25T01:15:00.000Z",
+          "team": "HOU",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432577.png",
+          "player": "C.J. Stroud",
+          "selection": "Over",
+          "proposition": "Over 216.5 Passing Yards",
+          "decimalOdds": 1.87719298245614,
+          "scope": "player",
+          "homeAbbr": "PHI",
+          "market": "Passing Yards",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 71,
+              "hits": 10,
+              "total": 14
+            },
+            "previous": {
+              "pct": 50,
+              "hits": 7,
+              "total": 14
+            }
+          },
+          "odds": -114,
+          "alternate": false,
+          "position": "QB",
+          "awayAbbr": "HOU",
+          "key": "35610172\u00a6C.J. Stroud\u00a6Passing Yards\u00a6Over\u00a6216.5\u00a6Over 216.5 Passing Yards",
+          "confidence": 60.8,
+          "estimatedProbability": 0.607985,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "HOU @ PHI",
+          "eventId": "35610172",
+          "line": 24.5,
+          "commenceTime": "2026-12-25T01:15:00.000Z",
+          "team": "HOU",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258173.png",
+          "player": "Nico Collins",
+          "selection": "Over",
+          "proposition": "Over 24.5 Receiving Yards",
+          "decimalOdds": 1.166666666666667,
+          "scope": "player",
+          "homeAbbr": "PHI",
+          "market": "Receiving Yards",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 83,
+              "hits": 10,
+              "total": 12
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 15,
+              "total": 15
+            }
+          },
+          "odds": -600,
+          "alternate": true,
+          "position": "WR",
+          "awayAbbr": "HOU",
+          "key": "35610172\u00a6Nico Collins\u00a6Receiving Yards\u00a6Over\u00a624.5\u00a6Over 24.5 Receiving Yards",
+          "confidence": 83.8,
+          "estimatedProbability": 0.838215,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "HOU @ PHI",
+          "eventId": "35610172",
+          "line": 8.5,
+          "commenceTime": "2026-12-25T01:15:00.000Z",
+          "team": "PHI",
+          "teamName": "Philadelphia Eagles",
+          "headshot": "",
+          "player": "",
+          "selection": "Cover",
+          "proposition": "PHI +8.5 Alt Spread",
+          "decimalOdds": 1.684931506849315,
+          "scope": "team",
+          "homeAbbr": "PHI",
+          "teamMarketType": "spread",
+          "market": "Alt Spread",
+          "hitRates": {
+            "l5": {
+              "hits": 4,
+              "total": 5,
+              "pct": 80.0
+            },
+            "l10": {
+              "hits": 6,
+              "total": 10,
+              "pct": 60.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 9,
+              "total": 14,
+              "pct": 64.3
+            },
+            "previous": {
+              "hits": 15,
+              "total": 17,
+              "pct": 88.2
+            }
+          },
+          "odds": -146,
+          "alternate": true,
+          "position": "TEAM",
+          "awayAbbr": "HOU",
+          "key": "35610172\u00a6PHI\u00a6Alt Spread\u00a6Cover\u00a68.5\u00a6PHI +8.5 Alt Spread",
+          "confidence": 71.6,
+          "estimatedProbability": 0.715929,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "HOU @ PHI",
+          "eventId": "35610172",
+          "line": 2.5,
+          "commenceTime": "2026-12-25T01:15:00.000Z",
+          "team": "HOU",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4366031.png",
+          "player": "Tank Dell",
+          "selection": "Over",
+          "proposition": "Over 2.5 Receptions",
+          "decimalOdds": 1.769230769230769,
+          "scope": "player",
+          "homeAbbr": "PHI",
+          "market": "Receptions",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 88,
+              "hits": 7,
+              "total": 8
+            },
+            "h2h": null,
+            "current": {
+              "pct": 88,
+              "hits": 7,
+              "total": 8
+            },
+            "previous": null
+          },
+          "odds": -130,
+          "alternate": true,
+          "position": "WR",
+          "awayAbbr": "HOU",
+          "key": "35610172\u00a6Tank Dell\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 74.6,
+          "estimatedProbability": 0.746316,
+          "result": {
+            "status": "pending"
           }
         }
       ]
