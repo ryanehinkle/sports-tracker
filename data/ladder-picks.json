@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T10:41:55.520227+00:00",
+  "updatedAt": "2026-12-25T17:53:15.842651+00:00",
   "picks": [
     {
       "day": 1,
@@ -18356,6 +18356,521 @@
           "key": "35610172\u00a6Tank Dell\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
           "confidence": 74.6,
           "estimatedProbability": 0.746316,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 28,
+      "day": 1,
+      "date": "2026-12-25",
+      "eventId": "35610173",
+      "matchup": "GB @ CHI",
+      "slot": "game-35610173",
+      "slotLabel": "Standalone game",
+      "slotOrder": 1,
+      "createdAt": "2026-12-25T17:53:15.842651+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -101,
+      "decimalOdds": 1.990609,
+      "estimatedProbability": 0.593767,
+      "confidence": 87.8,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "scope": "player",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431299.png",
+          "team": "CHI",
+          "selection": "Over",
+          "position": "WR",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 100,
+              "hits": 14,
+              "total": 14
+            },
+            "previous": {
+              "pct": 83,
+              "hits": 10,
+              "total": 12
+            }
+          },
+          "odds": -470,
+          "player": "Rome Odunze",
+          "homeAbbr": "CHI",
+          "decimalOdds": 1.212765957446809,
+          "proposition": "Over 29.5 Receiving Yards",
+          "matchup": "GB @ CHI",
+          "line": 29.5,
+          "market": "Receiving Yards",
+          "awayAbbr": "GB",
+          "commenceTime": "2026-12-25T18:01:00.000Z",
+          "eventId": "35610173",
+          "key": "35610173\u00a6Rome Odunze\u00a6Receiving Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Receiving Yards",
+          "confidence": 88.4,
+          "estimatedProbability": 0.884356,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png",
+          "team": "CHI",
+          "selection": "Over",
+          "position": "RB",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 15,
+              "total": 16
+            }
+          },
+          "odds": -600,
+          "player": "D'Andre Swift",
+          "homeAbbr": "CHI",
+          "decimalOdds": 1.166666666666667,
+          "proposition": "Over 24.5 Rushing Yards",
+          "matchup": "GB @ CHI",
+          "line": 24.5,
+          "market": "Rushing Yards",
+          "awayAbbr": "GB",
+          "commenceTime": "2026-12-25T18:01:00.000Z",
+          "eventId": "35610173",
+          "key": "35610173\u00a6D'Andre Swift\u00a6Rushing Yards\u00a6Over\u00a624.5\u00a6Over 24.5 Rushing Yards",
+          "confidence": 90.7,
+          "estimatedProbability": 0.907207,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "team",
+          "headshot": "",
+          "team": "CHI",
+          "selection": "Cover",
+          "position": "TEAM",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": {
+              "hits": 1,
+              "total": 3,
+              "pct": 33.3
+            },
+            "current": {
+              "hits": 13,
+              "total": 14,
+              "pct": 92.9
+            },
+            "previous": {
+              "hits": 14,
+              "total": 17,
+              "pct": 82.4
+            }
+          },
+          "odds": -500,
+          "player": "",
+          "homeAbbr": "CHI",
+          "decimalOdds": 1.2,
+          "proposition": "CHI +6.5 Alt Spread",
+          "matchup": "GB @ CHI",
+          "line": 6.5,
+          "teamName": "Chicago Bears",
+          "teamMarketType": "spread",
+          "market": "Alt Spread",
+          "awayAbbr": "GB",
+          "commenceTime": "2026-12-25T18:01:00.000Z",
+          "eventId": "35610173",
+          "key": "35610173\u00a6CHI\u00a6Alt Spread\u00a6Cover\u00a66.5\u00a6CHI +6.5 Alt Spread",
+          "confidence": 84.3,
+          "estimatedProbability": 0.843251,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
+          "team": "CHI",
+          "selection": "Over",
+          "position": "QB",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 15,
+              "total": 17
+            }
+          },
+          "odds": -580,
+          "player": "Caleb Williams",
+          "homeAbbr": "CHI",
+          "decimalOdds": 1.172413793103448,
+          "proposition": "Over 174.5 Passing Yards",
+          "matchup": "GB @ CHI",
+          "line": 174.5,
+          "market": "Passing Yards",
+          "awayAbbr": "GB",
+          "commenceTime": "2026-12-25T18:01:00.000Z",
+          "eventId": "35610173",
+          "key": "35610173\u00a6Caleb Williams\u00a6Passing Yards\u00a6Over\u00a6174.5\u00a6Over 174.5 Passing Yards",
+          "confidence": 87.8,
+          "estimatedProbability": 0.877658,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-25",
+      "eventId": "35610173",
+      "matchup": "GB @ CHI",
+      "slot": "game-35610173",
+      "slotLabel": "Standalone game",
+      "slotOrder": 91,
+      "createdAt": "2026-12-25T17:53:15.842651+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1139,
+      "decimalOdds": 12.391947,
+      "estimatedProbability": 0.173406,
+      "confidence": 70.9,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "scope": "player",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3054212.png",
+          "team": "GB",
+          "selection": "Under",
+          "position": "TE",
+          "alternate": false,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 50,
+              "hits": 1,
+              "total": 2
+            },
+            "current": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            },
+            "previous": {
+              "pct": 53,
+              "hits": 9,
+              "total": 17
+            }
+          },
+          "odds": -113,
+          "player": "Jonnu Smith",
+          "homeAbbr": "CHI",
+          "decimalOdds": 1.884955752212389,
+          "proposition": "Under 16.5 Receiving Yards",
+          "matchup": "GB @ CHI",
+          "line": 16.5,
+          "market": "Receiving Yards",
+          "awayAbbr": "GB",
+          "commenceTime": "2026-12-25T18:01:00.000Z",
+          "eventId": "35610173",
+          "key": "35610173\u00a6Jonnu Smith\u00a6Receiving Yards\u00a6Under\u00a616.5\u00a6Under 16.5 Receiving Yards",
+          "confidence": 68.8,
+          "estimatedProbability": 0.688379,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4723086.png",
+          "team": "CHI",
+          "selection": "Over",
+          "position": "TE",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 67,
+              "hits": 2,
+              "total": 3
+            },
+            "current": {
+              "pct": 64,
+              "hits": 7,
+              "total": 11
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 12,
+              "total": 16
+            }
+          },
+          "odds": -140,
+          "player": "Colston Loveland",
+          "homeAbbr": "CHI",
+          "decimalOdds": 1.714285714285714,
+          "proposition": "Over 24.5 Receiving Yards",
+          "matchup": "GB @ CHI",
+          "line": 24.5,
+          "market": "Receiving Yards",
+          "awayAbbr": "GB",
+          "commenceTime": "2026-12-25T18:01:00.000Z",
+          "eventId": "35610173",
+          "key": "35610173\u00a6Colston Loveland\u00a6Receiving Yards\u00a6Over\u00a624.5\u00a6Over 24.5 Receiving Yards",
+          "confidence": 66.9,
+          "estimatedProbability": 0.668688,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4047365.png",
+          "team": "GB",
+          "selection": "Under",
+          "position": "RB",
+          "alternate": false,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 67,
+              "hits": 4,
+              "total": 6
+            },
+            "previous": {
+              "pct": 67,
+              "hits": 10,
+              "total": 15
+            }
+          },
+          "odds": -113,
+          "player": "Josh Jacobs",
+          "homeAbbr": "CHI",
+          "decimalOdds": 1.884955752212389,
+          "proposition": "Under 17.5 Receiving Yards",
+          "matchup": "GB @ CHI",
+          "line": 17.5,
+          "market": "Receiving Yards",
+          "awayAbbr": "GB",
+          "commenceTime": "2026-12-25T18:01:00.000Z",
+          "eventId": "35610173",
+          "key": "35610173\u00a6Josh Jacobs\u00a6Receiving Yards\u00a6Under\u00a617.5\u00a6Under 17.5 Receiving Yards",
+          "confidence": 64.2,
+          "estimatedProbability": 0.641554,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
+          "team": "CHI",
+          "selection": "Over",
+          "position": "QB",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 15,
+              "total": 17
+            }
+          },
+          "odds": -580,
+          "player": "Caleb Williams",
+          "homeAbbr": "CHI",
+          "decimalOdds": 1.172413793103448,
+          "proposition": "Over 174.5 Passing Yards",
+          "matchup": "GB @ CHI",
+          "line": 174.5,
+          "market": "Passing Yards",
+          "awayAbbr": "GB",
+          "commenceTime": "2026-12-25T18:01:00.000Z",
+          "eventId": "35610173",
+          "key": "35610173\u00a6Caleb Williams\u00a6Passing Yards\u00a6Over\u00a6174.5\u00a6Over 174.5 Passing Yards",
+          "confidence": 87.8,
+          "estimatedProbability": 0.877658,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "team",
+          "headshot": "",
+          "team": "GB",
+          "selection": "Cover",
+          "position": "TEAM",
+          "alternate": true,
+          "hitRates": {
+            "l5": {
+              "hits": 3,
+              "total": 5,
+              "pct": 60.0
+            },
+            "l10": {
+              "hits": 8,
+              "total": 10,
+              "pct": 80.0
+            },
+            "h2h": {
+              "hits": 2,
+              "total": 3,
+              "pct": 66.7
+            },
+            "current": {
+              "hits": 10,
+              "total": 14,
+              "pct": 71.4
+            },
+            "previous": {
+              "hits": 13,
+              "total": 17,
+              "pct": 76.5
+            }
+          },
+          "odds": -136,
+          "player": "",
+          "homeAbbr": "CHI",
+          "decimalOdds": 1.735294117647059,
+          "proposition": "GB +4.5 Alt Spread",
+          "matchup": "GB @ CHI",
+          "line": 4.5,
+          "teamName": "Green Bay Packers",
+          "teamMarketType": "spread",
+          "market": "Alt Spread",
+          "awayAbbr": "GB",
+          "commenceTime": "2026-12-25T18:01:00.000Z",
+          "eventId": "35610173",
+          "key": "35610173\u00a6GB\u00a6Alt Spread\u00a6Cover\u00a64.5\u00a6GB +4.5 Alt Spread",
+          "confidence": 66.9,
+          "estimatedProbability": 0.669044,
           "result": {
             "status": "pending"
           }
