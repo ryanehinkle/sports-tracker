@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:54:29.326522+00:00",
+  "updatedAt": "2026-12-25T23:04:27.858804+00:00",
   "picks": [
     {
       "day": 1,
@@ -18767,6 +18767,186 @@
       ]
     },
     {
+      "run": 28,
+      "day": 3,
+      "date": "2026-12-25",
+      "eventId": "35610175",
+      "matchup": "LAR @ SEA",
+      "slot": "game-35610175",
+      "slotLabel": "Standalone game",
+      "slotOrder": 1,
+      "createdAt": "2026-12-25T23:04:27.858804+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -101,
+      "decimalOdds": 1.993846,
+      "estimatedProbability": 0.657188,
+      "confidence": 87.0,
+      "selectionTier": "Relaxed history",
+      "simulations": 60000,
+      "status": "pending",
+      "legs": [
+        {
+          "scope": "team",
+          "teamMarketType": "spread",
+          "decimalOdds": 1.2,
+          "selection": "Cover",
+          "odds": -500,
+          "line": 13.5,
+          "awayAbbr": "LAR",
+          "headshot": "",
+          "teamName": "Los Angeles Rams",
+          "market": "Alt Spread",
+          "eventId": "35610175",
+          "alternate": true,
+          "commenceTime": "2026-12-26T01:15:00.000Z",
+          "proposition": "LAR +13.5 Alt Spread",
+          "homeAbbr": "SEA",
+          "matchup": "LAR @ SEA",
+          "player": "",
+          "team": "LAR",
+          "hitRates": {
+            "l5": {
+              "hits": 4,
+              "total": 5,
+              "pct": 80.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": {
+              "hits": 2,
+              "total": 2,
+              "pct": 100.0
+            },
+            "current": {
+              "hits": 12,
+              "total": 14,
+              "pct": 85.7
+            },
+            "previous": {
+              "hits": 17,
+              "total": 17,
+              "pct": 100.0
+            }
+          },
+          "position": "TEAM",
+          "key": "35610175\u00a6LAR\u00a6Alt Spread\u00a6Cover\u00a613.5\u00a6LAR +13.5 Alt Spread",
+          "confidence": 88.1,
+          "estimatedProbability": 0.881487,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "decimalOdds": 1.384615384615385,
+          "selection": "Over",
+          "odds": -260,
+          "line": 9.5,
+          "awayAbbr": "LAR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4576297.png",
+          "market": "Receiving Yards",
+          "eventId": "35610175",
+          "alternate": true,
+          "commenceTime": "2026-12-26T01:15:00.000Z",
+          "proposition": "Over 9.5 Receiving Yards",
+          "homeAbbr": "SEA",
+          "matchup": "LAR @ SEA",
+          "player": "AJ Barner",
+          "team": "SEA",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 86,
+              "hits": 12,
+              "total": 14
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "position": "TE",
+          "key": "35610175\u00a6AJ Barner\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 82.3,
+          "estimatedProbability": 0.822602,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "decimalOdds": 1.2,
+          "selection": "Over",
+          "odds": -500,
+          "line": 9.5,
+          "awayAbbr": "LAR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
+          "market": "Rushing Yards",
+          "eventId": "35610175",
+          "alternate": true,
+          "commenceTime": "2026-12-26T01:15:00.000Z",
+          "proposition": "Over 9.5 Rushing Yards",
+          "homeAbbr": "SEA",
+          "matchup": "LAR @ SEA",
+          "player": "Kyren Williams",
+          "team": "LAR",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 100,
+              "hits": 14,
+              "total": 14
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 17,
+              "total": 17
+            }
+          },
+          "position": "RB",
+          "key": "35610175\u00a6Kyren Williams\u00a6Rushing Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Rushing Yards",
+          "confidence": 90.6,
+          "estimatedProbability": 0.906324,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
       "kind": "longshot",
       "date": "2026-12-25",
       "eventId": "35610173",
@@ -19302,6 +19482,337 @@
           "key": "35610174\u00a6Jonah Coleman\u00a6Any Time Touchdown Scorer\u00a6Yes\u00a60.5\u00a6Any Time Touchdown Scorer",
           "confidence": 67.4,
           "estimatedProbability": 0.673539,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-25",
+      "eventId": "35610175",
+      "matchup": "LAR @ SEA",
+      "slot": "game-35610175",
+      "slotLabel": "Standalone game",
+      "slotOrder": 91,
+      "createdAt": "2026-12-25T23:04:27.858804+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1026,
+      "decimalOdds": 11.260249,
+      "estimatedProbability": 0.181694,
+      "confidence": 75.6,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "scope": "player",
+          "decimalOdds": 1.833333333333333,
+          "selection": "Under",
+          "odds": -120,
+          "line": 0.5,
+          "awayAbbr": "LAR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/12483.png",
+          "market": "Rushing Yards",
+          "eventId": "35610175",
+          "alternate": false,
+          "commenceTime": "2026-12-26T01:15:00.000Z",
+          "proposition": "Under 0.5 Rushing Yards",
+          "homeAbbr": "SEA",
+          "matchup": "LAR @ SEA",
+          "player": "Matthew Stafford",
+          "team": "LAR",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 50,
+              "hits": 1,
+              "total": 2
+            },
+            "current": {
+              "pct": 71,
+              "hits": 10,
+              "total": 14
+            },
+            "previous": {
+              "pct": 65,
+              "hits": 11,
+              "total": 17
+            }
+          },
+          "position": "QB",
+          "key": "35610175\u00a6Matthew Stafford\u00a6Rushing Yards\u00a6Under\u00a60.5\u00a6Under 0.5 Rushing Yards",
+          "confidence": 64.9,
+          "estimatedProbability": 0.649366,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "decimalOdds": 1.125,
+          "selection": "Over",
+          "odds": -800,
+          "line": 24.5,
+          "awayAbbr": "LAR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4887558.png",
+          "market": "Rushing Yards",
+          "eventId": "35610175",
+          "alternate": true,
+          "commenceTime": "2026-12-26T01:15:00.000Z",
+          "proposition": "Over 24.5 Rushing Yards",
+          "homeAbbr": "SEA",
+          "matchup": "LAR @ SEA",
+          "player": "Emanuel Wilson",
+          "team": "SEA",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 73,
+              "hits": 8,
+              "total": 11
+            },
+            "previous": {
+              "pct": 41,
+              "hits": 7,
+              "total": 17
+            }
+          },
+          "position": "RB",
+          "key": "35610175\u00a6Emanuel Wilson\u00a6Rushing Yards\u00a6Over\u00a624.5\u00a6Over 24.5 Rushing Yards",
+          "confidence": 76.1,
+          "estimatedProbability": 0.760624,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "decimalOdds": 1.172413793103448,
+          "selection": "Over",
+          "odds": -580,
+          "line": 4.5,
+          "awayAbbr": "LAR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
+          "market": "Receptions",
+          "eventId": "35610175",
+          "alternate": true,
+          "commenceTime": "2026-12-26T01:15:00.000Z",
+          "proposition": "Over 4.5 Receptions",
+          "homeAbbr": "SEA",
+          "matchup": "LAR @ SEA",
+          "player": "Jaxon Smith-Njigba",
+          "team": "SEA",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 93,
+              "hits": 13,
+              "total": 14
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 15,
+              "total": 17
+            }
+          },
+          "position": "WR",
+          "key": "35610175\u00a6Jaxon Smith-Njigba\u00a6Receptions\u00a6Over\u00a64.5\u00a6Over 4.5 Receptions",
+          "confidence": 85.2,
+          "estimatedProbability": 0.851567,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "decimalOdds": 1.384615384615385,
+          "selection": "Over",
+          "odds": -260,
+          "line": 9.5,
+          "awayAbbr": "LAR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4576297.png",
+          "market": "Receiving Yards",
+          "eventId": "35610175",
+          "alternate": true,
+          "commenceTime": "2026-12-26T01:15:00.000Z",
+          "proposition": "Over 9.5 Receiving Yards",
+          "homeAbbr": "SEA",
+          "matchup": "LAR @ SEA",
+          "player": "AJ Barner",
+          "team": "SEA",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 86,
+              "hits": 12,
+              "total": 14
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "position": "TE",
+          "key": "35610175\u00a6AJ Barner\u00a6Receiving Yards\u00a6Over\u00a69.5\u00a6Over 9.5 Receiving Yards",
+          "confidence": 82.3,
+          "estimatedProbability": 0.822602,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "player",
+          "decimalOdds": 1.769230769230769,
+          "selection": "Over",
+          "odds": -130,
+          "line": 19.5,
+          "awayAbbr": "LAR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
+          "market": "Rushing Yards",
+          "eventId": "35610175",
+          "alternate": true,
+          "commenceTime": "2026-12-26T01:15:00.000Z",
+          "proposition": "Over 19.5 Rushing Yards",
+          "homeAbbr": "SEA",
+          "matchup": "LAR @ SEA",
+          "player": "Kyren Williams",
+          "team": "LAR",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            },
+            "current": {
+              "pct": 93,
+              "hits": 13,
+              "total": 14
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 17,
+              "total": 17
+            }
+          },
+          "position": "RB",
+          "key": "35610175\u00a6Kyren Williams\u00a6Rushing Yards\u00a6Over\u00a619.5\u00a6Over 19.5 Rushing Yards",
+          "confidence": 76.8,
+          "estimatedProbability": 0.767889,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "scope": "team",
+          "teamMarketType": "spread",
+          "decimalOdds": 1.900900900900901,
+          "selection": "Cover",
+          "odds": -111,
+          "line": 3.5,
+          "awayAbbr": "LAR",
+          "headshot": "",
+          "teamName": "Los Angeles Rams",
+          "market": "Alt Spread",
+          "eventId": "35610175",
+          "alternate": true,
+          "commenceTime": "2026-12-26T01:15:00.000Z",
+          "proposition": "LAR +3.5 Alt Spread",
+          "homeAbbr": "SEA",
+          "matchup": "LAR @ SEA",
+          "player": "",
+          "team": "LAR",
+          "hitRates": {
+            "l5": {
+              "hits": 3,
+              "total": 5,
+              "pct": 60.0
+            },
+            "l10": {
+              "hits": 8,
+              "total": 10,
+              "pct": 80.0
+            },
+            "h2h": {
+              "hits": 2,
+              "total": 2,
+              "pct": 100.0
+            },
+            "current": {
+              "hits": 10,
+              "total": 14,
+              "pct": 71.4
+            },
+            "previous": {
+              "hits": 16,
+              "total": 17,
+              "pct": 94.1
+            }
+          },
+          "position": "TEAM",
+          "key": "35610175\u00a6LAR\u00a6Alt Spread\u00a6Cover\u00a63.5\u00a6LAR +3.5 Alt Spread",
+          "confidence": 68.4,
+          "estimatedProbability": 0.68387,
           "result": {
             "status": "pending"
           }
