@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T16:33:17.343440+00:00",
+  "updatedAt": "2026-12-26T21:04:08.684717+00:00",
   "picks": [
     {
       "day": 1,
@@ -19865,6 +19865,437 @@
             "status": "miss",
             "actual": -7.0,
             "gradedAt": "2026-12-26T10:03:44.610958+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 29,
+      "day": 3,
+      "date": "2026-12-26",
+      "eventId": "36441766",
+      "matchup": "CIN @ IND",
+      "slot": "game-36441766",
+      "slotLabel": "Standalone game",
+      "slotOrder": 1,
+      "createdAt": "2026-12-26T21:04:08.684717+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 102,
+      "decimalOdds": 2.021978,
+      "estimatedProbability": 0.620253,
+      "confidence": 85.4,
+      "selectionTier": "Relaxed history",
+      "simulations": 60000,
+      "status": "pending",
+      "legs": [
+        {
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429084.png",
+          "homeAbbr": "IND",
+          "commenceTime": "2026-12-26T21:30:00.000Z",
+          "line": 1.5,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 88,
+              "hits": 7,
+              "total": 8
+            },
+            "h2h": null,
+            "current": {
+              "pct": 83,
+              "hits": 5,
+              "total": 6
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            }
+          },
+          "eventId": "36441766",
+          "alternate": false,
+          "scope": "player",
+          "proposition": "Under 1.5 Anthony Richardson - Passing TDs",
+          "player": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND",
+          "market": "Anthony Richardson - Passing TDs",
+          "awayAbbr": "CIN",
+          "decimalOdds": 1.384615384615385,
+          "selection": "Under",
+          "odds": -260,
+          "matchup": "CIN @ IND",
+          "key": "36441766\u00a6Anthony Richardson Sr.\u00a6Anthony Richardson - Passing TDs\u00a6Under\u00a61.5\u00a6Under 1.5 Anthony Richardson - Passing TDs",
+          "confidence": 80.3,
+          "estimatedProbability": 0.803205,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "teamName": "Indianapolis Colts",
+          "headshot": "",
+          "homeAbbr": "IND",
+          "commenceTime": "2026-12-26T21:30:00.000Z",
+          "line": 17.5,
+          "hitRates": {
+            "l5": {
+              "hits": 4,
+              "total": 5,
+              "pct": 80.0
+            },
+            "l10": {
+              "hits": 8,
+              "total": 10,
+              "pct": 80.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 11,
+              "total": 14,
+              "pct": 78.6
+            },
+            "previous": {
+              "hits": 16,
+              "total": 17,
+              "pct": 94.1
+            }
+          },
+          "eventId": "36441766",
+          "teamMarketType": "spread",
+          "alternate": true,
+          "scope": "team",
+          "proposition": "IND +17.5 Alt Spread",
+          "player": "",
+          "position": "TEAM",
+          "team": "IND",
+          "market": "Alt Spread",
+          "awayAbbr": "CIN",
+          "decimalOdds": 1.277777777777778,
+          "selection": "Cover",
+          "odds": -360,
+          "matchup": "CIN @ IND",
+          "key": "36441766\u00a6IND\u00a6Alt Spread\u00a6Cover\u00a617.5\u00a6IND +17.5 Alt Spread",
+          "confidence": 85.5,
+          "estimatedProbability": 0.854522,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242335.png",
+          "homeAbbr": "IND",
+          "commenceTime": "2026-12-26T21:30:00.000Z",
+          "line": 1.5,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 93,
+              "hits": 13,
+              "total": 14
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 16,
+              "total": 17
+            }
+          },
+          "eventId": "36441766",
+          "alternate": true,
+          "scope": "player",
+          "proposition": "Over 1.5 Receptions",
+          "player": "Jonathan Taylor",
+          "position": "RB",
+          "team": "IND",
+          "market": "Receptions",
+          "awayAbbr": "CIN",
+          "decimalOdds": 1.142857142857143,
+          "selection": "Over",
+          "odds": -700,
+          "matchup": "CIN @ IND",
+          "key": "36441766\u00a6Jonathan Taylor\u00a6Receptions\u00a6Over\u00a61.5\u00a6Over 1.5 Receptions",
+          "confidence": 90.4,
+          "estimatedProbability": 0.903689,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-26",
+      "eventId": "36441766",
+      "matchup": "CIN @ IND",
+      "slot": "game-36441766",
+      "slotLabel": "Standalone game",
+      "slotOrder": 91,
+      "createdAt": "2026-12-26T21:04:08.684717+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1001,
+      "decimalOdds": 11.010752,
+      "estimatedProbability": 0.198264,
+      "confidence": 73.0,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429084.png",
+          "homeAbbr": "IND",
+          "commenceTime": "2026-12-26T21:30:00.000Z",
+          "line": 198.5,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 88,
+              "hits": 7,
+              "total": 8
+            },
+            "h2h": null,
+            "current": {
+              "pct": 83,
+              "hits": 5,
+              "total": 6
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            }
+          },
+          "eventId": "36441766",
+          "alternate": false,
+          "scope": "player",
+          "proposition": "Under 198.5 Anthony Richardson - Passing Yards",
+          "player": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND",
+          "market": "Anthony Richardson - Passing Yards",
+          "awayAbbr": "CIN",
+          "decimalOdds": 1.884955752212389,
+          "selection": "Under",
+          "odds": -113,
+          "matchup": "CIN @ IND",
+          "key": "36441766\u00a6Anthony Richardson Sr.\u00a6Anthony Richardson - Passing Yards\u00a6Under\u00a6198.5\u00a6Under 198.5 Anthony Richardson - Passing Yards",
+          "confidence": 72.4,
+          "estimatedProbability": 0.723857,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "teamName": "Indianapolis Colts",
+          "headshot": "",
+          "homeAbbr": "IND",
+          "commenceTime": "2026-12-26T21:30:00.000Z",
+          "line": 19.5,
+          "hitRates": {
+            "l5": {
+              "hits": 4,
+              "total": 5,
+              "pct": 80.0
+            },
+            "l10": {
+              "hits": 8,
+              "total": 10,
+              "pct": 80.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 12,
+              "total": 14,
+              "pct": 85.7
+            },
+            "previous": {
+              "hits": 16,
+              "total": 17,
+              "pct": 94.1
+            }
+          },
+          "eventId": "36441766",
+          "teamMarketType": "spread",
+          "alternate": true,
+          "scope": "team",
+          "proposition": "IND +19.5 Alt Spread",
+          "player": "",
+          "position": "TEAM",
+          "team": "IND",
+          "market": "Alt Spread",
+          "awayAbbr": "CIN",
+          "decimalOdds": 1.217391304347826,
+          "selection": "Cover",
+          "odds": -460,
+          "matchup": "CIN @ IND",
+          "key": "36441766\u00a6IND\u00a6Alt Spread\u00a6Cover\u00a619.5\u00a6IND +19.5 Alt Spread",
+          "confidence": 86.2,
+          "estimatedProbability": 0.862417,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242335.png",
+          "homeAbbr": "IND",
+          "commenceTime": "2026-12-26T21:30:00.000Z",
+          "line": 14.5,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 79,
+              "hits": 11,
+              "total": 14
+            },
+            "previous": {
+              "pct": 59,
+              "hits": 10,
+              "total": 17
+            }
+          },
+          "eventId": "36441766",
+          "alternate": true,
+          "scope": "player",
+          "proposition": "Over 14.5 Receiving Yards",
+          "player": "Jonathan Taylor",
+          "position": "RB",
+          "team": "IND",
+          "market": "Receiving Yards",
+          "awayAbbr": "CIN",
+          "decimalOdds": 1.344827586206897,
+          "selection": "Over",
+          "odds": -290,
+          "matchup": "CIN @ IND",
+          "key": "36441766\u00a6Jonathan Taylor\u00a6Receiving Yards\u00a6Over\u00a614.5\u00a6Over 14.5 Receiving Yards",
+          "confidence": 75.5,
+          "estimatedProbability": 0.755099,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429684.png",
+          "homeAbbr": "IND",
+          "commenceTime": "2026-12-26T21:30:00.000Z",
+          "line": 2.5,
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 91,
+              "hits": 10,
+              "total": 11
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 11,
+              "total": 11
+            }
+          },
+          "eventId": "36441766",
+          "alternate": false,
+          "scope": "player",
+          "proposition": "Under 2.5 Total Receptions",
+          "player": "Anthony Gould",
+          "position": "WR",
+          "team": "IND",
+          "market": "Total Receptions",
+          "awayAbbr": "CIN",
+          "decimalOdds": 1.892857142857143,
+          "selection": "Under",
+          "odds": -112,
+          "matchup": "CIN @ IND",
+          "key": "36441766\u00a6Anthony Gould\u00a6Total Receptions\u00a6Under\u00a62.5\u00a6Under 2.5 Total Receptions",
+          "confidence": 73.7,
+          "estimatedProbability": 0.736755,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4368003.png",
+          "homeAbbr": "IND",
+          "commenceTime": "2026-12-26T21:30:00.000Z",
+          "line": 10.5,
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 60,
+              "hits": 6,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 67,
+              "hits": 4,
+              "total": 6
+            },
+            "previous": {
+              "pct": 65,
+              "hits": 11,
+              "total": 17
+            }
+          },
+          "eventId": "36441766",
+          "alternate": false,
+          "scope": "player",
+          "proposition": "Over 10.5 Receiving Yards",
+          "player": "Andrei Iosivas",
+          "position": "WR",
+          "team": "CIN",
+          "market": "Receiving Yards",
+          "awayAbbr": "CIN",
+          "decimalOdds": 1.884955752212389,
+          "selection": "Over",
+          "odds": -113,
+          "matchup": "CIN @ IND",
+          "key": "36441766\u00a6Andrei Iosivas\u00a6Receiving Yards\u00a6Over\u00a610.5\u00a6Over 10.5 Receiving Yards",
+          "confidence": 57.1,
+          "estimatedProbability": 0.570884,
+          "result": {
+            "status": "pending"
           }
         }
       ]
