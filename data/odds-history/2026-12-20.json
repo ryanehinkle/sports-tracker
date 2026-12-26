@@ -6894,7 +6894,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-26T10:03:44.140710+00:00"
           }
         },
         {
@@ -80262,7 +80264,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-26T10:03:44.153179+00:00"
           }
         },
         {
@@ -89005,7 +89009,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-26T10:03:44.154967+00:00"
           }
         },
         {
@@ -97844,7 +97850,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-26T10:03:44.156294+00:00"
           }
         },
         {
@@ -102792,7 +102800,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-26T10:03:44.156860+00:00"
           }
         },
         {
@@ -151620,7 +151630,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-26T10:03:44.166472+00:00"
           }
         },
         {
@@ -167328,7 +167340,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 2.0,
+            "gradedAt": "2026-12-26T10:03:44.168385+00:00"
           }
         },
         {
@@ -168573,7 +168587,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-26T10:03:44.168596+00:00"
           }
         },
         {
@@ -401695,5 +401711,5 @@
       "snapshotKind": "last-pregame"
     }
   ],
-  "updatedAt": "2026-12-25T08:51:18.832713+00:00"
+  "updatedAt": "2026-12-26T10:03:44.209372+00:00"
 }
