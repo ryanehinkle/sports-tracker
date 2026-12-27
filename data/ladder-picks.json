@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:47:56.067782+00:00",
+  "updatedAt": "2026-12-27T19:56:56.342477+00:00",
   "picks": [
     {
       "day": 1,
@@ -20831,6 +20831,807 @@
             "status": "hit",
             "actual": 7.0,
             "gradedAt": "2026-12-27T07:19:40.247082+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 31,
+      "day": 2,
+      "provisionalDay": true,
+      "date": "2026-12-27",
+      "slot": "mid",
+      "slotLabel": "Mid-afternoon slate",
+      "slotOrder": 2,
+      "createdAt": "2026-12-27T19:56:56.342477+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 100,
+      "decimalOdds": 2.003048,
+      "estimatedProbability": 0.503646,
+      "confidence": 89.2,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "player": "Brock Purdy",
+          "awayAbbr": "SF",
+          "position": "QB",
+          "selection": "Over",
+          "line": 0.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 89,
+              "hits": 8,
+              "total": 9
+            }
+          },
+          "commenceTime": "2026-12-27T21:25:00.000Z",
+          "eventId": "36441772",
+          "decimalOdds": 1.125,
+          "team": "SF",
+          "market": "Passing TDs",
+          "matchup": "SF @ KC",
+          "proposition": "Over 0.5 Passing TDs",
+          "homeAbbr": "KC",
+          "alternate": true,
+          "odds": -800,
+          "scope": "player",
+          "key": "36441772\u00a6Brock Purdy\u00a6Passing TDs\u00a6Over\u00a60.5\u00a6Over 0.5 Passing TDs",
+          "confidence": 90.8,
+          "estimatedProbability": 0.907926,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "",
+          "teamMarketType": "spread",
+          "awayAbbr": "SF",
+          "position": "TEAM",
+          "selection": "Cover",
+          "line": 10.5,
+          "headshot": "",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 13,
+              "total": 14,
+              "pct": 92.9
+            },
+            "previous": {
+              "hits": 16,
+              "total": 17,
+              "pct": 94.1
+            }
+          },
+          "commenceTime": "2026-12-27T21:25:00.000Z",
+          "eventId": "36441772",
+          "decimalOdds": 1.2,
+          "team": "KC",
+          "market": "Alt Spread",
+          "matchup": "SF @ KC",
+          "proposition": "KC +10.5 Alt Spread",
+          "homeAbbr": "KC",
+          "alternate": true,
+          "teamName": "Kansas City Chiefs",
+          "odds": -500,
+          "scope": "team",
+          "key": "36441772\u00a6KC\u00a6Alt Spread\u00a6Cover\u00a610.5\u00a6KC +10.5 Alt Spread",
+          "confidence": 87.1,
+          "estimatedProbability": 0.871279,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Rashee Rice",
+          "awayAbbr": "SF",
+          "position": "WR",
+          "selection": "Over",
+          "line": 1.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428331.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 92,
+              "hits": 11,
+              "total": 12
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 8,
+              "total": 8
+            }
+          },
+          "commenceTime": "2026-12-27T21:25:00.000Z",
+          "eventId": "36441772",
+          "decimalOdds": 1.090909090909091,
+          "team": "KC",
+          "market": "Receptions",
+          "matchup": "SF @ KC",
+          "proposition": "Over 1.5 Receptions",
+          "homeAbbr": "KC",
+          "alternate": true,
+          "odds": -1100,
+          "scope": "player",
+          "key": "36441772\u00a6Rashee Rice\u00a6Receptions\u00a6Over\u00a61.5\u00a6Over 1.5 Receptions",
+          "confidence": 90.8,
+          "estimatedProbability": 0.907957,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Travis Kelce",
+          "awayAbbr": "SF",
+          "position": "TE",
+          "selection": "Over",
+          "line": 2.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 79,
+              "hits": 11,
+              "total": 14
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "commenceTime": "2026-12-27T21:25:00.000Z",
+          "eventId": "36441772",
+          "decimalOdds": 1.090909090909091,
+          "team": "KC",
+          "market": "Receptions",
+          "matchup": "SF @ KC",
+          "proposition": "Over 2.5 Receptions",
+          "homeAbbr": "KC",
+          "alternate": true,
+          "odds": -1100,
+          "scope": "player",
+          "key": "36441772\u00a6Travis Kelce\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 87.5,
+          "estimatedProbability": 0.875267,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Christian McCaffrey",
+          "awayAbbr": "SF",
+          "position": "RB",
+          "selection": "Over",
+          "line": 29.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 93,
+              "hits": 13,
+              "total": 14
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 15,
+              "total": 17
+            }
+          },
+          "commenceTime": "2026-12-27T21:25:00.000Z",
+          "eventId": "36441772",
+          "decimalOdds": 1.090909090909091,
+          "team": "SF",
+          "market": "Rushing Yards",
+          "matchup": "SF @ KC",
+          "proposition": "Over 29.5 Rushing Yards",
+          "homeAbbr": "KC",
+          "alternate": true,
+          "odds": -1100,
+          "scope": "player",
+          "key": "36441772\u00a6Christian McCaffrey\u00a6Rushing Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Rushing Yards",
+          "confidence": 91.0,
+          "estimatedProbability": 0.909586,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Noah Gray",
+          "awayAbbr": "SF",
+          "position": "TE",
+          "selection": "Over",
+          "line": 0.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240472.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 93,
+              "hits": 13,
+              "total": 14
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 12,
+              "total": 16
+            }
+          },
+          "commenceTime": "2026-12-27T21:25:00.000Z",
+          "eventId": "36441772",
+          "decimalOdds": 1.142857142857143,
+          "team": "KC",
+          "market": "Receptions",
+          "matchup": "SF @ KC",
+          "proposition": "Over 0.5 Receptions",
+          "homeAbbr": "KC",
+          "alternate": true,
+          "odds": -700,
+          "scope": "player",
+          "key": "36441772\u00a6Noah Gray\u00a6Receptions\u00a6Over\u00a60.5\u00a6Over 0.5 Receptions",
+          "confidence": 88.1,
+          "estimatedProbability": 0.880781,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "run": 31,
+      "day": 3,
+      "provisionalDay": true,
+      "date": "2026-12-27",
+      "slot": "snf",
+      "slotLabel": "Sunday Night Football",
+      "slotOrder": 3,
+      "createdAt": "2026-12-27T19:56:56.342477+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": -102,
+      "decimalOdds": 1.982517,
+      "estimatedProbability": 0.658361,
+      "confidence": 87.0,
+      "selectionTier": "Relaxed history",
+      "simulations": 60000,
+      "status": "pending",
+      "legs": [
+        {
+          "player": "",
+          "teamMarketType": "spread",
+          "awayAbbr": "JAX",
+          "position": "TEAM",
+          "selection": "Cover",
+          "line": 13.5,
+          "headshot": "",
+          "hitRates": {
+            "l5": {
+              "hits": 4,
+              "total": 5,
+              "pct": 80.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 13,
+              "total": 14,
+              "pct": 92.9
+            },
+            "previous": {
+              "hits": 12,
+              "total": 17,
+              "pct": 70.6
+            }
+          },
+          "commenceTime": "2026-12-28T01:20:00.000Z",
+          "eventId": "36441774",
+          "decimalOdds": 1.227272727272727,
+          "team": "DAL",
+          "market": "Alt Spread",
+          "matchup": "JAX @ DAL",
+          "proposition": "DAL +13.5 Alt Spread",
+          "homeAbbr": "DAL",
+          "alternate": true,
+          "teamName": "Dallas Cowboys",
+          "odds": -440,
+          "scope": "team",
+          "key": "36441774\u00a6DAL\u00a6Alt Spread\u00a6Cover\u00a613.5\u00a6DAL +13.5 Alt Spread",
+          "confidence": 85.4,
+          "estimatedProbability": 0.854324,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Javonte Williams",
+          "awayAbbr": "JAX",
+          "position": "RB",
+          "selection": "Over",
+          "line": 29.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 14,
+              "total": 14
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 15,
+              "total": 16
+            }
+          },
+          "commenceTime": "2026-12-28T01:20:00.000Z",
+          "eventId": "36441774",
+          "decimalOdds": 1.153846153846154,
+          "team": "DAL",
+          "market": "Rushing Yards",
+          "matchup": "JAX @ DAL",
+          "proposition": "Over 29.5 Rushing Yards",
+          "homeAbbr": "DAL",
+          "alternate": true,
+          "odds": -650,
+          "scope": "player",
+          "key": "36441774\u00a6Javonte Williams\u00a6Rushing Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Rushing Yards",
+          "confidence": 90.7,
+          "estimatedProbability": 0.907091,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Chris Rodriguez Jr.",
+          "awayAbbr": "JAX",
+          "position": "RB",
+          "selection": "Over",
+          "line": 4.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362619.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            }
+          },
+          "commenceTime": "2026-12-28T01:20:00.000Z",
+          "eventId": "36441774",
+          "decimalOdds": 1.4,
+          "team": "JAX",
+          "market": "Rushing Yards",
+          "matchup": "JAX @ DAL",
+          "proposition": "Over 4.5 Rushing Yards",
+          "homeAbbr": "DAL",
+          "alternate": true,
+          "odds": -250,
+          "scope": "player",
+          "key": "36441774\u00a6Chris Rodriguez Jr.\u00a6Rushing Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Rushing Yards",
+          "confidence": 85.0,
+          "estimatedProbability": 0.849553,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-27",
+      "slot": "all-sunday",
+      "slotLabel": "Full Sunday slate",
+      "slotOrder": 99,
+      "createdAt": "2026-12-27T19:56:56.342477+00:00",
+      "target": "Sunday Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1018,
+      "decimalOdds": 11.181215,
+      "estimatedProbability": 0.247607,
+      "confidence": 79.5,
+      "selectionTier": "Best available +1000",
+      "simulations": 120000,
+      "status": "pending",
+      "legs": [
+        {
+          "player": "Brock Purdy",
+          "awayAbbr": "SF",
+          "position": "QB",
+          "selection": "Over",
+          "line": 0.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 89,
+              "hits": 8,
+              "total": 9
+            }
+          },
+          "commenceTime": "2026-12-27T21:25:00.000Z",
+          "eventId": "36441772",
+          "decimalOdds": 1.125,
+          "team": "SF",
+          "market": "Passing TDs",
+          "matchup": "SF @ KC",
+          "proposition": "Over 0.5 Passing TDs",
+          "homeAbbr": "KC",
+          "alternate": true,
+          "odds": -800,
+          "scope": "player",
+          "key": "36441772\u00a6Brock Purdy\u00a6Passing TDs\u00a6Over\u00a60.5\u00a6Over 0.5 Passing TDs",
+          "confidence": 90.8,
+          "estimatedProbability": 0.907926,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Chris Rodriguez Jr.",
+          "awayAbbr": "JAX",
+          "position": "RB",
+          "selection": "Over",
+          "line": 4.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362619.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 100,
+              "hits": 13,
+              "total": 13
+            },
+            "previous": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            }
+          },
+          "commenceTime": "2026-12-28T01:20:00.000Z",
+          "eventId": "36441774",
+          "decimalOdds": 1.4,
+          "team": "JAX",
+          "market": "Rushing Yards",
+          "matchup": "JAX @ DAL",
+          "proposition": "Over 4.5 Rushing Yards",
+          "homeAbbr": "DAL",
+          "alternate": true,
+          "odds": -250,
+          "scope": "player",
+          "key": "36441774\u00a6Chris Rodriguez Jr.\u00a6Rushing Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Rushing Yards",
+          "confidence": 85.0,
+          "estimatedProbability": 0.849553,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Noah Gray",
+          "awayAbbr": "SF",
+          "position": "TE",
+          "selection": "Over",
+          "line": 4.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240472.png",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 93,
+              "hits": 13,
+              "total": 14
+            },
+            "previous": {
+              "pct": 50,
+              "hits": 8,
+              "total": 16
+            }
+          },
+          "commenceTime": "2026-12-27T21:25:00.000Z",
+          "eventId": "36441772",
+          "decimalOdds": 1.25,
+          "team": "KC",
+          "market": "Receiving Yards",
+          "matchup": "SF @ KC",
+          "proposition": "Over 4.5 Receiving Yards",
+          "homeAbbr": "KC",
+          "alternate": true,
+          "odds": -400,
+          "scope": "player",
+          "key": "36441772\u00a6Noah Gray\u00a6Receiving Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Receiving Yards",
+          "confidence": 82.4,
+          "estimatedProbability": 0.824454,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Elic Ayomanor",
+          "awayAbbr": "TEN",
+          "position": "WR",
+          "selection": "Under",
+          "line": 4.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4883647.png",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 86,
+              "hits": 12,
+              "total": 14
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 16,
+              "total": 16
+            }
+          },
+          "commenceTime": "2026-12-27T21:05:00.000Z",
+          "eventId": "36441771",
+          "decimalOdds": 1.714285714285714,
+          "team": "TEN",
+          "market": "Total Receptions",
+          "matchup": "TEN @ LV",
+          "proposition": "Under 4.5 Total Receptions",
+          "homeAbbr": "LV",
+          "alternate": false,
+          "odds": -140,
+          "scope": "player",
+          "key": "36441771\u00a6Elic Ayomanor\u00a6Total Receptions\u00a6Under\u00a64.5\u00a6Under 4.5 Total Receptions",
+          "confidence": 74.1,
+          "estimatedProbability": 0.741486,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Xavier Restrepo",
+          "awayAbbr": "TEN",
+          "position": "WR",
+          "selection": "Under",
+          "line": 52.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431353.png",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 89,
+              "hits": 8,
+              "total": 9
+            },
+            "h2h": null,
+            "current": {
+              "pct": 86,
+              "hits": 6,
+              "total": 7
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            }
+          },
+          "commenceTime": "2026-12-27T21:05:00.000Z",
+          "eventId": "36441771",
+          "decimalOdds": 1.884955752212389,
+          "team": "TEN",
+          "market": "Receiving Yards",
+          "matchup": "TEN @ LV",
+          "proposition": "Under 52.5 Receiving Yards",
+          "homeAbbr": "LV",
+          "alternate": false,
+          "odds": -113,
+          "scope": "player",
+          "key": "36441771\u00a6Xavier Restrepo\u00a6Receiving Yards\u00a6Under\u00a652.5\u00a6Under 52.5 Receiving Yards",
+          "confidence": 72.8,
+          "estimatedProbability": 0.728378,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Gunnar Helm",
+          "awayAbbr": "TEN",
+          "position": "TE",
+          "selection": "Under",
+          "line": 4.5,
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686728.png",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 86,
+              "hits": 12,
+              "total": 14
+            },
+            "previous": {
+              "pct": 88,
+              "hits": 14,
+              "total": 16
+            }
+          },
+          "commenceTime": "2026-12-27T21:05:00.000Z",
+          "eventId": "36441771",
+          "decimalOdds": 1.757575757575758,
+          "team": "TEN",
+          "market": "Total Receptions",
+          "matchup": "TEN @ LV",
+          "proposition": "Under 4.5 Total Receptions",
+          "homeAbbr": "LV",
+          "alternate": false,
+          "odds": -132,
+          "scope": "player",
+          "key": "36441771\u00a6Gunnar Helm\u00a6Total Receptions\u00a6Under\u00a64.5\u00a6Under 4.5 Total Receptions",
+          "confidence": 72.1,
+          "estimatedProbability": 0.720933,
+          "result": {
+            "status": "pending"
           }
         }
       ]
