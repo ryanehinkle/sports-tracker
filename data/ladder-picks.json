@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:58:10.145322+00:00",
+  "updatedAt": "2026-12-27T07:22:49.148746+00:00",
   "picks": [
     {
       "day": 1,
@@ -20061,7 +20061,7 @@
       "confidence": 89.3,
       "selectionTier": "Exact Even Ladder",
       "simulations": 30000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "player": "",
@@ -20114,7 +20114,9 @@
           "confidence": 85.8,
           "estimatedProbability": 0.858414,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 7.0,
+            "gradedAt": "2026-12-27T07:19:40.247097+00:00"
           }
         },
         {
@@ -20166,7 +20168,9 @@
           "confidence": 91.6,
           "estimatedProbability": 0.916431,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 71.0,
+            "gradedAt": "2026-12-27T07:19:40.232273+00:00"
           }
         },
         {
@@ -20214,7 +20218,9 @@
           "confidence": 89.1,
           "estimatedProbability": 0.890883,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-12-27T07:19:40.244558+00:00"
           }
         },
         {
@@ -20266,7 +20272,9 @@
           "confidence": 90.8,
           "estimatedProbability": 0.907671,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 52.0,
+            "gradedAt": "2026-12-27T07:19:40.239719+00:00"
           }
         }
       ]
@@ -20559,7 +20567,7 @@
       "confidence": 72.3,
       "selectionTier": "Best available",
       "simulations": 90000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "player": "Aaron Jones Sr.",
@@ -20610,7 +20618,9 @@
           "confidence": 72.9,
           "estimatedProbability": 0.728636,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 71.0,
+            "gradedAt": "2026-12-27T07:19:40.232365+00:00"
           }
         },
         {
@@ -20658,7 +20668,9 @@
           "confidence": 82.0,
           "estimatedProbability": 0.819818,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 7.0,
+            "gradedAt": "2026-12-27T07:19:40.244277+00:00"
           }
         },
         {
@@ -20710,7 +20722,9 @@
           "confidence": 62.3,
           "estimatedProbability": 0.622766,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 142.0,
+            "gradedAt": "2026-12-27T07:19:40.236075+00:00"
           }
         },
         {
@@ -20758,7 +20772,9 @@
           "confidence": 60.2,
           "estimatedProbability": 0.602432,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-12-27T07:19:40.234156+00:00"
           }
         },
         {
@@ -20812,7 +20828,9 @@
           "confidence": 83.9,
           "estimatedProbability": 0.839283,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 7.0,
+            "gradedAt": "2026-12-27T07:19:40.247082+00:00"
           }
         }
       ]
