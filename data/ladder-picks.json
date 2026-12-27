@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:31:58.970575+00:00",
+  "updatedAt": "2026-12-27T00:58:10.145322+00:00",
   "picks": [
     {
       "day": 1,
@@ -19887,7 +19887,7 @@
       "confidence": 85.4,
       "selectionTier": "Relaxed history",
       "simulations": 60000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429084.png",
@@ -19934,7 +19934,9 @@
           "confidence": 80.3,
           "estimatedProbability": 0.803205,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-12-27T00:53:52.392615+00:00"
           }
         },
         {
@@ -19984,7 +19986,9 @@
           "confidence": 85.5,
           "estimatedProbability": 0.854522,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": -18.0,
+            "gradedAt": "2026-12-27T00:53:52.406653+00:00"
           }
         },
         {
@@ -20032,14 +20036,16 @@
           "confidence": 90.4,
           "estimatedProbability": 0.903689,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 1.0,
+            "gradedAt": "2026-12-27T00:53:52.400389+00:00"
           }
         }
       ]
     },
     {
-      "run": 29,
-      "day": 4,
+      "run": 30,
+      "day": 1,
       "date": "2026-12-26",
       "eventId": "36441767",
       "matchup": "WSH @ MIN",
@@ -20329,7 +20335,9 @@
           "confidence": 72.4,
           "estimatedProbability": 0.723857,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 203.0,
+            "gradedAt": "2026-12-27T00:53:52.392669+00:00"
           }
         },
         {
@@ -20379,7 +20387,9 @@
           "confidence": 86.2,
           "estimatedProbability": 0.862417,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -18.0,
+            "gradedAt": "2026-12-27T00:53:52.406671+00:00"
           }
         },
         {
@@ -20427,7 +20437,9 @@
           "confidence": 75.5,
           "estimatedProbability": 0.755099,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-12-27T00:53:52.400126+00:00"
           }
         },
         {
@@ -20475,7 +20487,9 @@
           "confidence": 73.7,
           "estimatedProbability": 0.736755,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 5.0,
+            "gradedAt": "2026-12-27T00:53:52.392551+00:00"
           }
         },
         {
