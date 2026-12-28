@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:34:18.792742+00:00",
+  "updatedAt": "2026-12-28T06:41:34.851022+00:00",
   "picks": [
     {
       "day": 1,
@@ -20852,7 +20852,7 @@
       "confidence": 89.2,
       "selectionTier": "Exact Even Ladder",
       "simulations": 30000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "player": "Brock Purdy",
@@ -20899,7 +20899,9 @@
           "confidence": 90.8,
           "estimatedProbability": 0.907926,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-28T06:41:36.038010+00:00"
           }
         },
         {
@@ -20949,7 +20951,9 @@
           "confidence": 87.1,
           "estimatedProbability": 0.871279,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 11.0,
+            "gradedAt": "2026-12-28T06:41:36.038060+00:00"
           }
         },
         {
@@ -20997,7 +21001,9 @@
           "confidence": 90.8,
           "estimatedProbability": 0.907957,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 8.0,
+            "gradedAt": "2026-12-28T06:41:36.038103+00:00"
           }
         },
         {
@@ -21045,7 +21051,9 @@
           "confidence": 87.5,
           "estimatedProbability": 0.875267,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 6.0,
+            "gradedAt": "2026-12-28T06:41:36.038149+00:00"
           }
         },
         {
@@ -21093,7 +21101,9 @@
           "confidence": 91.0,
           "estimatedProbability": 0.909586,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 20.0,
+            "gradedAt": "2026-12-28T06:41:36.038199+00:00"
           }
         },
         {
@@ -21141,14 +21151,16 @@
           "confidence": 88.1,
           "estimatedProbability": 0.880781,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-12-28T06:41:36.038239+00:00"
           }
         }
       ]
     },
     {
-      "run": 31,
-      "day": 2,
+      "run": 32,
+      "day": 1,
       "provisionalDay": true,
       "date": "2026-12-27",
       "slot": "snf",
@@ -21163,7 +21175,7 @@
       "confidence": 87.0,
       "selectionTier": "Relaxed history",
       "simulations": 60000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "player": "",
@@ -21212,7 +21224,9 @@
           "confidence": 85.4,
           "estimatedProbability": 0.854324,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": -6.0,
+            "gradedAt": "2026-12-28T06:41:36.038270+00:00"
           }
         },
         {
@@ -21260,7 +21274,9 @@
           "confidence": 90.7,
           "estimatedProbability": 0.907091,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 42.0,
+            "gradedAt": "2026-12-28T06:41:36.038319+00:00"
           }
         },
         {
@@ -21312,7 +21328,9 @@
           "confidence": 85.0,
           "estimatedProbability": 0.849553,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-12-28T06:41:36.038364+00:00"
           }
         }
       ]
@@ -21332,7 +21350,7 @@
       "confidence": 79.5,
       "selectionTier": "Best available +1000",
       "simulations": 120000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "player": "Brock Purdy",
@@ -21379,7 +21397,9 @@
           "confidence": 90.8,
           "estimatedProbability": 0.907926,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-28T06:41:36.038393+00:00"
           }
         },
         {
@@ -21431,7 +21451,9 @@
           "confidence": 85.0,
           "estimatedProbability": 0.849553,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 3.0,
+            "gradedAt": "2026-12-28T06:41:36.038418+00:00"
           }
         },
         {
@@ -21479,7 +21501,9 @@
           "confidence": 82.4,
           "estimatedProbability": 0.824454,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 6.0,
+            "gradedAt": "2026-12-28T06:41:36.038443+00:00"
           }
         },
         {
@@ -21531,7 +21555,9 @@
           "confidence": 74.1,
           "estimatedProbability": 0.741486,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 3.0,
+            "gradedAt": "2026-12-28T06:38:19.121950+00:00"
           }
         },
         {
@@ -21579,7 +21605,9 @@
           "confidence": 72.8,
           "estimatedProbability": 0.728378,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 30.0,
+            "gradedAt": "2026-12-28T06:41:36.038474+00:00"
           }
         },
         {
@@ -21631,7 +21659,9 @@
           "confidence": 72.1,
           "estimatedProbability": 0.720933,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2026-12-28T06:38:19.123454+00:00"
           }
         }
       ]
