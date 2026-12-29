@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:58:57.363339+00:00",
+  "updatedAt": "2026-12-29T00:47:30.496231+00:00",
   "picks": [
     {
       "day": 1,
@@ -21662,6 +21662,445 @@
             "status": "hit",
             "actual": 1.0,
             "gradedAt": "2026-12-28T06:38:19.123454+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 33,
+      "day": 1,
+      "date": "2026-12-28",
+      "eventId": "36441776",
+      "matchup": "NYG @ DET",
+      "slot": "game-36441776",
+      "slotLabel": "Monday Night Football",
+      "slotOrder": 1,
+      "createdAt": "2026-12-29T00:47:30.496231+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 101,
+      "decimalOdds": 2.013494,
+      "estimatedProbability": 0.597822,
+      "confidence": 84.3,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "matchup": "NYG @ DET",
+          "market": "Receptions",
+          "homeAbbr": "DET",
+          "team": "DET",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
+          "proposition": "Over 2.5 Receptions",
+          "alternate": true,
+          "odds": -440,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            },
+            "previous": {
+              "pct": 76,
+              "hits": 13,
+              "total": 17
+            }
+          },
+          "decimalOdds": 1.227272727272727,
+          "eventId": "36441776",
+          "line": 2.5,
+          "selection": "Over",
+          "awayAbbr": "NYG",
+          "scope": "player",
+          "commenceTime": "2026-12-29T01:15:00.000Z",
+          "player": "Jahmyr Gibbs",
+          "position": "RB",
+          "key": "36441776\u00a6Jahmyr Gibbs\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 83.0,
+          "estimatedProbability": 0.829666,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "NYG @ DET",
+          "market": "Receptions",
+          "homeAbbr": "DET",
+          "team": "NYG",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696981.png",
+          "proposition": "Over 0.5 Receptions",
+          "alternate": true,
+          "odds": -400,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 83,
+              "hits": 10,
+              "total": 12
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 8,
+              "total": 8
+            }
+          },
+          "decimalOdds": 1.25,
+          "eventId": "36441776",
+          "line": 0.5,
+          "selection": "Over",
+          "awayAbbr": "NYG",
+          "scope": "player",
+          "commenceTime": "2026-12-29T01:15:00.000Z",
+          "player": "Cam Skattebo",
+          "position": "RB",
+          "key": "36441776\u00a6Cam Skattebo\u00a6Receptions\u00a6Over\u00a60.5\u00a6Over 0.5 Receptions",
+          "confidence": 86.1,
+          "estimatedProbability": 0.861154,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "NYG @ DET",
+          "market": "Receptions",
+          "homeAbbr": "DET",
+          "team": "DET",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430027.png",
+          "proposition": "Over 2.5 Receptions",
+          "alternate": true,
+          "odds": -320,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 86,
+              "hits": 12,
+              "total": 14
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 9,
+              "total": 9
+            }
+          },
+          "decimalOdds": 1.3125,
+          "eventId": "36441776",
+          "line": 2.5,
+          "selection": "Over",
+          "awayAbbr": "NYG",
+          "scope": "player",
+          "commenceTime": "2026-12-29T01:15:00.000Z",
+          "player": "Sam LaPorta",
+          "position": "TE",
+          "key": "36441776\u00a6Sam LaPorta\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 83.7,
+          "estimatedProbability": 0.836735,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-28",
+      "eventId": "36441776",
+      "matchup": "NYG @ DET",
+      "slot": "game-36441776",
+      "slotLabel": "Monday Night Football",
+      "slotOrder": 91,
+      "createdAt": "2026-12-29T00:47:30.496231+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1045,
+      "decimalOdds": 11.454003,
+      "estimatedProbability": 0.180259,
+      "confidence": 71.8,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "matchup": "NYG @ DET",
+          "market": "J.J McCarthy - Passing Yards",
+          "homeAbbr": "DET",
+          "team": "NYG",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433970.png",
+          "proposition": "Under 224.5 J.J McCarthy - Passing Yards",
+          "alternate": false,
+          "odds": -113,
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 50,
+              "hits": 5,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 50,
+              "hits": 5,
+              "total": 10
+            },
+            "previous": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            }
+          },
+          "decimalOdds": 1.884955752212389,
+          "eventId": "36441776",
+          "line": 224.5,
+          "selection": "Under",
+          "awayAbbr": "NYG",
+          "scope": "player",
+          "commenceTime": "2026-12-29T01:15:00.000Z",
+          "player": "J.J. McCarthy",
+          "position": "QB",
+          "key": "36441776\u00a6J.J. McCarthy\u00a6J.J McCarthy - Passing Yards\u00a6Under\u00a6224.5\u00a6Under 224.5 J.J McCarthy - Passing Yards",
+          "confidence": 59.0,
+          "estimatedProbability": 0.589823,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "NYG @ DET",
+          "market": "Receptions",
+          "homeAbbr": "DET",
+          "team": "DET",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430027.png",
+          "proposition": "Over 2.5 Receptions",
+          "alternate": true,
+          "odds": -320,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 86,
+              "hits": 12,
+              "total": 14
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 9,
+              "total": 9
+            }
+          },
+          "decimalOdds": 1.3125,
+          "eventId": "36441776",
+          "line": 2.5,
+          "selection": "Over",
+          "awayAbbr": "NYG",
+          "scope": "player",
+          "commenceTime": "2026-12-29T01:15:00.000Z",
+          "player": "Sam LaPorta",
+          "position": "TE",
+          "key": "36441776\u00a6Sam LaPorta\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 83.7,
+          "estimatedProbability": 0.836735,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "NYG @ DET",
+          "market": "Rushing + Receiving Yards",
+          "homeAbbr": "DET",
+          "team": "NYG",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696981.png",
+          "proposition": "Over 56.5 Rushing + Receiving Yards",
+          "alternate": false,
+          "odds": -113,
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 67,
+              "hits": 8,
+              "total": 12
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 6,
+              "total": 8
+            }
+          },
+          "decimalOdds": 1.884955752212389,
+          "eventId": "36441776",
+          "line": 56.5,
+          "selection": "Over",
+          "awayAbbr": "NYG",
+          "scope": "player",
+          "commenceTime": "2026-12-29T01:15:00.000Z",
+          "player": "Cam Skattebo",
+          "position": "RB",
+          "key": "36441776\u00a6Cam Skattebo\u00a6Rushing + Receiving Yards\u00a6Over\u00a656.5\u00a6Over 56.5 Rushing + Receiving Yards",
+          "confidence": 60.2,
+          "estimatedProbability": 0.602421,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "NYG @ DET",
+          "market": "Any Time Touchdown Scorer",
+          "homeAbbr": "DET",
+          "team": "DET",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
+          "proposition": "Any Time Touchdown Scorer",
+          "alternate": false,
+          "odds": -330,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 92,
+              "hits": 12,
+              "total": 13
+            },
+            "previous": {
+              "pct": 59,
+              "hits": 10,
+              "total": 17
+            }
+          },
+          "decimalOdds": 1.303030303030303,
+          "eventId": "36441776",
+          "line": 0.5,
+          "selection": "Yes",
+          "awayAbbr": "NYG",
+          "scope": "player",
+          "commenceTime": "2026-12-29T01:15:00.000Z",
+          "player": "Jahmyr Gibbs",
+          "position": "RB",
+          "key": "36441776\u00a6Jahmyr Gibbs\u00a6Any Time Touchdown Scorer\u00a6Yes\u00a60.5\u00a6Any Time Touchdown Scorer",
+          "confidence": 81.3,
+          "estimatedProbability": 0.813463,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "matchup": "NYG @ DET",
+          "market": "Receiving Yards",
+          "homeAbbr": "DET",
+          "team": "NYG",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4692590.png",
+          "proposition": "Under 4.5 Receiving Yards",
+          "alternate": false,
+          "odds": -113,
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 100,
+              "hits": 8,
+              "total": 8
+            },
+            "previous": {
+              "pct": 75,
+              "hits": 6,
+              "total": 8
+            }
+          },
+          "decimalOdds": 1.884955752212389,
+          "eventId": "36441776",
+          "line": 4.5,
+          "selection": "Under",
+          "awayAbbr": "NYG",
+          "scope": "player",
+          "commenceTime": "2026-12-29T01:15:00.000Z",
+          "player": "Jalin Hyatt",
+          "position": "WR",
+          "key": "36441776\u00a6Jalin Hyatt\u00a6Receiving Yards\u00a6Under\u00a64.5\u00a6Under 4.5 Receiving Yards",
+          "confidence": 74.5,
+          "estimatedProbability": 0.74533,
+          "result": {
+            "status": "pending"
           }
         }
       ]
