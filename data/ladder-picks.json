@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T21:43:19.030171+00:00",
+  "updatedAt": "2026-12-31T02:53:20.061260+00:00",
   "picks": [
     {
       "day": 1,
@@ -18983,7 +18983,7 @@
       "confidence": 70.9,
       "selectionTier": "Best available",
       "simulations": 90000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "scope": "player",
@@ -19034,7 +19034,9 @@
           "confidence": 68.8,
           "estimatedProbability": 0.688379,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 35.0,
+            "gradedAt": "2026-12-31T02:48:52.774087+00:00"
           }
         },
         {
@@ -20296,7 +20298,7 @@
       "confidence": 73.0,
       "selectionTier": "Best available",
       "simulations": 90000,
-      "status": "pending",
+      "status": "miss",
       "legs": [
         {
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429084.png",
@@ -20545,7 +20547,9 @@
           "confidence": 57.1,
           "estimatedProbability": 0.570884,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2026-12-31T02:48:52.897132+00:00"
           }
         }
       ]
