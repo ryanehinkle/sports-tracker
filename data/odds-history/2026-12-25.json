@@ -13183,7 +13183,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2027-01-01T23:44:43.845829+00:00"
           }
         },
         {
@@ -13440,7 +13442,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2027-01-01T23:44:43.845988+00:00"
           }
         },
         {
@@ -13969,7 +13973,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "hit",
+            "actual": 1.0,
+            "gradedAt": "2027-01-01T23:44:43.846220+00:00"
           }
         },
         {
@@ -30120,7 +30126,9 @@
           },
           "avgHitTime": null,
           "result": {
-            "status": "pending"
+            "status": "miss",
+            "actual": 0.0,
+            "gradedAt": "2027-01-01T23:44:43.849946+00:00"
           }
         },
         {
@@ -123553,5 +123561,5 @@
       "snapshotKind": "last-pregame"
     }
   ],
-  "updatedAt": "2026-12-31T02:48:52.796308+00:00"
+  "updatedAt": "2027-01-01T23:44:43.870802+00:00"
 }

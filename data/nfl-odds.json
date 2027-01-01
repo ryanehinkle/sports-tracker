@@ -2045,11 +2045,27 @@
           "marketId": "734.204790956",
           "selectionId": "10220899",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 31,
+              "hits": 5,
+              "total": 16
+            }
           },
           "avgHitTime": null
         },
@@ -8851,11 +8867,31 @@
           "marketId": "734.204790956",
           "selectionId": "52005327",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "previous": {
+              "pct": 18,
+              "hits": 3,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -9963,11 +9999,27 @@
           "marketId": "734.204790956",
           "selectionId": "48502713",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 14,
+              "hits": 2,
+              "total": 14
+            },
+            "previous": {
+              "pct": 57,
+              "hits": 4,
+              "total": 7
+            }
           },
           "avgHitTime": null
         },
@@ -9991,11 +10043,27 @@
           "marketId": "734.204790956",
           "selectionId": "47355451",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 13,
+              "hits": 2,
+              "total": 15
+            },
+            "previous": {
+              "pct": 6,
+              "hits": 1,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -10019,11 +10087,27 @@
           "marketId": "734.204790956",
           "selectionId": "58188825",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 23,
+              "hits": 3,
+              "total": 13
+            },
+            "previous": {
+              "pct": 18,
+              "hits": 3,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -15520,11 +15604,31 @@
           "marketId": "734.204362278",
           "selectionId": "28236251",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 8
+            },
+            "previous": {
+              "pct": 53,
+              "hits": 8,
+              "total": 15
+            }
           },
           "avgHitTime": null
         },
@@ -15604,13 +15708,38 @@
           "marketId": "734.204365059",
           "selectionId": "28236251",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 12,
+              "hits": 1,
+              "total": 8
+            },
+            "previous": {
+              "pct": 53,
+              "hits": 8,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3428.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15632,13 +15761,38 @@
           "marketId": "734.204365066",
           "selectionId": "28236251",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 25,
+              "hits": 2,
+              "total": 8
+            },
+            "previous": {
+              "pct": 93,
+              "hits": 14,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 1668.5,
+            "sample": 2,
+            "hits": 2,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15660,13 +15814,38 @@
           "marketId": "734.204365072",
           "selectionId": "28236251",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 12,
+              "hits": 1,
+              "total": 8
+            },
+            "previous": {
+              "pct": 60,
+              "hits": 9,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3428.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15688,13 +15867,38 @@
           "marketId": "734.204814718",
           "selectionId": "73404546",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 62,
+              "hits": 5,
+              "total": 8
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 15,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 1278.8,
+            "sample": 5,
+            "hits": 5,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15716,13 +15920,38 @@
           "marketId": "734.204814711",
           "selectionId": "40913497",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 62,
+              "hits": 5,
+              "total": 8
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 15,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 1278.8,
+            "sample": 5,
+            "hits": 5,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15744,13 +15973,38 @@
           "marketId": "734.204814711",
           "selectionId": "40913496",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 38,
+              "hits": 3,
+              "total": 8
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3600.0,
+            "sample": 3,
+            "hits": 3,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15772,13 +16026,38 @@
           "marketId": "734.204814718",
           "selectionId": "73139351",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 60,
+              "hits": 6,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 50,
+              "hits": 4,
+              "total": 8
+            },
+            "previous": {
+              "pct": 93,
+              "hits": 14,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 1928.2,
+            "sample": 4,
+            "hits": 4,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15800,13 +16079,38 @@
           "marketId": "734.204814718",
           "selectionId": "73139343",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 25,
+              "hits": 2,
+              "total": 8
+            },
+            "previous": {
+              "pct": 93,
+              "hits": 14,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 2844.0,
+            "sample": 2,
+            "hits": 2,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15828,13 +16132,38 @@
           "marketId": "734.204814718",
           "selectionId": "73139333",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 25,
+              "hits": 2,
+              "total": 8
+            },
+            "previous": {
+              "pct": 87,
+              "hits": 13,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 2844.0,
+            "sample": 2,
+            "hits": 2,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15856,13 +16185,38 @@
           "marketId": "734.204814718",
           "selectionId": "41735552",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 12,
+              "hits": 1,
+              "total": 8
+            },
+            "previous": {
+              "pct": 80,
+              "hits": 12,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3428.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15884,13 +16238,38 @@
           "marketId": "734.204814718",
           "selectionId": "73139328",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 12,
+              "hits": 1,
+              "total": 8
+            },
+            "previous": {
+              "pct": 80,
+              "hits": 12,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3428.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15912,11 +16291,31 @@
           "marketId": "734.204814718",
           "selectionId": "41735557",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 8
+            },
+            "previous": {
+              "pct": 53,
+              "hits": 8,
+              "total": 15
+            }
           },
           "avgHitTime": null
         },
@@ -15940,13 +16339,38 @@
           "marketId": "734.204814717",
           "selectionId": "62053112",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 75,
+              "hits": 6,
+              "total": 8
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 15,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 1408.2,
+            "sample": 6,
+            "hits": 6,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15968,13 +16392,38 @@
           "marketId": "734.204814717",
           "selectionId": "62053106",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 50,
+              "hits": 5,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 38,
+              "hits": 3,
+              "total": 8
+            },
+            "previous": {
+              "pct": 93,
+              "hits": 14,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 2601.3,
+            "sample": 3,
+            "hits": 3,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -15996,13 +16445,38 @@
           "marketId": "734.204814717",
           "selectionId": "62053111",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 12,
+              "hits": 1,
+              "total": 8
+            },
+            "previous": {
+              "pct": 73,
+              "hits": 11,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 2260.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -16024,11 +16498,31 @@
           "marketId": "734.204362269",
           "selectionId": "28236251",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 8
+            },
+            "previous": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            }
           },
           "avgHitTime": null
         },
@@ -16052,13 +16546,38 @@
           "marketId": "734.204814725",
           "selectionId": "40913497",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 75,
+              "hits": 6,
+              "total": 8
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 15,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 1408.2,
+            "sample": 6,
+            "hits": 6,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -16080,13 +16599,38 @@
           "marketId": "734.204814725",
           "selectionId": "40913496",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 25,
+              "hits": 2,
+              "total": 8
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3600.0,
+            "sample": 2,
+            "hits": 2,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -18014,11 +18558,27 @@
           "marketId": "734.204790956",
           "selectionId": "55443367",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 12,
+              "hits": 1,
+              "total": 8
+            },
+            "previous": {
+              "pct": 18,
+              "hits": 3,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -18147,11 +18707,31 @@
           "marketId": "734.204790956",
           "selectionId": "41441109",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
+            "current": {
+              "pct": 13,
+              "hits": 2,
+              "total": 15
+            },
+            "previous": {
+              "pct": 24,
+              "hits": 4,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -19634,11 +20214,27 @@
           "marketId": "734.204790956",
           "selectionId": "71684032",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 50,
+              "hits": 5,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 40,
+              "hits": 6,
+              "total": 15
+            },
+            "previous": {
+              "pct": 35,
+              "hits": 6,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -19662,11 +20258,27 @@
           "marketId": "734.204790956",
           "selectionId": "28236717",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 20,
+              "hits": 3,
+              "total": 15
+            },
+            "previous": {
+              "pct": 38,
+              "hits": 6,
+              "total": 16
+            }
           },
           "avgHitTime": null
         },
@@ -19690,11 +20302,27 @@
           "marketId": "734.204362278",
           "selectionId": "88265882",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 14
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -20686,11 +21314,31 @@
           "marketId": "734.204790956",
           "selectionId": "43730496",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 50,
+              "hits": 5,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 47,
+              "hits": 7,
+              "total": 15
+            },
+            "previous": {
+              "pct": 29,
+              "hits": 5,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -24009,11 +24657,31 @@
           "marketId": "734.204790956",
           "selectionId": "68330637",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 18,
+              "hits": 3,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -24037,10 +24705,22 @@
           "marketId": "734.204790956",
           "selectionId": "95523778",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -25809,11 +26489,31 @@
           "marketId": "734.204790956",
           "selectionId": "104554228",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 2
+            },
+            "current": {
+              "pct": 13,
+              "hits": 2,
+              "total": 15
+            },
+            "previous": {
+              "pct": 8,
+              "hits": 1,
+              "total": 12
+            }
           },
           "avgHitTime": null
         },
@@ -26413,11 +27113,27 @@
           "marketId": "734.204790956",
           "selectionId": "43348786",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 20,
+              "hits": 3,
+              "total": 15
+            },
+            "previous": {
+              "pct": 21,
+              "hits": 3,
+              "total": 14
+            }
           },
           "avgHitTime": null
         },
@@ -35111,10 +35827,26 @@
           "marketId": "734.204796068",
           "selectionId": "95523774",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 14,
+              "hits": 2,
+              "total": 14
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -35288,11 +36020,31 @@
           "marketId": "734.204796068",
           "selectionId": "82983583",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 33,
+              "hits": 1,
+              "total": 3
+            },
+            "current": {
+              "pct": 27,
+              "hits": 4,
+              "total": 15
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -36837,11 +37589,31 @@
           "marketId": "734.204796068",
           "selectionId": "25157506",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 20,
+              "hits": 3,
+              "total": 15
+            },
+            "previous": {
+              "pct": 35,
+              "hits": 6,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -38207,11 +38979,31 @@
           "marketId": "734.204796068",
           "selectionId": "77339999",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 15,
+              "hits": 2,
+              "total": 13
+            },
+            "previous": {
+              "pct": 6,
+              "hits": 1,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -39822,11 +40614,31 @@
           "marketId": "734.204796068",
           "selectionId": "66364938",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 2
+            },
+            "current": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "previous": {
+              "pct": 6,
+              "hits": 1,
+              "total": 16
+            }
           },
           "avgHitTime": null
         },
@@ -39850,11 +40662,31 @@
           "marketId": "734.204796068",
           "selectionId": "23863641",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 33,
+              "hits": 1,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 6,
+              "hits": 1,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -49173,11 +50005,31 @@
           "marketId": "734.204796068",
           "selectionId": "8364764",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 33,
+              "hits": 1,
+              "total": 3
+            },
+            "current": {
+              "pct": 33,
+              "hits": 5,
+              "total": 15
+            },
+            "previous": {
+              "pct": 42,
+              "hits": 5,
+              "total": 12
+            }
           },
           "avgHitTime": null
         },
@@ -49201,11 +50053,31 @@
           "marketId": "734.204796068",
           "selectionId": "93533075",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 14
+            }
           },
           "avgHitTime": null
         },
@@ -51610,11 +52482,31 @@
           "marketId": "734.204796068",
           "selectionId": "39087222",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 6,
+              "hits": 1,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -59537,10 +60429,26 @@
           "marketId": "734.204796068",
           "selectionId": "86119554",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -63570,11 +64478,31 @@
           "marketId": "734.204796068",
           "selectionId": "28186565",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 13,
+              "hits": 2,
+              "total": 15
+            },
+            "previous": {
+              "pct": 6,
+              "hits": 1,
+              "total": 16
+            }
           },
           "avgHitTime": null
         },
@@ -63598,11 +64526,31 @@
           "marketId": "734.204796068",
           "selectionId": "55287650",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 33,
+              "hits": 1,
+              "total": 3
+            },
+            "current": {
+              "pct": 20,
+              "hits": 3,
+              "total": 15
+            },
+            "previous": {
+              "pct": 50,
+              "hits": 8,
+              "total": 16
+            }
           },
           "avgHitTime": null
         },
@@ -70827,11 +71775,31 @@
           "marketId": "734.204325823",
           "selectionId": "48141499",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -89824,11 +90792,27 @@
           "marketId": "734.204325823",
           "selectionId": "47436644",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 12
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 8
+            }
           },
           "avgHitTime": null
         },
@@ -184233,10 +185217,26 @@
           "marketId": "734.204521442",
           "selectionId": "102778328",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -184466,11 +185466,31 @@
           "marketId": "734.204521442",
           "selectionId": "23735960",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 14
+            },
+            "previous": {
+              "pct": 33,
+              "hits": 4,
+              "total": 12
+            }
           },
           "avgHitTime": null
         },
@@ -184522,11 +185542,31 @@
           "marketId": "734.204521434",
           "selectionId": "23735960",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 14
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 12
+            }
           },
           "avgHitTime": null
         },
@@ -185878,11 +186918,31 @@
           "marketId": "734.204521442",
           "selectionId": "80634164",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 67,
+              "hits": 2,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 18,
+              "hits": 3,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -185934,11 +186994,31 @@
           "marketId": "734.204521434",
           "selectionId": "80634164",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -185962,10 +187042,22 @@
           "marketId": "734.204521442",
           "selectionId": "16552727",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
             "h2h": null,
-            "current": null,
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -186018,13 +187110,38 @@
           "marketId": "734.204521442",
           "selectionId": "43162281",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 9,
+              "hits": 1,
+              "total": 11
+            },
+            "previous": {
+              "pct": 8,
+              "hits": 1,
+              "total": 13
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 1086.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -187440,13 +188557,38 @@
           "marketId": "734.204521442",
           "selectionId": "42198620",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 2
+            },
+            "current": {
+              "pct": 8,
+              "hits": 1,
+              "total": 13
+            },
+            "previous": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 1577.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -187496,11 +188638,31 @@
           "marketId": "734.204521434",
           "selectionId": "42198620",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 2
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 13
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            }
           },
           "avgHitTime": null
         },
@@ -189801,13 +190963,38 @@
           "marketId": "734.204521442",
           "selectionId": "42208388",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 33,
+              "hits": 1,
+              "total": 3
+            },
+            "current": {
+              "pct": 29,
+              "hits": 4,
+              "total": 14
+            },
+            "previous": {
+              "pct": 31,
+              "hits": 4,
+              "total": 13
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 2721.7,
+            "sample": 3,
+            "hits": 4,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -189857,11 +191044,31 @@
           "marketId": "734.204521434",
           "selectionId": "42208388",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 14
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 13
+            }
           },
           "avgHitTime": null
         },
@@ -189885,11 +191092,31 @@
           "marketId": "734.204521439",
           "selectionId": "42208388",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 14
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 13
+            }
           },
           "avgHitTime": null
         },
@@ -189913,10 +191140,26 @@
           "marketId": "734.204521442",
           "selectionId": "95394224",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 20,
+              "hits": 3,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -189969,10 +191212,26 @@
           "marketId": "734.204620536",
           "selectionId": "95394224",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 27,
+              "hits": 4,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -189997,10 +191256,26 @@
           "marketId": "734.204620535",
           "selectionId": "95394224",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 20,
+              "hits": 3,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -190025,10 +191300,26 @@
           "marketId": "734.204620548",
           "selectionId": "95394224",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 33,
+              "hits": 5,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -190053,10 +191344,26 @@
           "marketId": "734.204620560",
           "selectionId": "95394224",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 33,
+              "hits": 5,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -190081,10 +191388,26 @@
           "marketId": "734.204620627",
           "selectionId": "103221100",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 33,
+              "hits": 5,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -190109,13 +191432,34 @@
           "marketId": "734.204620627",
           "selectionId": "103221097",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 60,
+              "hits": 6,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 67,
+              "hits": 10,
+              "total": 15
+            },
             "previous": null
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3600.0,
+            "sample": 10,
+            "hits": 10,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -190137,10 +191481,26 @@
           "marketId": "734.204521434",
           "selectionId": "95394224",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -190165,10 +191525,26 @@
           "marketId": "734.204620626",
           "selectionId": "103221100",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 33,
+              "hits": 5,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -190193,13 +191569,34 @@
           "marketId": "734.204620626",
           "selectionId": "103221097",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 60,
+              "hits": 6,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 67,
+              "hits": 10,
+              "total": 15
+            },
             "previous": null
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3600.0,
+            "sample": 10,
+            "hits": 10,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193053,11 +194450,31 @@
           "marketId": "734.204521442",
           "selectionId": "50573678",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 12,
+              "hits": 2,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -193137,13 +194554,38 @@
           "marketId": "734.204620084",
           "selectionId": "75046479",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 27,
+              "hits": 4,
+              "total": 15
+            },
+            "previous": {
+              "pct": 29,
+              "hits": 5,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 2066.8,
+            "sample": 4,
+            "hits": 4,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193165,13 +194607,38 @@
           "marketId": "734.204620084",
           "selectionId": "75046476",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 29,
+              "hits": 5,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3067.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193193,13 +194660,38 @@
           "marketId": "734.204620088",
           "selectionId": "47924503",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 29,
+              "hits": 5,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3196.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193221,13 +194713,38 @@
           "marketId": "734.204620088",
           "selectionId": "47924498",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 93,
+              "hits": 14,
+              "total": 15
+            },
+            "previous": {
+              "pct": 71,
+              "hits": 12,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3600.1,
+            "sample": 14,
+            "hits": 14,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193249,13 +194766,38 @@
           "marketId": "734.204620084",
           "selectionId": "75046482",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 24,
+              "hits": 4,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3196.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193277,13 +194819,38 @@
           "marketId": "734.204620084",
           "selectionId": "75046485",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 18,
+              "hits": 3,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3447.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193305,13 +194872,38 @@
           "marketId": "734.204620084",
           "selectionId": "50596661",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 12,
+              "hits": 2,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3480.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193333,13 +194925,38 @@
           "marketId": "734.204620084",
           "selectionId": "75046478",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 12,
+              "hits": 2,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3480.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193361,11 +194978,31 @@
           "marketId": "734.204620084",
           "selectionId": "50596662",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 12,
+              "hits": 2,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -193389,11 +195026,31 @@
           "marketId": "734.204620084",
           "selectionId": "50596669",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 12,
+              "hits": 2,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -193417,11 +195074,31 @@
           "marketId": "734.204620084",
           "selectionId": "50596677",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 12,
+              "hits": 2,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -193445,11 +195122,31 @@
           "marketId": "734.204521434",
           "selectionId": "50573678",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -193473,10 +195170,22 @@
           "marketId": "734.204521442",
           "selectionId": "48301561",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
             "h2h": null,
-            "current": null,
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -193529,10 +195238,22 @@
           "marketId": "734.204521434",
           "selectionId": "48301561",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
             "h2h": null,
-            "current": null,
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -193613,11 +195334,31 @@
           "marketId": "734.204521442",
           "selectionId": "25935768",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 13
+            },
+            "previous": {
+              "pct": 24,
+              "hits": 4,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -193669,11 +195410,31 @@
           "marketId": "734.204521434",
           "selectionId": "25935768",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 13
+            },
+            "previous": {
+              "pct": 6,
+              "hits": 1,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -193697,13 +195458,38 @@
           "marketId": "734.204521442",
           "selectionId": "48515415",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 17,
+              "hits": 1,
+              "total": 6
+            },
+            "previous": {
+              "pct": 6,
+              "hits": 1,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3186.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -193753,11 +195539,31 @@
           "marketId": "734.204521434",
           "selectionId": "48515415",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 6
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -193781,10 +195587,26 @@
           "marketId": "734.204521442",
           "selectionId": "49923122",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -193837,11 +195659,23 @@
           "marketId": "734.204521442",
           "selectionId": "77301952",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
             "h2h": null,
             "current": null,
-            "previous": null
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            }
           },
           "avgHitTime": null
         },
@@ -193893,11 +195727,23 @@
           "marketId": "734.204521434",
           "selectionId": "77301952",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
             "h2h": null,
             "current": null,
-            "previous": null
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            }
           },
           "avgHitTime": null
         },
@@ -216121,10 +217967,22 @@
           "marketId": "734.204442816",
           "selectionId": "95394195",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -237676,10 +239534,22 @@
           "marketId": "734.204563124",
           "selectionId": "51122068",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
             "h2h": null,
-            "current": null,
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -240804,10 +242674,22 @@
           "marketId": "734.204563124",
           "selectionId": "95394744",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -262822,11 +264704,27 @@
           "marketId": "734.204392407",
           "selectionId": "42188950",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 14
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            }
           },
           "avgHitTime": null
         },
@@ -284220,11 +286118,27 @@
           "marketId": "734.204491686",
           "selectionId": "89212053",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 13
+            }
           },
           "avgHitTime": null
         },
@@ -284276,11 +286190,27 @@
           "marketId": "734.204491685",
           "selectionId": "89212053",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 4
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 13
+            }
           },
           "avgHitTime": null
         },
@@ -284560,13 +286490,34 @@
           "marketId": "734.204491686",
           "selectionId": "66499293",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 17
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 2951.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -284616,11 +286567,27 @@
           "marketId": "734.204491685",
           "selectionId": "66499293",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -284721,11 +286688,27 @@
           "marketId": "734.204491686",
           "selectionId": "37538355",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 8
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 6
+            }
           },
           "avgHitTime": null
         },
@@ -303457,11 +305440,31 @@
           "marketId": "734.204799393",
           "selectionId": "50552257",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 60,
+              "hits": 6,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 60,
+              "hits": 9,
+              "total": 15
+            },
+            "previous": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            }
           },
           "avgHitTime": null
         },
@@ -305184,11 +307187,31 @@
           "marketId": "734.204799393",
           "selectionId": "68418091",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 2
+            },
+            "current": {
+              "pct": 36,
+              "hits": 5,
+              "total": 14
+            },
+            "previous": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            }
           },
           "avgHitTime": null
         },
@@ -310740,11 +312763,27 @@
           "marketId": "734.204799393",
           "selectionId": "50552258",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 50,
+              "hits": 5,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 46,
+              "hits": 6,
+              "total": 13
+            },
+            "previous": {
+              "pct": 12,
+              "hits": 2,
+              "total": 16
+            }
           },
           "avgHitTime": null
         },
@@ -310768,11 +312807,31 @@
           "marketId": "734.204799393",
           "selectionId": "104025480",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -310796,11 +312855,31 @@
           "marketId": "734.204799393",
           "selectionId": "60304027",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 27,
+              "hits": 4,
+              "total": 15
+            },
+            "previous": {
+              "pct": 24,
+              "hits": 4,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -310824,10 +312903,26 @@
           "marketId": "734.204799393",
           "selectionId": "96759342",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 29,
+              "hits": 4,
+              "total": 14
+            },
             "previous": null
           },
           "avgHitTime": null
@@ -310936,11 +313031,31 @@
           "marketId": "734.204799393",
           "selectionId": "25157500",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            },
+            "previous": {
+              "pct": 7,
+              "hits": 1,
+              "total": 14
+            }
           },
           "avgHitTime": null
         },
@@ -317624,11 +319739,31 @@
           "marketId": "734.204799393",
           "selectionId": "35928287",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 60,
+              "hits": 6,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 1
+            },
+            "current": {
+              "pct": 53,
+              "hits": 8,
+              "total": 15
+            },
+            "previous": {
+              "pct": 67,
+              "hits": 10,
+              "total": 15
+            }
           },
           "avgHitTime": null
         },
@@ -320709,11 +322844,31 @@
           "marketId": "734.204799393",
           "selectionId": "106726124",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 14,
+              "hits": 1,
+              "total": 7
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 2
+            }
           },
           "avgHitTime": null
         },
@@ -320737,11 +322892,31 @@
           "marketId": "734.204799393",
           "selectionId": "23915152",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 30,
+              "hits": 3,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 38,
+              "hits": 5,
+              "total": 13
+            },
+            "previous": {
+              "pct": 47,
+              "hits": 8,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -325182,11 +327357,31 @@
           "marketId": "734.204799393",
           "selectionId": "81283541",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 3
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 15
+            },
+            "previous": {
+              "pct": 6,
+              "hits": 1,
+              "total": 17
+            }
           },
           "avgHitTime": null
         },
@@ -325286,11 +327481,31 @@
           "marketId": "734.204799393",
           "selectionId": "106726123",
           "hitRates": {
-            "l5": null,
-            "l10": null,
-            "h2h": null,
-            "current": null,
-            "previous": null
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 0,
+              "hits": 0,
+              "total": 2
+            },
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 13
+            },
+            "previous": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            }
           },
           "avgHitTime": null
         },
@@ -331784,11 +333999,27 @@
           "marketId": "734.204502280",
           "selectionId": "16545764",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 6
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 7
+            }
           },
           "avgHitTime": null
         },
@@ -331840,13 +334071,34 @@
           "marketId": "734.204722224",
           "selectionId": "103237308",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 50,
+              "hits": 5,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 50,
+              "hits": 3,
+              "total": 6
+            },
+            "previous": {
+              "pct": 57,
+              "hits": 4,
+              "total": 7
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3010.5,
+            "sample": 2,
+            "hits": 3,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -331868,13 +334120,34 @@
           "marketId": "734.204722224",
           "selectionId": "103237309",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 40,
+              "hits": 2,
+              "total": 5
+            },
+            "l10": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 50,
+              "hits": 3,
+              "total": 6
+            },
+            "previous": {
+              "pct": 29,
+              "hits": 2,
+              "total": 7
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3010.5,
+            "sample": 2,
+            "hits": 3,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -331896,13 +334169,34 @@
           "marketId": "734.204722224",
           "selectionId": "103237311",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 33,
+              "hits": 2,
+              "total": 6
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 7
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3456.0,
+            "sample": 1,
+            "hits": 2,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -331924,13 +334218,34 @@
           "marketId": "734.204722225",
           "selectionId": "16545789",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 33,
+              "hits": 2,
+              "total": 6
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 7
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3456.0,
+            "sample": 1,
+            "hits": 2,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -331952,13 +334267,34 @@
           "marketId": "734.204722225",
           "selectionId": "16545790",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 67,
+              "hits": 4,
+              "total": 6
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 7,
+              "total": 7
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3600.0,
+            "sample": 4,
+            "hits": 4,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -331980,13 +334316,34 @@
           "marketId": "734.204722224",
           "selectionId": "40905296",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 20,
+              "hits": 2,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 33,
+              "hits": 2,
+              "total": 6
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 7
+            }
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 3528.0,
+            "sample": 1,
+            "hits": 2,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
@@ -332008,11 +334365,27 @@
           "marketId": "734.204722224",
           "selectionId": "103237307",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 17,
+              "hits": 1,
+              "total": 6
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 7
+            }
           },
           "avgHitTime": null
         },
@@ -332036,11 +334409,27 @@
           "marketId": "734.204722224",
           "selectionId": "40905284",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 20,
+              "hits": 1,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 17,
+              "hits": 1,
+              "total": 6
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 7
+            }
           },
           "avgHitTime": null
         },
@@ -332064,11 +334453,27 @@
           "marketId": "734.204722224",
           "selectionId": "40905265",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 6
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 7
+            }
           },
           "avgHitTime": null
         },
@@ -332092,11 +334497,27 @@
           "marketId": "734.204502284",
           "selectionId": "16545764",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 0,
+              "hits": 0,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 6
+            },
+            "previous": {
+              "pct": 0,
+              "hits": 0,
+              "total": 7
+            }
           },
           "avgHitTime": null
         },
@@ -335197,11 +337618,27 @@
           "marketId": "734.204502280",
           "selectionId": "16602373",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
-            "previous": null
+            "current": {
+              "pct": 0,
+              "hits": 0,
+              "total": 7
+            },
+            "previous": {
+              "pct": 7,
+              "hits": 1,
+              "total": 15
+            }
           },
           "avgHitTime": null
         },
@@ -357416,13 +359853,30 @@
           "marketId": "734.204332965",
           "selectionId": "102667310",
           "hitRates": {
-            "l5": null,
-            "l10": null,
+            "l5": {
+              "pct": 0,
+              "hits": 0,
+              "total": 5
+            },
+            "l10": {
+              "pct": 10,
+              "hits": 1,
+              "total": 10
+            },
             "h2h": null,
-            "current": null,
+            "current": {
+              "pct": 8,
+              "hits": 1,
+              "total": 12
+            },
             "previous": null
           },
-          "avgHitTime": null
+          "avgHitTime": {
+            "elapsedSeconds": 2840.0,
+            "sample": 1,
+            "hits": 1,
+            "season": 2026
+          }
         },
         {
           "scope": "player",
