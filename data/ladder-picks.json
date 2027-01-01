@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:53:49.417320+00:00",
+  "updatedAt": "2027-01-01T00:44:26.134071+00:00",
   "picks": [
     {
       "day": 1,
@@ -22121,6 +22121,521 @@
             "status": "miss",
             "actual": 45.0,
             "gradedAt": "2026-12-29T09:21:16.755494+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 33,
+      "day": 2,
+      "date": "2026-12-31",
+      "eventId": "36462846",
+      "matchup": "BAL @ CIN",
+      "slot": "game-36462846",
+      "slotLabel": "Thursday Night Football",
+      "slotOrder": 1,
+      "createdAt": "2027-01-01T00:44:26.134071+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 101,
+      "decimalOdds": 2.007713,
+      "estimatedProbability": 0.521207,
+      "confidence": 87.8,
+      "selectionTier": "Exact Even Ladder",
+      "simulations": 30000,
+      "status": "pending",
+      "legs": [
+        {
+          "awayAbbr": "BAL",
+          "eventId": "36462846",
+          "teamName": "Baltimore Ravens",
+          "proposition": "BAL +23.5 Alt Spread",
+          "headshot": "",
+          "player": "",
+          "odds": -520,
+          "scope": "team",
+          "commenceTime": "2027-01-01T01:16:00.000Z",
+          "decimalOdds": 1.192307692307692,
+          "position": "TEAM",
+          "teamMarketType": "spread",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 9,
+              "total": 10,
+              "pct": 90.0
+            },
+            "h2h": {
+              "hits": 3,
+              "total": 3,
+              "pct": 100.0
+            },
+            "current": {
+              "hits": 14,
+              "total": 15,
+              "pct": 93.3
+            },
+            "previous": {
+              "hits": 16,
+              "total": 17,
+              "pct": 94.1
+            }
+          },
+          "matchup": "BAL @ CIN",
+          "selection": "Cover",
+          "market": "Alt Spread",
+          "homeAbbr": "CIN",
+          "team": "BAL",
+          "alternate": true,
+          "line": 23.5,
+          "key": "36462846\u00a6BAL\u00a6Alt Spread\u00a6Cover\u00a623.5\u00a6BAL +23.5 Alt Spread",
+          "confidence": 90.1,
+          "estimatedProbability": 0.900507,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "awayAbbr": "BAL",
+          "eventId": "36462846",
+          "proposition": "Over 174.5 Passing Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2578570.png",
+          "player": "Jacoby Brissett",
+          "odds": -670,
+          "scope": "player",
+          "commenceTime": "2027-01-01T01:16:00.000Z",
+          "decimalOdds": 1.149253731343284,
+          "position": "QB",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 79,
+              "hits": 11,
+              "total": 14
+            },
+            "previous": {
+              "pct": 86,
+              "hits": 12,
+              "total": 14
+            }
+          },
+          "matchup": "BAL @ CIN",
+          "selection": "Over",
+          "market": "Passing Yards",
+          "homeAbbr": "CIN",
+          "team": "BAL",
+          "alternate": true,
+          "line": 174.5,
+          "key": "36462846\u00a6Jacoby Brissett\u00a6Passing Yards\u00a6Over\u00a6174.5\u00a6Over 174.5 Passing Yards",
+          "confidence": 86.8,
+          "estimatedProbability": 0.868488,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "awayAbbr": "BAL",
+          "eventId": "36462846",
+          "proposition": "Over 39.5 Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429615.png",
+          "player": "Zay Flowers",
+          "odds": -700,
+          "scope": "player",
+          "commenceTime": "2027-01-01T01:16:00.000Z",
+          "decimalOdds": 1.142857142857143,
+          "position": "WR",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 67,
+              "hits": 2,
+              "total": 3
+            },
+            "current": {
+              "pct": 86,
+              "hits": 12,
+              "total": 14
+            },
+            "previous": {
+              "pct": 82,
+              "hits": 14,
+              "total": 17
+            }
+          },
+          "matchup": "BAL @ CIN",
+          "selection": "Over",
+          "market": "Receiving Yards",
+          "homeAbbr": "CIN",
+          "team": "BAL",
+          "alternate": true,
+          "line": 39.5,
+          "key": "36462846\u00a6Zay Flowers\u00a6Receiving Yards\u00a6Over\u00a639.5\u00a6Over 39.5 Receiving Yards",
+          "confidence": 84.7,
+          "estimatedProbability": 0.846865,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "awayAbbr": "BAL",
+          "eventId": "36462846",
+          "proposition": "Over 1.5 Receptions",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116365.png",
+          "player": "Mark Andrews",
+          "odds": -650,
+          "scope": "player",
+          "commenceTime": "2027-01-01T01:16:00.000Z",
+          "decimalOdds": 1.153846153846154,
+          "position": "TE",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 93,
+              "hits": 14,
+              "total": 15
+            },
+            "previous": {
+              "pct": 76,
+              "hits": 13,
+              "total": 17
+            }
+          },
+          "matchup": "BAL @ CIN",
+          "selection": "Over",
+          "market": "Receptions",
+          "homeAbbr": "CIN",
+          "team": "BAL",
+          "alternate": true,
+          "line": 1.5,
+          "key": "36462846\u00a6Mark Andrews\u00a6Receptions\u00a6Over\u00a61.5\u00a6Over 1.5 Receptions",
+          "confidence": 86.9,
+          "estimatedProbability": 0.868511,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "awayAbbr": "BAL",
+          "eventId": "36462846",
+          "proposition": "Over 19.5 Rushing Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3043078.png",
+          "player": "Derrick Henry",
+          "odds": -900,
+          "scope": "player",
+          "commenceTime": "2027-01-01T01:16:00.000Z",
+          "decimalOdds": 1.111111111111111,
+          "position": "RB",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 3,
+              "total": 3
+            },
+            "current": {
+              "pct": 93,
+              "hits": 14,
+              "total": 15
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 17,
+              "total": 17
+            }
+          },
+          "matchup": "BAL @ CIN",
+          "selection": "Over",
+          "market": "Rushing Yards",
+          "homeAbbr": "CIN",
+          "team": "BAL",
+          "alternate": true,
+          "line": 19.5,
+          "key": "36462846\u00a6Derrick Henry\u00a6Rushing Yards\u00a6Over\u00a619.5\u00a6Over 19.5 Rushing Yards",
+          "confidence": 90.6,
+          "estimatedProbability": 0.906087,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2026-12-31",
+      "eventId": "36462846",
+      "matchup": "BAL @ CIN",
+      "slot": "game-36462846",
+      "slotLabel": "Thursday Night Football",
+      "slotOrder": 91,
+      "createdAt": "2027-01-01T00:44:26.134071+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1008,
+      "decimalOdds": 11.080385,
+      "estimatedProbability": 0.172272,
+      "confidence": 64.7,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "awayAbbr": "BAL",
+          "eventId": "36462846",
+          "proposition": "Under 9.5 Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116389.png",
+          "player": "Samaje Perine",
+          "odds": -113,
+          "scope": "player",
+          "commenceTime": "2027-01-01T01:16:00.000Z",
+          "decimalOdds": 1.884955752212389,
+          "position": "RB",
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 60,
+              "hits": 6,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 67,
+              "hits": 2,
+              "total": 3
+            },
+            "current": {
+              "pct": 53,
+              "hits": 8,
+              "total": 15
+            },
+            "previous": {
+              "pct": 73,
+              "hits": 11,
+              "total": 15
+            }
+          },
+          "matchup": "BAL @ CIN",
+          "selection": "Under",
+          "market": "Receiving Yards",
+          "homeAbbr": "CIN",
+          "team": "CIN",
+          "alternate": false,
+          "line": 9.5,
+          "key": "36462846\u00a6Samaje Perine\u00a6Receiving Yards\u00a6Under\u00a69.5\u00a6Under 9.5 Receiving Yards",
+          "confidence": 57.7,
+          "estimatedProbability": 0.577157,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "awayAbbr": "BAL",
+          "eventId": "36462846",
+          "teamName": "Baltimore Ravens",
+          "proposition": "BAL +10.5 Alt Spread",
+          "headshot": "",
+          "player": "",
+          "odds": -102,
+          "scope": "team",
+          "commenceTime": "2027-01-01T01:16:00.000Z",
+          "decimalOdds": 1.980392156862745,
+          "position": "TEAM",
+          "teamMarketType": "spread",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 7,
+              "total": 10,
+              "pct": 70.0
+            },
+            "h2h": {
+              "hits": 1,
+              "total": 3,
+              "pct": 33.3
+            },
+            "current": {
+              "hits": 12,
+              "total": 15,
+              "pct": 80.0
+            },
+            "previous": {
+              "hits": 13,
+              "total": 17,
+              "pct": 76.5
+            }
+          },
+          "matchup": "BAL @ CIN",
+          "selection": "Cover",
+          "market": "Alt Spread",
+          "homeAbbr": "CIN",
+          "team": "BAL",
+          "alternate": true,
+          "line": 10.5,
+          "key": "36462846\u00a6BAL\u00a6Alt Spread\u00a6Cover\u00a610.5\u00a6BAL +10.5 Alt Spread",
+          "confidence": 73.2,
+          "estimatedProbability": 0.73248,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "awayAbbr": "BAL",
+          "eventId": "36462846",
+          "proposition": "Under 25.5 Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116365.png",
+          "player": "Mark Andrews",
+          "odds": -113,
+          "scope": "player",
+          "commenceTime": "2027-01-01T01:16:00.000Z",
+          "decimalOdds": 1.884955752212389,
+          "position": "TE",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 67,
+              "hits": 2,
+              "total": 3
+            },
+            "current": {
+              "pct": 60,
+              "hits": 9,
+              "total": 15
+            },
+            "previous": {
+              "pct": 65,
+              "hits": 11,
+              "total": 17
+            }
+          },
+          "matchup": "BAL @ CIN",
+          "selection": "Under",
+          "market": "Receiving Yards",
+          "homeAbbr": "CIN",
+          "team": "BAL",
+          "alternate": false,
+          "line": 25.5,
+          "key": "36462846\u00a6Mark Andrews\u00a6Receiving Yards\u00a6Under\u00a625.5\u00a6Under 25.5 Receiving Yards",
+          "confidence": 63.9,
+          "estimatedProbability": 0.638719,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "awayAbbr": "BAL",
+          "eventId": "36462846",
+          "proposition": "Over 14.5 Receiving Yards",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4038441.png",
+          "player": "Justice Hill",
+          "odds": -174,
+          "scope": "player",
+          "commenceTime": "2027-01-01T01:16:00.000Z",
+          "decimalOdds": 1.574712643678161,
+          "position": "RB",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 53,
+              "hits": 8,
+              "total": 15
+            },
+            "previous": {
+              "pct": 40,
+              "hits": 4,
+              "total": 10
+            }
+          },
+          "matchup": "BAL @ CIN",
+          "selection": "Over",
+          "market": "Receiving Yards",
+          "homeAbbr": "CIN",
+          "team": "BAL",
+          "alternate": true,
+          "line": 14.5,
+          "key": "36462846\u00a6Justice Hill\u00a6Receiving Yards\u00a6Over\u00a614.5\u00a6Over 14.5 Receiving Yards",
+          "confidence": 63.8,
+          "estimatedProbability": 0.637992,
+          "result": {
+            "status": "pending"
           }
         }
       ]
