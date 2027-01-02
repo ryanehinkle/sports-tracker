@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T03:27:46.592683+00:00",
+  "updatedAt": "2027-01-02T10:52:23.524681+00:00",
   "source": "Frozen pregame FanDuel boards graded from completed ESPN game logs",
   "objective": "Maximize out-of-sample hit rate among the highest-scored legs while preserving probability calibration",
-  "samples": 299115,
-  "completedGames": 229,
+  "samples": 302426,
+  "completedGames": 231,
   "status": "held",
-  "promotionReason": "Champion setup held: incumbent 0.844 vs challenger 0.844; weights still refit on every graded leg",
-  "liveBlend": 0.408,
+  "promotionReason": "Champion setup held: incumbent 0.842 vs challenger 0.843; weights still refit on every graded leg",
+  "liveBlend": 0.407,
   "features": [
     "book",
     "l5",
@@ -44,111 +44,111 @@
     "market:gameTotal"
   ],
   "champion": {
-    "intercept": -0.22984800351033036,
+    "intercept": -0.2299195601220669,
     "coefficients": [
-      0.34429182838686095,
-      0.15452731321153365,
-      0.17610908183204457,
-      0.21528518439093547,
-      0.19677553340049925,
-      0.11361872269151864,
-      0.013038598079239933,
-      -0.010843913072216865,
-      0.04528972822768661,
-      0.02159482154395244,
-      0.011138207912147376,
-      0.033668010504008236,
-      0.2243259960984183,
-      -0.02455976169378907,
-      -0.0013648760091876078,
-      -0.0032923942812663398,
-      0.019376248737301344,
-      -0.003929968644183647,
-      -0.022390933825080686,
-      -0.012820836601336321,
-      -0.017565257141877344,
-      0.0070132072241274965,
-      -0.0006007550253337615,
-      0.001015227104676933,
-      -0.01255183267180436,
+      0.3443451635587333,
+      0.15476707175117443,
+      0.17608080360971776,
+      0.21416879564228214,
+      0.1962063398870896,
+      0.11437592159966552,
+      0.01058845471163187,
+      -0.010640635955560983,
+      0.045382845101824096,
+      0.02107671746747896,
+      0.01082068520879522,
+      0.03355352336413246,
+      0.22462667561331884,
+      -0.025304964816741438,
+      -0.0021748041329239737,
+      -0.0035852203926328287,
+      0.02028363088774148,
+      -0.004008981288108193,
+      -0.02240054840291898,
+      -0.011837865106880553,
+      -0.01819202004274939,
+      0.007301051730292962,
+      -0.0007908549355318511,
+      0.0010606700444175492,
+      -0.012380383276129916,
       0.0,
       0.0,
       0.0,
       0.0,
-      -0.004160709892472335,
-      0.011810319436161948,
+      -0.0043094576784160265,
+      0.011510830045294372,
       0.0,
-      0.033668010504008236
+      0.03355352336413246
     ],
     "means": [
-      0.47764438775256157,
-      0.4400572243673769,
-      0.4355914630701245,
-      0.4264645315362321,
-      0.44624575287012336,
-      0.4421016084751369,
-      0.9975169905984684,
-      0.9065677080721462,
-      -0.0009813473556515523,
-      0.11528341942062417,
-      0.08692977617304382,
-      0.1129030640389148,
-      0.4519927666083167,
-      0.4749325182898352,
-      0.23051047479229392,
-      0.14987944618277602,
-      0.5004074519833582,
-      0.1407786302926968,
-      0.07080888621433228,
-      0.045989000885946874,
-      0.04478210721628805,
-      0.153178543369607,
-      0.16905538003777812,
-      0.11521321230964679,
-      0.060361399461745485,
+      0.4775724877528344,
+      0.4397430004915302,
+      0.43518328608063644,
+      0.4259867535007371,
+      0.4463544737087829,
+      0.4417089005322748,
+      0.9974069512636509,
+      0.9068234873985702,
+      -0.0009739100285217344,
+      0.11503309900603784,
+      0.08676833341048719,
+      0.11268872385310787,
+      0.4517283493272709,
+      0.4746637269665728,
+      0.23030272582246095,
+      0.14983805535241743,
+      0.500213413088388,
+      0.14098655538875626,
+      0.07081732390733601,
+      0.04595504354784311,
+      0.04479442905041233,
+      0.15349540052773242,
+      0.16902647259164225,
+      0.11517528254845813,
+      0.06029243517422444,
       0.0,
       0.0,
       0.0,
       0.0,
-      0.001531183658459121,
-      0.08539859251458469,
+      0.0015276464325157228,
+      0.08524068697797148,
       0.0,
-      0.1129030640389148
+      0.11268872385310787
     ],
     "stds": [
-      0.30207828716124685,
-      0.3525537793108249,
-      0.32994605502882746,
-      0.31475566685040113,
-      0.3020153291822055,
-      0.38692628115598515,
-      0.027205113198000678,
-      0.29103728069202534,
-      0.2468188557046868,
-      0.31936366829598334,
-      0.28173212487717664,
-      0.3164742677831202,
-      0.2402602626206744,
-      0.25754303436417986,
-      0.1523751793284033,
-      0.115360100780411,
-      0.15358911787723897,
-      0.34779305275609695,
-      0.2565053368787347,
-      0.20946124387009926,
-      0.20682521628114997,
-      0.36015951635390847,
-      0.3748008251293049,
-      0.3192790754470005,
-      0.23815520342157498,
+      0.3021252984562567,
+      0.35273161903838485,
+      0.32997158759444384,
+      0.31481485691787786,
+      0.3020182451780967,
+      0.3868727700622234,
+      0.028284289503159574,
+      0.29067963482392295,
+      0.24659483982803201,
+      0.319061882929952,
+      0.28149527478674236,
+      0.31621191528698117,
+      0.24031136042615595,
+      0.2573254387505494,
+      0.1521188479419047,
+      0.1152818245132617,
+      0.15360598832471423,
+      0.3480076817949126,
+      0.25651945450952557,
+      0.2093876250417556,
+      0.20685233423002428,
+      0.3604643707005392,
+      0.3747752982194955,
+      0.31923335796651403,
+      0.2380278501251017,
       1.0,
       1.0,
       1.0,
       1.0,
-      0.03910037256948616,
-      0.2794739217007075,
+      0.03905525225736549,
+      0.27923952489139786,
       1.0,
-      0.3164742677831202
+      0.31621191528698117
     ],
     "config": {
       "name": "conservative",
@@ -191,8 +191,8 @@
       "market:teamTotal",
       "market:gameTotal"
     ],
-    "trainedSamples": 299115,
-    "trainedGames": 229
+    "trainedSamples": 302426,
+    "trainedGames": 231
   },
   "candidate": {
     "config": {
@@ -202,13 +202,13 @@
       "lr": 0.045
     },
     "validation": {
-      "n": 99674,
-      "accuracy": 0.767191,
-      "brier": 0.158937,
-      "hitRate": 0.435981,
-      "topHitRate": 0.864266,
-      "topThreshold": 0.791908,
-      "objective": 0.844472
+      "n": 101089,
+      "accuracy": 0.766532,
+      "brier": 0.159213,
+      "hitRate": 0.434528,
+      "topHitRate": 0.862209,
+      "topThreshold": 0.791108,
+      "objective": 0.842845
     },
     "testedSetups": [
       {
@@ -219,13 +219,13 @@
           "lr": 0.05
         },
         "validation": {
-          "n": 99674,
-          "accuracy": 0.767051,
-          "brier": 0.158925,
-          "hitRate": 0.435981,
-          "topHitRate": 0.864015,
-          "topThreshold": 0.780605,
-          "objective": 0.844267
+          "n": 101089,
+          "accuracy": 0.766325,
+          "brier": 0.159206,
+          "hitRate": 0.434528,
+          "topHitRate": 0.861912,
+          "topThreshold": 0.779752,
+          "objective": 0.842595
         }
       },
       {
@@ -236,13 +236,13 @@
           "lr": 0.045
         },
         "validation": {
-          "n": 99674,
-          "accuracy": 0.767191,
-          "brier": 0.158937,
-          "hitRate": 0.435981,
-          "topHitRate": 0.864266,
-          "topThreshold": 0.791908,
-          "objective": 0.844472
+          "n": 101089,
+          "accuracy": 0.766532,
+          "brier": 0.159213,
+          "hitRate": 0.434528,
+          "topHitRate": 0.862209,
+          "topThreshold": 0.791108,
+          "objective": 0.842845
         }
       },
       {
@@ -253,13 +253,13 @@
           "lr": 0.055
         },
         "validation": {
-          "n": 99674,
-          "accuracy": 0.767041,
-          "brier": 0.159276,
-          "hitRate": 0.435981,
-          "topHitRate": 0.863563,
-          "topThreshold": 0.76184,
-          "objective": 0.843905
+          "n": 101089,
+          "accuracy": 0.766216,
+          "brier": 0.159539,
+          "hitRate": 0.434528,
+          "topHitRate": 0.861319,
+          "topThreshold": 0.760863,
+          "objective": 0.842114
         }
       },
       {
@@ -270,154 +270,154 @@
           "lr": 0.04
         },
         "validation": {
-          "n": 99674,
-          "accuracy": 0.766549,
-          "brier": 0.159111,
-          "hitRate": 0.435981,
-          "topHitRate": 0.863915,
-          "topThreshold": 0.800002,
-          "objective": 0.844086
+          "n": 101089,
+          "accuracy": 0.76584,
+          "brier": 0.159358,
+          "hitRate": 0.434528,
+          "topHitRate": 0.862209,
+          "topThreshold": 0.799259,
+          "objective": 0.842706
         }
       }
     ]
   },
   "performance": {
     "all": {
-      "n": 299115,
-      "accuracy": 0.76501,
-      "brier": 0.159247,
-      "hitRate": 0.440764,
-      "topHitRate": 0.872259,
-      "topThreshold": 0.76733,
-      "objective": 0.849803
+      "n": 302426,
+      "accuracy": 0.764901,
+      "brier": 0.15932,
+      "hitRate": 0.440481,
+      "topHitRate": 0.87202,
+      "topThreshold": 0.76713,
+      "objective": 0.849605
     },
     "validation": {
-      "n": 99674,
-      "accuracy": 0.767041,
-      "brier": 0.159276,
-      "hitRate": 0.435981,
-      "topHitRate": 0.863563,
-      "topThreshold": 0.76184,
-      "objective": 0.843905
+      "n": 101089,
+      "accuracy": 0.766216,
+      "brier": 0.159539,
+      "hitRate": 0.434528,
+      "topHitRate": 0.861319,
+      "topThreshold": 0.760863,
+      "objective": 0.842114
     },
     "previousChampionValidation": {
-      "n": 99674,
-      "accuracy": 0.767041,
-      "brier": 0.159276,
-      "hitRate": 0.435981,
-      "topHitRate": 0.863563,
-      "topThreshold": 0.76184,
-      "objective": 0.843905
+      "n": 101089,
+      "accuracy": 0.766216,
+      "brier": 0.159539,
+      "hitRate": 0.434528,
+      "topHitRate": 0.861319,
+      "topThreshold": 0.760863,
+      "objective": 0.842114
     },
     "scoreBuckets": [
       {
         "label": "<50",
-        "hits": 36301,
-        "total": 169589,
-        "hitRate": 0.2141
+        "hits": 36712,
+        "total": 171537,
+        "hitRate": 0.214
       },
       {
         "label": "50\u201359",
-        "hits": 14496,
-        "total": 26755,
-        "hitRate": 0.5418
+        "hits": 14619,
+        "total": 27000,
+        "hitRate": 0.5414
       },
       {
         "label": "60\u201369",
-        "hits": 15540,
-        "total": 24709,
-        "hitRate": 0.6289
+        "hits": 15725,
+        "total": 25006,
+        "hitRate": 0.6288
       },
       {
         "label": "70\u201379",
-        "hits": 21874,
-        "total": 28893,
-        "hitRate": 0.7571
+        "hits": 22065,
+        "total": 29206,
+        "hitRate": 0.7555
       },
       {
         "label": "80+",
-        "hits": 43628,
-        "total": 49169,
-        "hitRate": 0.8873
+        "hits": 44092,
+        "total": 49677,
+        "hitRate": 0.8876
       }
     ],
     "marketPerformance": [
       {
         "market": "Pts + Reb",
-        "samples": 50567,
-        "topSamples": 10114,
-        "topHitRate": 0.8312,
-        "averageProbability": 0.8164
+        "samples": 51118,
+        "topSamples": 10224,
+        "topHitRate": 0.8305,
+        "averageProbability": 0.8162
       },
       {
         "market": "Pts + Reb + Ast",
-        "samples": 45818,
-        "topSamples": 9164,
-        "topHitRate": 0.8551,
-        "averageProbability": 0.8318
+        "samples": 46421,
+        "topSamples": 9285,
+        "topHitRate": 0.8539,
+        "averageProbability": 0.8316
       },
       {
         "market": "Points",
-        "samples": 42109,
-        "topSamples": 8422,
-        "topHitRate": 0.8363,
-        "averageProbability": 0.816
+        "samples": 42638,
+        "topSamples": 8528,
+        "topHitRate": 0.8357,
+        "averageProbability": 0.8158
       },
       {
         "market": "Pts + Ast",
-        "samples": 34462,
-        "topSamples": 6893,
-        "topHitRate": 0.8361,
-        "averageProbability": 0.8183
+        "samples": 34832,
+        "topSamples": 6967,
+        "topHitRate": 0.8357,
+        "averageProbability": 0.8182
       },
       {
         "market": "Game Total",
-        "samples": 33771,
-        "topSamples": 6755,
-        "topHitRate": 0.9577,
-        "averageProbability": 0.9072
+        "samples": 34080,
+        "topSamples": 6816,
+        "topHitRate": 0.9582,
+        "averageProbability": 0.9074
       },
       {
         "market": "Spread",
-        "samples": 25544,
-        "topSamples": 5109,
-        "topHitRate": 0.934,
-        "averageProbability": 0.9083
+        "samples": 25779,
+        "topSamples": 5156,
+        "topHitRate": 0.9348,
+        "averageProbability": 0.9085
       },
       {
         "market": "Rebounds",
-        "samples": 21180,
-        "topSamples": 4236,
-        "topHitRate": 0.8196,
-        "averageProbability": 0.7867
+        "samples": 21417,
+        "topSamples": 4284,
+        "topHitRate": 0.8198,
+        "averageProbability": 0.7865
       },
       {
         "market": "Reb + Ast",
-        "samples": 18055,
-        "topSamples": 3611,
-        "topHitRate": 0.8358,
-        "averageProbability": 0.8087
+        "samples": 18234,
+        "topSamples": 3647,
+        "topHitRate": 0.8352,
+        "averageProbability": 0.8086
       },
       {
         "market": "Assists",
-        "samples": 13756,
-        "topSamples": 2752,
-        "topHitRate": 0.8394,
-        "averageProbability": 0.7933
+        "samples": 13898,
+        "topSamples": 2780,
+        "topHitRate": 0.8399,
+        "averageProbability": 0.7937
       },
       {
         "market": "3-Pointers Made",
-        "samples": 13395,
-        "topSamples": 2679,
-        "topHitRate": 0.7854,
-        "averageProbability": 0.7576
+        "samples": 13547,
+        "topSamples": 2710,
+        "topHitRate": 0.7838,
+        "averageProbability": 0.7569
       },
       {
         "market": "Moneyline",
-        "samples": 458,
-        "topSamples": 92,
-        "topHitRate": 0.75,
-        "averageProbability": 0.7165
+        "samples": 462,
+        "topSamples": 93,
+        "topHitRate": 0.7527,
+        "averageProbability": 0.7174
       }
     ]
   },
@@ -425,253 +425,253 @@
     {
       "feature": "book",
       "label": "FanDuel no-vig probability",
-      "coefficient": 0.344292,
-      "effect": 0.344292,
+      "coefficient": 0.344345,
+      "effect": 0.344345,
       "direction": "up",
-      "importance": 0.34429182838686095,
+      "importance": 0.3443451635587333,
       "importancePct": 19.8
     },
     {
       "feature": "margin",
       "label": "Average vs line",
-      "coefficient": 0.224326,
-      "effect": 0.224326,
+      "coefficient": 0.224627,
+      "effect": 0.224627,
       "direction": "up",
-      "importance": 0.2243259960984183,
+      "importance": 0.22462667561331884,
       "importancePct": 12.9
     },
     {
       "feature": "current",
       "label": "Current-season hit rate",
-      "coefficient": 0.215285,
-      "effect": 0.215285,
+      "coefficient": 0.214169,
+      "effect": 0.214169,
       "direction": "up",
-      "importance": 0.21528518439093547,
-      "importancePct": 12.4
+      "importance": 0.21416879564228214,
+      "importancePct": 12.3
     },
     {
       "feature": "previous",
       "label": "Prior-season hit rate",
-      "coefficient": 0.196776,
-      "effect": 0.196776,
+      "coefficient": 0.196206,
+      "effect": 0.196206,
       "direction": "up",
-      "importance": 0.19677553340049925,
+      "importance": 0.1962063398870896,
       "importancePct": 11.3
     },
     {
       "feature": "l10",
       "label": "Last 10 hit rate",
-      "coefficient": 0.176109,
-      "effect": 0.176109,
+      "coefficient": 0.176081,
+      "effect": 0.176081,
       "direction": "up",
-      "importance": 0.17610908183204457,
+      "importance": 0.17608080360971776,
       "importancePct": 10.1
     },
     {
       "feature": "l5",
       "label": "Last 5 hit rate",
-      "coefficient": 0.154527,
-      "effect": 0.154527,
+      "coefficient": 0.154767,
+      "effect": 0.154767,
       "direction": "up",
-      "importance": 0.15452731321153365,
+      "importance": 0.15476707175117443,
       "importancePct": 8.9
     },
     {
       "feature": "h2h",
       "label": "Head-to-head hit rate",
-      "coefficient": 0.113619,
-      "effect": 0.113619,
+      "coefficient": 0.114376,
+      "effect": 0.114376,
       "direction": "up",
-      "importance": 0.11361872269151864,
-      "importancePct": 6.5
+      "importance": 0.11437592159966552,
+      "importancePct": 6.6
     },
     {
       "feature": "spreadLine",
       "label": "Spread points received / given",
-      "coefficient": 0.04529,
-      "effect": 0.04529,
+      "coefficient": 0.045383,
+      "effect": 0.045383,
       "direction": "up",
-      "importance": 0.04528972822768661,
+      "importance": 0.045382845101824096,
       "importancePct": 2.6
     },
     {
       "feature": "game",
       "label": "Game-market flag",
-      "coefficient": 0.033668,
-      "effect": 0.033668,
+      "coefficient": 0.033554,
+      "effect": 0.033554,
       "direction": "up",
-      "importance": 0.033668010504008236,
+      "importance": 0.03355352336413246,
       "importancePct": 1.9
     },
     {
       "feature": "market:gameTotal",
       "label": "NBA gameTotal",
-      "coefficient": 0.033668,
-      "effect": 0.033668,
+      "coefficient": 0.033554,
+      "effect": 0.033554,
       "direction": "up",
-      "importance": 0.033668010504008236,
+      "importance": 0.03355352336413246,
       "importancePct": 1.9
     },
     {
       "feature": "minutes",
       "label": "Minutes per game",
-      "coefficient": -0.02456,
-      "effect": -0.02456,
+      "coefficient": -0.025305,
+      "effect": -0.025305,
       "direction": "down",
-      "importance": 0.02455976169378907,
-      "importancePct": 1.4
+      "importance": 0.025304964816741438,
+      "importancePct": 1.5
     },
     {
       "feature": "market:rebounds",
       "label": "NBA rebounds",
-      "coefficient": -0.022391,
-      "effect": -0.022391,
+      "coefficient": -0.022401,
+      "effect": -0.022401,
       "direction": "down",
-      "importance": 0.022390933825080686,
+      "importance": 0.02240054840291898,
       "importancePct": 1.3
     },
     {
       "feature": "under",
       "label": "Under / No side",
-      "coefficient": 0.021595,
-      "effect": 0.021595,
+      "coefficient": 0.021077,
+      "effect": 0.021077,
       "direction": "up",
-      "importance": 0.02159482154395244,
+      "importance": 0.02107671746747896,
       "importancePct": 1.2
     },
     {
       "feature": "matchup",
       "label": "Opponent matchup",
-      "coefficient": 0.019376,
-      "effect": 0.019376,
+      "coefficient": 0.020284,
+      "effect": 0.020284,
       "direction": "up",
-      "importance": 0.019376248737301344,
-      "importancePct": 1.1
+      "importance": 0.02028363088774148,
+      "importancePct": 1.2
     },
     {
       "feature": "market:threes",
       "label": "NBA threes",
-      "coefficient": -0.017565,
-      "effect": -0.017565,
+      "coefficient": -0.018192,
+      "effect": -0.018192,
       "direction": "down",
-      "importance": 0.017565257141877344,
+      "importance": 0.01819202004274939,
       "importancePct": 1.0
-    },
-    {
-      "feature": "sample",
-      "label": "History sample strength",
-      "coefficient": 0.013039,
-      "effect": 0.013039,
-      "direction": "up",
-      "importance": 0.013038598079239933,
-      "importancePct": 0.8
-    },
-    {
-      "feature": "market:assists",
-      "label": "NBA assists",
-      "coefficient": -0.012821,
-      "effect": -0.012821,
-      "direction": "down",
-      "importance": 0.012820836601336321,
-      "importancePct": 0.7
     },
     {
       "feature": "market:ra",
       "label": "NBA ra",
-      "coefficient": -0.012552,
-      "effect": -0.012552,
+      "coefficient": -0.01238,
+      "effect": -0.01238,
       "direction": "down",
-      "importance": 0.01255183267180436,
+      "importance": 0.012380383276129916,
+      "importancePct": 0.7
+    },
+    {
+      "feature": "market:assists",
+      "label": "NBA assists",
+      "coefficient": -0.011838,
+      "effect": -0.011838,
+      "direction": "down",
+      "importance": 0.011837865106880553,
       "importancePct": 0.7
     },
     {
       "feature": "market:spread",
       "label": "NBA spread",
-      "coefficient": 0.01181,
-      "effect": 0.01181,
+      "coefficient": 0.011511,
+      "effect": 0.011511,
       "direction": "up",
-      "importance": 0.011810319436161948,
+      "importance": 0.011510830045294372,
       "importancePct": 0.7
     },
     {
       "feature": "team",
       "label": "Team-market flag",
-      "coefficient": 0.011138,
-      "effect": 0.011138,
+      "coefficient": 0.010821,
+      "effect": 0.010821,
       "direction": "up",
-      "importance": 0.011138207912147376,
+      "importance": 0.01082068520879522,
       "importancePct": 0.6
     },
     {
       "feature": "alternate",
       "label": "Alternate-line flag",
-      "coefficient": -0.010844,
-      "effect": -0.010844,
+      "coefficient": -0.010641,
+      "effect": -0.010641,
       "direction": "down",
-      "importance": 0.010843913072216865,
+      "importance": 0.010640635955560983,
+      "importancePct": 0.6
+    },
+    {
+      "feature": "sample",
+      "label": "History sample strength",
+      "coefficient": 0.010588,
+      "effect": 0.010588,
+      "direction": "up",
+      "importance": 0.01058845471163187,
       "importancePct": 0.6
     },
     {
       "feature": "market:pra",
       "label": "NBA pra",
-      "coefficient": 0.007013,
-      "effect": 0.007013,
+      "coefficient": 0.007301,
+      "effect": 0.007301,
       "direction": "up",
-      "importance": 0.0070132072241274965,
+      "importance": 0.007301051730292962,
       "importancePct": 0.4
     },
     {
       "feature": "market:moneyline",
       "label": "NBA moneyline",
-      "coefficient": -0.004161,
-      "effect": -0.004161,
+      "coefficient": -0.004309,
+      "effect": -0.004309,
       "direction": "down",
-      "importance": 0.004160709892472335,
+      "importance": 0.0043094576784160265,
       "importancePct": 0.2
     },
     {
       "feature": "market:points",
       "label": "NBA points",
-      "coefficient": -0.00393,
-      "effect": -0.00393,
+      "coefficient": -0.004009,
+      "effect": -0.004009,
       "direction": "down",
-      "importance": 0.003929968644183647,
+      "importance": 0.004008981288108193,
       "importancePct": 0.2
     },
     {
       "feature": "tpa",
       "label": "Three-point attempts",
-      "coefficient": -0.003292,
-      "effect": -0.003292,
+      "coefficient": -0.003585,
+      "effect": -0.003585,
       "direction": "down",
-      "importance": 0.0032923942812663398,
+      "importance": 0.0035852203926328287,
       "importancePct": 0.2
     },
     {
       "feature": "fga",
       "label": "Field-goal attempts",
-      "coefficient": -0.001365,
-      "effect": -0.001365,
+      "coefficient": -0.002175,
+      "effect": -0.002175,
       "direction": "down",
-      "importance": 0.0013648760091876078,
+      "importance": 0.0021748041329239737,
       "importancePct": 0.1
     },
     {
       "feature": "market:pa",
       "label": "NBA pa",
-      "coefficient": 0.001015,
-      "effect": 0.001015,
+      "coefficient": 0.001061,
+      "effect": 0.001061,
       "direction": "up",
-      "importance": 0.001015227104676933,
+      "importance": 0.0010606700444175492,
       "importancePct": 0.1
     },
     {
       "feature": "market:pr",
       "label": "NBA pr",
-      "coefficient": -0.000601,
-      "effect": -0.000601,
+      "coefficient": -0.000791,
+      "effect": -0.000791,
       "direction": "down",
-      "importance": 0.0006007550253337615,
+      "importance": 0.0007908549355318511,
       "importancePct": 0.0
     },
     {
@@ -721,19 +721,6 @@
     }
   ],
   "trainingRuns": [
-    {
-      "updatedAt": "2026-12-24T02:24:23.607638+00:00",
-      "samples": 196931,
-      "completedGames": 158,
-      "promoted": false,
-      "status": "held",
-      "topHitRate": 0.876888,
-      "topThreshold": 0.768347,
-      "accuracy": 0.764303,
-      "brier": 0.159159,
-      "liveBlend": 0.414,
-      "setup": "conservative"
-    },
     {
       "updatedAt": "2026-12-24T02:33:25.061033+00:00",
       "samples": 197751,
@@ -979,6 +966,19 @@
       "accuracy": 0.76501,
       "brier": 0.159247,
       "liveBlend": 0.408,
+      "setup": "conservative"
+    },
+    {
+      "updatedAt": "2027-01-02T10:52:23.524681+00:00",
+      "samples": 302426,
+      "completedGames": 231,
+      "promoted": false,
+      "status": "held",
+      "topHitRate": 0.87202,
+      "topThreshold": 0.76713,
+      "accuracy": 0.764901,
+      "brier": 0.15932,
+      "liveBlend": 0.407,
       "setup": "conservative"
     }
   ],
