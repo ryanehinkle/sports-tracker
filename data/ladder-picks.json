@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:01:08.127277+00:00",
+  "updatedAt": "2027-01-02T19:37:06.442210+00:00",
   "picks": [
     {
       "day": 1,
@@ -22654,6 +22654,441 @@
             "status": "hit",
             "actual": -7.0,
             "gradedAt": "2027-01-01T08:30:53.526720+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "run": 33,
+      "day": 3,
+      "date": "2027-01-02",
+      "eventId": "36462849",
+      "matchup": "WSH @ JAX",
+      "slot": "game-36462849",
+      "slotLabel": "Standalone game",
+      "slotOrder": 1,
+      "createdAt": "2027-01-02T19:37:06.442210+00:00",
+      "target": "Even Money Ladder",
+      "targetOdds": "+100",
+      "odds": 101,
+      "decimalOdds": 2.006803,
+      "estimatedProbability": 0.608026,
+      "confidence": 84.8,
+      "selectionTier": "Relaxed history",
+      "simulations": 60000,
+      "status": "pending",
+      "legs": [
+        {
+          "player": "Austin Ekeler",
+          "market": "Rushing Yards",
+          "decimalOdds": 1.204081632653061,
+          "commenceTime": "2027-01-02T21:31:00.000Z",
+          "matchup": "WSH @ JAX",
+          "team": "WSH",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3068267.png",
+          "odds": -490,
+          "homeAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "pct": 100,
+              "hits": 5,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 83,
+              "hits": 10,
+              "total": 12
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 2,
+              "total": 2
+            }
+          },
+          "selection": "Over",
+          "alternate": true,
+          "scope": "player",
+          "awayAbbr": "WSH",
+          "proposition": "Over 4.5 Rushing Yards",
+          "line": 4.5,
+          "position": "RB",
+          "eventId": "36462849",
+          "key": "36462849\u00a6Austin Ekeler\u00a6Rushing Yards\u00a6Over\u00a64.5\u00a6Over 4.5 Rushing Yards",
+          "confidence": 87.1,
+          "estimatedProbability": 0.870787,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Jakobi Meyers",
+          "market": "Receiving Yards",
+          "decimalOdds": 1.333333333333333,
+          "commenceTime": "2027-01-02T21:31:00.000Z",
+          "matchup": "WSH @ JAX",
+          "team": "JAX",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916433.png",
+          "odds": -300,
+          "homeAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 80,
+              "hits": 8,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 80,
+              "hits": 12,
+              "total": 15
+            },
+            "previous": {
+              "pct": 94,
+              "hits": 15,
+              "total": 16
+            }
+          },
+          "selection": "Over",
+          "alternate": true,
+          "scope": "player",
+          "awayAbbr": "WSH",
+          "proposition": "Over 29.5 Receiving Yards",
+          "line": 29.5,
+          "position": "WR",
+          "eventId": "36462849",
+          "key": "36462849\u00a6Jakobi Meyers\u00a6Receiving Yards\u00a6Over\u00a629.5\u00a6Over 29.5 Receiving Yards",
+          "confidence": 79.4,
+          "estimatedProbability": 0.794377,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "",
+          "teamName": "Washington Commanders",
+          "market": "Alt Spread",
+          "decimalOdds": 1.25,
+          "commenceTime": "2027-01-02T21:31:00.000Z",
+          "matchup": "WSH @ JAX",
+          "team": "WSH",
+          "headshot": "",
+          "odds": -400,
+          "homeAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 13,
+              "total": 15,
+              "pct": 86.7
+            },
+            "previous": {
+              "hits": 12,
+              "total": 17,
+              "pct": 70.6
+            }
+          },
+          "selection": "Cover",
+          "alternate": true,
+          "teamMarketType": "spread",
+          "scope": "team",
+          "awayAbbr": "WSH",
+          "proposition": "WSH +15.5 Alt Spread",
+          "line": 15.5,
+          "position": "TEAM",
+          "eventId": "36462849",
+          "key": "36462849\u00a6WSH\u00a6Alt Spread\u00a6Cover\u00a615.5\u00a6WSH +15.5 Alt Spread",
+          "confidence": 87.9,
+          "estimatedProbability": 0.878989,
+          "result": {
+            "status": "pending"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "longshot",
+      "date": "2027-01-02",
+      "eventId": "36462849",
+      "matchup": "WSH @ JAX",
+      "slot": "game-36462849",
+      "slotLabel": "Standalone game",
+      "slotOrder": 91,
+      "createdAt": "2027-01-02T19:37:06.442210+00:00",
+      "target": "Game Long Shot",
+      "targetOdds": "+1000 minimum",
+      "odds": 1095,
+      "decimalOdds": 11.954192,
+      "estimatedProbability": 0.168741,
+      "confidence": 70.6,
+      "selectionTier": "Best available",
+      "simulations": 90000,
+      "status": "pending",
+      "legs": [
+        {
+          "player": "Antonio Williams",
+          "market": "Receptions",
+          "decimalOdds": 1.142857142857143,
+          "commenceTime": "2027-01-02T21:31:00.000Z",
+          "matchup": "WSH @ JAX",
+          "team": "WSH",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081432.png",
+          "odds": -700,
+          "homeAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 90,
+              "hits": 9,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 85,
+              "hits": 11,
+              "total": 13
+            },
+            "previous": null
+          },
+          "selection": "Over",
+          "alternate": true,
+          "scope": "player",
+          "awayAbbr": "WSH",
+          "proposition": "Over 2.5 Receptions",
+          "line": 2.5,
+          "position": "WR",
+          "eventId": "36462849",
+          "key": "36462849\u00a6Antonio Williams\u00a6Receptions\u00a6Over\u00a62.5\u00a6Over 2.5 Receptions",
+          "confidence": 82.3,
+          "estimatedProbability": 0.823343,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Jauan Jennings",
+          "market": "Receiving Yards",
+          "decimalOdds": 1.884955752212389,
+          "commenceTime": "2027-01-02T21:31:00.000Z",
+          "matchup": "WSH @ JAX",
+          "team": "",
+          "headshot": "",
+          "odds": -113,
+          "homeAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "pct": 80,
+              "hits": 4,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": {
+              "pct": 100,
+              "hits": 1,
+              "total": 1
+            },
+            "current": {
+              "pct": 62,
+              "hits": 5,
+              "total": 8
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 15,
+              "total": 15
+            }
+          },
+          "selection": "Over",
+          "alternate": false,
+          "scope": "player",
+          "awayAbbr": "WSH",
+          "proposition": "Over 5.5 Receiving Yards",
+          "line": 5.5,
+          "position": "",
+          "eventId": "36462849",
+          "key": "36462849\u00a6Jauan Jennings\u00a6Receiving Yards\u00a6Over\u00a65.5\u00a6Over 5.5 Receiving Yards",
+          "confidence": 67.5,
+          "estimatedProbability": 0.674634,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "Ben Sinnott",
+          "market": "Receiving Yards",
+          "decimalOdds": 1.884955752212389,
+          "commenceTime": "2027-01-02T21:31:00.000Z",
+          "matchup": "WSH @ JAX",
+          "team": "WSH",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4690923.png",
+          "odds": -113,
+          "homeAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 70,
+              "hits": 7,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 80,
+              "hits": 12,
+              "total": 15
+            },
+            "previous": {
+              "pct": 81,
+              "hits": 13,
+              "total": 16
+            }
+          },
+          "selection": "Under",
+          "alternate": false,
+          "scope": "player",
+          "awayAbbr": "WSH",
+          "proposition": "Under 8.5 Receiving Yards",
+          "line": 8.5,
+          "position": "TE",
+          "eventId": "36462849",
+          "key": "36462849\u00a6Ben Sinnott\u00a6Receiving Yards\u00a6Under\u00a68.5\u00a6Under 8.5 Receiving Yards",
+          "confidence": 63.4,
+          "estimatedProbability": 0.634151,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "J.K. Dobbins",
+          "market": "Rushing Yards",
+          "decimalOdds": 1.884955752212389,
+          "commenceTime": "2027-01-02T21:31:00.000Z",
+          "matchup": "WSH @ JAX",
+          "team": "JAX",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
+          "odds": -113,
+          "homeAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "pct": 60,
+              "hits": 3,
+              "total": 5
+            },
+            "l10": {
+              "pct": 60,
+              "hits": 6,
+              "total": 10
+            },
+            "h2h": null,
+            "current": {
+              "pct": 54,
+              "hits": 7,
+              "total": 13
+            },
+            "previous": {
+              "pct": 100,
+              "hits": 10,
+              "total": 10
+            }
+          },
+          "selection": "Over",
+          "alternate": false,
+          "scope": "player",
+          "awayAbbr": "WSH",
+          "proposition": "Over 36.5 Rushing Yards",
+          "line": 36.5,
+          "position": "RB",
+          "eventId": "36462849",
+          "key": "36462849\u00a6J.K. Dobbins\u00a6Rushing Yards\u00a6Over\u00a636.5\u00a6Over 36.5 Rushing Yards",
+          "confidence": 60.7,
+          "estimatedProbability": 0.60667,
+          "result": {
+            "status": "pending"
+          }
+        },
+        {
+          "player": "",
+          "teamName": "Washington Commanders",
+          "market": "Alt Spread",
+          "decimalOdds": 1.561797752808989,
+          "commenceTime": "2027-01-02T21:31:00.000Z",
+          "matchup": "WSH @ JAX",
+          "team": "WSH",
+          "headshot": "",
+          "odds": -178,
+          "homeAbbr": "JAX",
+          "hitRates": {
+            "l5": {
+              "hits": 5,
+              "total": 5,
+              "pct": 100.0
+            },
+            "l10": {
+              "hits": 10,
+              "total": 10,
+              "pct": 100.0
+            },
+            "h2h": null,
+            "current": {
+              "hits": 13,
+              "total": 15,
+              "pct": 86.7
+            },
+            "previous": {
+              "hits": 10,
+              "total": 17,
+              "pct": 58.8
+            }
+          },
+          "selection": "Cover",
+          "alternate": true,
+          "teamMarketType": "spread",
+          "scope": "team",
+          "awayAbbr": "WSH",
+          "proposition": "WSH +8.5 Alt Spread",
+          "line": 8.5,
+          "position": "TEAM",
+          "eventId": "36462849",
+          "key": "36462849\u00a6WSH\u00a6Alt Spread\u00a6Cover\u00a68.5\u00a6WSH +8.5 Alt Spread",
+          "confidence": 79.0,
+          "estimatedProbability": 0.789637,
+          "result": {
+            "status": "pending"
           }
         }
       ]
