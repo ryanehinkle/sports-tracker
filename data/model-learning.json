@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T23:50:34.092146+00:00",
+  "updatedAt": "2027-01-02T06:27:34.036626+00:00",
   "source": "Frozen pregame FanDuel boards graded from completed ESPN game logs",
   "objective": "Maximize out-of-sample hit rate among the highest-scored legs while preserving probability calibration",
   "samples": 72899,
@@ -675,7 +675,7 @@
       "setup": "steady"
     },
     {
-      "updatedAt": "2027-01-01T23:50:34.092146+00:00",
+      "updatedAt": "2027-01-02T06:27:34.036626+00:00",
       "samples": 72899,
       "completedGames": 136,
       "promoted": false,
